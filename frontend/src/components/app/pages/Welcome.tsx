@@ -5,10 +5,19 @@ export default function Welcome() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Welcome"}
           </h1>
           <span style={{ flex: "1" }}>
+          </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
           </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -20,7 +29,7 @@ export default function Welcome() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -52,7 +61,7 @@ export default function Welcome() {
                   <h1 className="hero" style={{ margin: "14px 0 6px", fontSize: "40px", fontWeight: "400", lineHeight: "1.1" }} data-s="s6">
                     {"Welcome, Vinay. Let’s get your first call answered."}
                   </h1>
-                  <p style={{ margin: "0", fontSize: "15.5px", color: "var(--mut)", lineHeight: "1.55" }}>
+                  <p style={{ margin: "0", fontSize: "15px", color: "var(--mut)", lineHeight: "1.55" }}>
                     {"Four steps left. Most people finish in under 10 minutes."}
                   </p>
                 </div>
@@ -62,7 +71,7 @@ export default function Welcome() {
                       <span style={{ display: "block", width: "20%", height: "100%", borderRadius: "3px", background: "var(--good)" }}>
                       </span>
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"1 of 5"}
                     </span>
                   </div>
@@ -74,7 +83,7 @@ export default function Welcome() {
                       </svg>
                     </span>
                     <span style={{ flex: "1" }}>
-                      <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px", color: "var(--mut)" }}>
+                      <b style={{ display: "block", fontWeight: "500", fontSize: "14px", color: "var(--mut)" }}>
                         {"Your number is ready"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -87,7 +96,7 @@ export default function Welcome() {
                       {"2"}
                     </span>
                     <span style={{ flex: "1" }}>
-                      <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                         {"Forward your calls"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -103,7 +112,7 @@ export default function Welcome() {
                       {"3"}
                     </span>
                     <span style={{ flex: "1" }}>
-                      <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                         {"Connect WhatsApp"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -119,7 +128,7 @@ export default function Welcome() {
                       {"4"}
                     </span>
                     <span style={{ flex: "1" }}>
-                      <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                         {"Teach it 5 common questions"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -135,7 +144,7 @@ export default function Welcome() {
                       {"5"}
                     </span>
                     <span style={{ flex: "1" }}>
-                      <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                         {"Call and hear it"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -159,7 +168,7 @@ export default function Welcome() {
                       <b style={{ display: "block", fontWeight: "500" }}>
                         {"Hear your greeting"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"“Hello, Nila & Co. How can I help?” · Warm voice"}
                       </span>
                     </span>
@@ -179,7 +188,7 @@ export default function Welcome() {
                       <b style={{ display: "block", fontWeight: "500" }}>
                         {"Memory is on"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"Vegham remembers each caller for 12 months. Change in Settings."}
                       </span>
                     </span>
@@ -187,9 +196,6 @@ export default function Welcome() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

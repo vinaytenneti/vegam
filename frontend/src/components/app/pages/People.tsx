@@ -5,10 +5,19 @@ export default function People() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"People"}
           </h1>
           <span style={{ flex: "1" }}>
+          </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
           </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -20,7 +29,7 @@ export default function People() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -569,9 +578,6 @@ export default function People() {
                 </table>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

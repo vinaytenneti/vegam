@@ -5,6 +5,12 @@ export default function Channels() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -18,6 +24,9 @@ export default function Channels() {
           </h1>
           <span style={{ flex: "1" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -28,7 +37,7 @@ export default function Channels() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -100,7 +109,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Phone number"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"(415) 555 0199 · picks up when you miss a call"}
                         </span>
                       </span>
@@ -129,7 +138,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"WhatsApp"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"+1 415 555 0177 · same number as your calls"}
                         </span>
                       </span>
@@ -163,7 +172,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Your link"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"vegham.ai/talk/nila-and-co · works in any browser"}
                         </span>
                       </span>
@@ -205,7 +214,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Instagram"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Answer direct messages on your business profile"}
                         </span>
                       </span>
@@ -232,7 +241,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Messenger"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Answer messages sent to your Facebook page"}
                         </span>
                       </span>
@@ -261,7 +270,7 @@ export default function Channels() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Telegram"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"A Telegram assistant your customers can message"}
                         </span>
                       </span>
@@ -287,7 +296,7 @@ export default function Channels() {
                     <b style={{ fontSize: "14px", fontWeight: "600" }}>
                       {"Your link"}
                     </b>
-                    <span style={{ display: "block", fontSize: "12.5px", color: "var(--mut)", margin: "2px 0 12px" }}>
+                    <span style={{ display: "block", fontSize: "13px", color: "var(--mut)", margin: "2px 0 12px" }}>
                       {"Anyone can talk or type to your agent, in any country. No app, no phone number."}
                     </span>
                     <span className="fld" style={{ gap: "8px" }}>
@@ -302,7 +311,7 @@ export default function Channels() {
                       <span style={{ flex: "1", minWidth: "0", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }} data-s="scroll">
                         {"vegham.ai/talk/nila-and-co"}
                       </span>
-                      <span style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "12.5px", fontWeight: "500" }}>
+                      <span style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "13px", fontWeight: "500" }}>
                         <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                           <rect x="9" y="9" width="11" height="11" rx="2">
                           </rect>
@@ -337,15 +346,15 @@ export default function Channels() {
                     <b style={{ fontSize: "14px", fontWeight: "600" }}>
                       {"One person, every channel"}
                     </b>
-                    <span style={{ display: "block", fontSize: "12.5px", color: "var(--mut)", margin: "2px 0 10px" }}>
+                    <span style={{ display: "block", fontSize: "13px", color: "var(--mut)", margin: "2px 0 10px" }}>
                       {"So a caller who also messages you is remembered as the same customer."}
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 0", borderTop: "1px solid var(--line)" }}>
                       <span style={{ flex: "1" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Join calls and WhatsApp from the same number"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Happens on its own. 312 people matched so far."}
                         </span>
                       </span>
@@ -354,10 +363,10 @@ export default function Channels() {
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 0", borderTop: "1px solid var(--line)" }}>
                       <span style={{ flex: "1" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Ask for a phone number in chats"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"On Instagram, Messenger and Telegram, so those chats join the right person."}
                         </span>
                       </span>
@@ -370,25 +379,22 @@ export default function Channels() {
                       <b style={{ fontSize: "14px", fontWeight: "600" }}>
                         {"When Vegham picks up"}
                       </b>
-                      <span style={{ fontSize: "12.5px", fontWeight: "500" }}>
+                      <span style={{ fontSize: "13px", fontWeight: "500" }}>
                         <Link href="/app/agent/">
                           {"Change →"}
                         </Link>
                       </span>
                     </div>
-                    <span style={{ display: "block", fontSize: "13.5px", marginTop: "8px" }}>
+                    <span style={{ display: "block", fontSize: "14px", marginTop: "8px" }}>
                       {"When you miss a call, after 4 rings"}
                     </span>
-                    <span style={{ display: "block", fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
                       {"Messages are answered straight away, day and night."}
                     </span>
                   </div>
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

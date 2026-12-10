@@ -5,6 +5,12 @@ export default function Home() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Home"}
           </h1>
@@ -19,6 +25,9 @@ export default function Home() {
           </span>
           <span style={{ width: "1px", height: "22px", background: "var(--line)", margin: "0 4px" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -29,7 +38,7 @@ export default function Home() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -54,7 +63,7 @@ export default function Home() {
                     {"Good evening, Vinay"}
                   </h1>
                 </div>
-                <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", height: "30px", padding: "0 12px", borderRadius: "999px", background: "var(--goodbg)", color: "var(--good)", fontSize: "12.5px", fontWeight: "500" }} data-s="s1">
+                <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", height: "30px", padding: "0 12px", borderRadius: "999px", background: "var(--goodbg)", color: "var(--good)", fontSize: "13px", fontWeight: "500" }} data-s="s1">
                   <span style={{ width: "7px", height: "7px", borderRadius: "50%", background: "var(--good)" }}>
                   </span>
                   {"Answering calls and WhatsApp"}
@@ -62,7 +71,7 @@ export default function Home() {
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "12px" }}>
                 <div className="rc" style={{ padding: "16px 18px" }}>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Calls answered"}
                   </span>
                   <div className="hero" style={{ fontSize: "30px", marginTop: "2px" }}>
@@ -73,7 +82,7 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="rc" style={{ padding: "16px 18px" }}>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Missed calls saved"}
                   </span>
                   <div className="hero" style={{ fontSize: "30px", marginTop: "2px" }}>
@@ -84,7 +93,7 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="rc" style={{ padding: "16px 18px" }}>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"WhatsApp replies"}
                   </span>
                   <div className="hero" style={{ fontSize: "30px", marginTop: "2px" }}>
@@ -95,7 +104,7 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="rc" style={{ padding: "16px 18px" }}>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Bookings and requests"}
                   </span>
                   <div className="hero" style={{ fontSize: "30px", marginTop: "2px" }}>
@@ -143,7 +152,7 @@ export default function Home() {
                             {"· Wants a call back about a refund"}
                           </span>
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--text)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--text)" }}>
                           {"Vegham promised a call today"}
                         </span>
                       </span>
@@ -172,7 +181,7 @@ export default function Home() {
                             {"· Asked for a price that isn’t in your list"}
                           </span>
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--warn)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--warn)" }}>
                           {"Handed to you 12 min ago"}
                         </span>
                       </span>
@@ -201,7 +210,7 @@ export default function Home() {
                             {"· Asked if you have parking for vans"}
                           </span>
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Vegham didn’t know · teach it once"}
                         </span>
                       </span>
@@ -217,7 +226,7 @@ export default function Home() {
                           {"Recent"}
                         </b>
                       </span>
-                      <Link href="/app/conversations/" style={{ cursor: "pointer", fontSize: "12.5px", fontWeight: "500" }}>
+                      <Link href="/app/conversations/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
                         {"All conversations →"}
                       </Link>
                     </div>
@@ -236,10 +245,10 @@ export default function Home() {
                         </span>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <Link href="/app/conversations/" style={{ cursor: "pointer", display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <Link href="/app/conversations/" style={{ cursor: "pointer", display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Ryan Mitchell"}
                         </Link>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Booked Sat 10 AM group session"}
                         </span>
                       </span>
@@ -273,10 +282,10 @@ export default function Home() {
                         </span>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Sofia Martins"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Moved her visit to Friday"}
                         </span>
                       </span>
@@ -302,10 +311,10 @@ export default function Home() {
                         </span>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"+1 628 ••• ••88"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Missed while busy · texted back in 6 sec"}
                         </span>
                       </span>
@@ -328,10 +337,10 @@ export default function Home() {
                         </span>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Anna Rossi"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Asked about prices · sent the list"}
                         </span>
                       </span>
@@ -356,7 +365,7 @@ export default function Home() {
                     </svg>
                     {"Remembered today"}
                   </span>
-                  <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.55" }}>
+                  <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.55" }}>
                     <b style={{ fontWeight: "600" }}>
                       {"Ryan Mitchell"}
                     </b>
@@ -366,7 +375,7 @@ export default function Home() {
                     </b>
                     {". Vegham remembered he’d asked about weekend group sessions in May, picked up from there, and booked him for Saturday."}
                   </p>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--card)", fontSize: "13.5px", lineHeight: "1.5", border: "1px solid var(--line)" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--card)", fontSize: "14px", lineHeight: "1.5", border: "1px solid var(--line)" }}>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"Vegham said"}
                     </span>
@@ -381,7 +390,7 @@ export default function Home() {
                       {"Also recognised today · 11 people"}
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "13px" }}>
-                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "10px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
                         {"S"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
@@ -392,7 +401,7 @@ export default function Home() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "13px" }}>
-                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "10px", background: "#ECECF0", color: "#55565F" }}>
+                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "#ECECF0", color: "#55565F" }}>
                         {"D"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
@@ -403,7 +412,7 @@ export default function Home() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "13px" }}>
-                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "10px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
                         {"N"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
@@ -417,9 +426,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

@@ -32,7 +32,7 @@ export default function SetupTestCall() {
                 <h1 className="hero" style={{ margin: "0", fontSize: "38px", fontWeight: "400", lineHeight: "1.12" }}>
                   {"Talk to your receptionist"}
                 </h1>
-                <p style={{ margin: "10px 0 0", fontSize: "16px", color: "var(--mut)" }}>
+                <p style={{ margin: "10px 0 0", fontSize: "17px", color: "var(--mut)" }}>
                   {"Make one test call before customers do. Most people are surprised."}
                 </p>
               </div>

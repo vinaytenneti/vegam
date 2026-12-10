@@ -5,6 +5,12 @@ export default function AgentTest() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -18,6 +24,9 @@ export default function AgentTest() {
           </h1>
           <span style={{ flex: "1" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -28,7 +37,7 @@ export default function AgentTest() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -86,10 +95,10 @@ export default function AgentTest() {
                 </span>
                 <div style={{ width: "100%", maxWidth: "620px", flex: "1", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: "12px" }}>
                   <div style={{ alignSelf: "flex-start", maxWidth: "76%", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "5px" }}>
-                    <span style={{ fontSize: "11.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"Vegham"}
                     </span>
-                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                       {"Hi Ryan, good to hear from you again! All set for Saturday at 10 with your group of 5?"}
                     </div>
                     <span style={{ display: "flex", gap: "6px" }}>
@@ -107,18 +116,18 @@ export default function AgentTest() {
                     </span>
                   </div>
                   <div style={{ alignSelf: "flex-end", maxWidth: "76%", display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "5px" }}>
-                    <span style={{ fontSize: "11.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"You"}
                     </span>
-                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--soft2)" }}>
+                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.5", background: "var(--soft2)" }}>
                       {"Sí… ¿hablamos en español? ¿Y hay parking?"}
                     </div>
                   </div>
                   <div style={{ alignSelf: "flex-start", maxWidth: "76%", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "5px" }}>
-                    <span style={{ fontSize: "11.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"Vegham"}
                     </span>
-                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                       {"¡Claro, Ryan! Sí, hay parking gratis detrás del edificio, entrando por la calle 7."}
                     </div>
                     <span style={{ display: "flex", gap: "6px" }}>
@@ -143,10 +152,10 @@ export default function AgentTest() {
                     </span>
                   </div>
                   <div style={{ alignSelf: "flex-end", maxWidth: "76%", display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "5px" }}>
-                    <span style={{ fontSize: "11.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"You"}
                     </span>
-                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--soft2)" }}>
+                    <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.5", background: "var(--soft2)" }}>
                       {"Perfect, thank you!"}
                     </div>
                   </div>
@@ -171,7 +180,7 @@ export default function AgentTest() {
                 </div>
               </div>
               <div style={{ width: "360px", flex: "none", borderLeft: "1px solid var(--line)", padding: "24px", display: "flex", flexDirection: "column", gap: "14px" }}>
-                <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                   {"How it went"}
                 </span>
                 <div style={{ display: "flex", alignItems: "baseline", gap: "8px" }}>
@@ -239,7 +248,7 @@ export default function AgentTest() {
                     </span>
                   </div>
                 </div>
-                <div style={{ padding: "14px 16px", borderRadius: "14px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
+                <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
                   <b style={{ fontWeight: "600" }}>
                     {"Suggestion"}
                   </b>
@@ -256,9 +265,6 @@ export default function AgentTest() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

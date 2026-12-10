@@ -5,10 +5,19 @@ export default function Followups() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Follow-ups"}
           </h1>
           <span style={{ flex: "1" }}>
+          </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
           </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -20,7 +29,7 @@ export default function Followups() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -120,10 +129,10 @@ export default function Followups() {
                       </span>
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
-                      <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                         {"Anna Rossi"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
                           <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
@@ -141,11 +150,11 @@ export default function Followups() {
                       {"Due today"}
                     </span>
                   </div>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "14px", lineHeight: "1.55" }}>
                     {"“Hi Anna! Just checking in on the prices I shared on Saturday. Would you like me to book a first visit this week?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", flex: "1" }}>
                       {"Vegham sends today, 11 AM"}
                     </span>
                     <span className="obtn">
@@ -175,10 +184,10 @@ export default function Followups() {
                       </span>
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
-                      <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                         {"P. Okafor"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
                           <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
@@ -196,13 +205,13 @@ export default function Followups() {
                       {"Due today"}
                     </span>
                   </div>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "14px", lineHeight: "1.55" }}>
                     <b style={{ fontWeight: "600" }}>
                       {"This one needs you. Vegham promised a person would call."}
                     </b>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", flex: "1" }}>
                       {"You call"}
                     </span>
                     <span className="pbtn">
@@ -230,10 +239,10 @@ export default function Followups() {
                       </span>
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
-                      <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                         {"Victor Hale"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
                           <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
@@ -251,11 +260,11 @@ export default function Followups() {
                       {"3 months"}
                     </span>
                   </div>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "14px", lineHeight: "1.55" }}>
                     {"“Hi Victor, we now have evening slots till 8 PM on weekdays. Want me to hold one for you?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", flex: "1" }}>
                       {"Vegham sends Tue, 6 PM"}
                     </span>
                     <span className="obtn">
@@ -285,10 +294,10 @@ export default function Followups() {
                       </span>
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
-                      <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
+                      <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                         {"Kate Nolan"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
                           <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
@@ -306,11 +315,11 @@ export default function Followups() {
                       {"This month"}
                     </span>
                   </div>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "14px", lineHeight: "1.55" }}>
                     {"“Hi Kate! You mentioned your group might come back in November. Saturday mornings have room. Shall I check a date?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", flex: "1" }}>
                       {"Vegham sends Wed, 10 AM"}
                     </span>
                     <span className="obtn">
@@ -330,15 +339,15 @@ export default function Followups() {
               <b style={{ fontSize: "14px", fontWeight: "600" }}>
                 {"Automatic follow-ups"}
               </b>
-              <span style={{ fontSize: "12.5px", color: "var(--mut)", marginBottom: "8px" }}>
+              <span style={{ fontSize: "13px", color: "var(--mut)", marginBottom: "8px" }}>
                 {"Vegham follows up on its own, once, in a friendly way"}
               </span>
               <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "12px 0" }}>
                 <span style={{ flex: "1", minWidth: "0" }}>
-                  <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                  <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                     {"Follow up on its own"}
                   </b>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Only people who opted in to messages"}
                   </span>
                 </span>
@@ -347,10 +356,10 @@ export default function Followups() {
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "12px 0", borderTop: "1px solid var(--line)" }}>
                 <span style={{ flex: "1", minWidth: "0" }}>
-                  <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                  <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                     {"When"}
                   </b>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"If they said they’d think about it"}
                   </span>
                 </span>
@@ -364,10 +373,10 @@ export default function Followups() {
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "12px 0", borderTop: "1px solid var(--line)" }}>
                 <span style={{ flex: "1", minWidth: "0" }}>
-                  <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                  <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                     {"How many times"}
                   </b>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                   </span>
                 </span>
                 <span className="sel" style={{ height: "32px", fontSize: "13px" }}>
@@ -380,10 +389,10 @@ export default function Followups() {
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "12px 0", borderTop: "1px solid var(--line)" }}>
                 <span style={{ flex: "1", minWidth: "0" }}>
-                  <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                  <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                     {"Unhappy customers"}
                   </b>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Always hand to you, never automatic"}
                   </span>
                 </span>
@@ -391,9 +400,6 @@ export default function Followups() {
                 </span>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

@@ -32,7 +32,7 @@ export default function SetupVoice() {
                 <h1 className="hero" style={{ margin: "0", fontSize: "38px", fontWeight: "400", lineHeight: "1.12" }}>
                   {"Pick a voice"}
                 </h1>
-                <p style={{ margin: "10px 0 0", fontSize: "16px", color: "var(--mut)" }}>
+                <p style={{ margin: "10px 0 0", fontSize: "17px", color: "var(--mut)" }}>
                   {"Press play to hear each one say your greeting."}
                 </p>
               </div>
@@ -53,7 +53,7 @@ export default function SetupVoice() {
                     </svg>
                   </span>
                   <span style={{ flex: "1" }}>
-                    <b style={{ display: "block", fontWeight: "600", fontSize: "16px" }}>
+                    <b style={{ display: "block", fontWeight: "600", fontSize: "17px" }}>
                       {"Warm"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -133,7 +133,7 @@ export default function SetupVoice() {
                     </svg>
                   </span>
                   <span style={{ flex: "1" }}>
-                    <b style={{ display: "block", fontWeight: "600", fontSize: "16px" }}>
+                    <b style={{ display: "block", fontWeight: "600", fontSize: "17px" }}>
                       {"Easy"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -213,7 +213,7 @@ export default function SetupVoice() {
                     </svg>
                   </span>
                   <span style={{ flex: "1" }}>
-                    <b style={{ display: "block", fontWeight: "600", fontSize: "16px" }}>
+                    <b style={{ display: "block", fontWeight: "600", fontSize: "17px" }}>
                       {"Bright"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -293,7 +293,7 @@ export default function SetupVoice() {
                     </svg>
                   </span>
                   <span style={{ flex: "1" }}>
-                    <b style={{ display: "block", fontWeight: "600", fontSize: "16px" }}>
+                    <b style={{ display: "block", fontWeight: "600", fontSize: "17px" }}>
                       {"Steady"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>

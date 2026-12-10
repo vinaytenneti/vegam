@@ -5,6 +5,12 @@ export default function Insights() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Insights"}
           </h1>
@@ -33,6 +39,9 @@ export default function Insights() {
           </span>
           <span style={{ width: "1px", height: "22px", background: "var(--line)", margin: "0 4px" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -43,7 +52,7 @@ export default function Insights() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -61,7 +70,7 @@ export default function Insights() {
             <div style={{ flex: "1", overflow: "hidden", padding: "22px 28px 40px", display: "flex", flexDirection: "column", gap: "14px" }} data-s="scroll">
               <div className="ch" style={{ display: "grid", gridTemplateColumns: "1fr 1.7fr", gap: "24px", alignItems: "start" }}>
                 <div>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"This month in one line"}
                   </span>
                   <p style={{ margin: "8px 0 0", fontSize: "17px", lineHeight: "1.5" }}>
@@ -85,7 +94,7 @@ export default function Insights() {
                   </p>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "10px" }}>
-                  <div style={{ padding: "14px 16px", borderRadius: "14px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
+                  <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
                     <b style={{ display: "block", fontWeight: "600" }}>
                       {"After-hours calls are 31% of all calls"}
                     </b>
@@ -96,7 +105,7 @@ export default function Insights() {
                       {"See hours →"}
                     </span>
                   </div>
-                  <div style={{ padding: "14px 16px", borderRadius: "14px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
+                  <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
                     <b style={{ display: "block", fontWeight: "600" }}>
                       {"3 questions keep coming up"}
                     </b>
@@ -107,7 +116,7 @@ export default function Insights() {
                       {"Answer them →"}
                     </span>
                   </div>
-                  <div style={{ padding: "14px 16px", borderRadius: "14px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
+                  <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
                     <b style={{ display: "block", fontWeight: "600" }}>
                       {"24 callers tried French"}
                     </b>
@@ -120,7 +129,7 @@ export default function Insights() {
                   </div>
                 </div>
               </div>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(6, minmax(0, 1fr))", gap: "10px" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: "10px" }}>
                 <div className="kc">
                   <span className="l">
                     {"Calls answered"}
@@ -151,40 +160,6 @@ export default function Insights() {
                     </span>
                     <svg width="64" height="22" viewBox="0 0 64 22" aria-hidden="true">
                       <path d="M0.0 20.0 L9.1 17.8 L18.3 13.2 L27.4 15.5 L36.6 11.0 L45.7 6.5 L54.9 8.8 L64.0 2.0" fill="none" stroke="#10B981" strokeWidth="1.8" strokeLinecap="round">
-                      </path>
-                    </svg>
-                  </div>
-                </div>
-                <div className="kc">
-                  <span className="l">
-                    {"WhatsApp chats"}
-                  </span>
-                  <div className="v">
-                    {"742"}
-                  </div>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginTop: "4px" }}>
-                    <span style={{ fontSize: "12px", color: "#10B981" }}>
-                      {"↑ 9%"}
-                    </span>
-                    <svg width="64" height="22" viewBox="0 0 64 22" aria-hidden="true">
-                      <path d="M0.0 20.0 L9.1 16.4 L18.3 18.2 L27.4 11.0 L36.6 9.2 L45.7 6.5 L54.9 3.8 L64.0 2.0" fill="none" stroke="#10B981" strokeWidth="1.8" strokeLinecap="round">
-                      </path>
-                    </svg>
-                  </div>
-                </div>
-                <div className="kc">
-                  <span className="l">
-                    {"Handled without you"}
-                  </span>
-                  <div className="v">
-                    {"86%"}
-                  </div>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginTop: "4px" }}>
-                    <span style={{ fontSize: "12px", color: "#10B981" }}>
-                      {"↑ 3 pts"}
-                    </span>
-                    <svg width="64" height="22" viewBox="0 0 64 22" aria-hidden="true">
-                      <path d="M0.0 20.0 L9.1 17.0 L18.3 14.0 L27.4 11.0 L36.6 11.0 L45.7 8.0 L54.9 5.0 L64.0 2.0" fill="none" stroke="#10B981" strokeWidth="1.8" strokeLinecap="round">
                       </path>
                     </svg>
                   </div>
@@ -306,7 +281,7 @@ export default function Insights() {
                       </span>
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "34px repeat(8, 1fr)", gap: "3px", fontSize: "11px", color: "var(--mut2)" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "34px repeat(8, 1fr)", gap: "3px", fontSize: "12px", color: "var(--mut2)" }}>
                     <span>
                     </span>
                     <span style={{ textAlign: "center" }}>
@@ -505,7 +480,7 @@ export default function Insights() {
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "22px" }}>
                         {"1,228"}
                       </div>
-                      <span style={{ display: "block", fontSize: "12.5px" }}>
+                      <span style={{ display: "block", fontSize: "13px" }}>
                         {"Calls and chats"}
                       </span>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -520,7 +495,7 @@ export default function Insights() {
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "22px" }}>
                         {"1,179"}
                       </div>
-                      <span style={{ display: "block", fontSize: "12.5px" }}>
+                      <span style={{ display: "block", fontSize: "13px" }}>
                         {"Understood"}
                       </span>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -535,7 +510,7 @@ export default function Insights() {
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "22px" }}>
                         {"1,056"}
                       </div>
-                      <span style={{ display: "block", fontSize: "12.5px" }}>
+                      <span style={{ display: "block", fontSize: "13px" }}>
                         {"Answered by Vegham"}
                       </span>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -550,7 +525,7 @@ export default function Insights() {
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "22px" }}>
                         {"214"}
                       </div>
-                      <span style={{ display: "block", fontSize: "12.5px" }}>
+                      <span style={{ display: "block", fontSize: "13px" }}>
                         {"Booked or requested"}
                       </span>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -565,7 +540,7 @@ export default function Insights() {
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "22px" }}>
                         {"188"}
                       </div>
-                      <span style={{ display: "block", fontSize: "12.5px" }}>
+                      <span style={{ display: "block", fontSize: "13px" }}>
                         {"Showed up"}
                       </span>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -590,7 +565,7 @@ export default function Insights() {
                     </span>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0" }}>
-                    <span style={{ flex: "1", fontSize: "13.5px" }}>
+                    <span style={{ flex: "1", fontSize: "14px" }}>
                       {"Rang while you were busy"}
                     </span>
                     <span className="bar" style={{ width: "150px" }}>
@@ -602,7 +577,7 @@ export default function Insights() {
                     </b>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0", borderTop: "1px solid var(--line)" }}>
-                    <span style={{ flex: "1", fontSize: "13.5px" }}>
+                    <span style={{ flex: "1", fontSize: "14px" }}>
                       {"Texted back on WhatsApp"}
                     </span>
                     <span className="bar" style={{ width: "150px" }}>
@@ -614,7 +589,7 @@ export default function Insights() {
                     </b>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0", borderTop: "1px solid var(--line)" }}>
-                    <span style={{ flex: "1", fontSize: "13.5px" }}>
+                    <span style={{ flex: "1", fontSize: "14px" }}>
                       {"Replied"}
                     </span>
                     <span className="bar" style={{ width: "150px" }}>
@@ -626,7 +601,7 @@ export default function Insights() {
                     </b>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0", borderTop: "1px solid var(--line)" }}>
-                    <span style={{ flex: "1", fontSize: "13.5px" }}>
+                    <span style={{ flex: "1", fontSize: "14px" }}>
                       {"Booked"}
                     </span>
                     <span className="bar" style={{ width: "150px" }}>
@@ -657,7 +632,7 @@ export default function Insights() {
                     </span>
                   </div>
                   <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px" }}>
-                    <div style={{ padding: "14px", borderRadius: "14px", background: "var(--soft2)" }}>
+                    <div style={{ padding: "14px", borderRadius: "16px", background: "var(--soft2)" }}>
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "24px" }}>
                         {"1 ring"}
                       </div>
@@ -665,7 +640,7 @@ export default function Insights() {
                         {"to pick up"}
                       </span>
                     </div>
-                    <div style={{ padding: "14px", borderRadius: "14px", background: "var(--soft2)" }}>
+                    <div style={{ padding: "14px", borderRadius: "16px", background: "var(--soft2)" }}>
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "24px" }}>
                         {"2.1 sec"}
                       </div>
@@ -673,7 +648,7 @@ export default function Insights() {
                         {"first reply on WhatsApp"}
                       </span>
                     </div>
-                    <div style={{ padding: "14px", borderRadius: "14px", background: "var(--soft2)" }}>
+                    <div style={{ padding: "14px", borderRadius: "16px", background: "var(--soft2)" }}>
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "24px" }}>
                         {"1:48"}
                       </div>
@@ -681,7 +656,7 @@ export default function Insights() {
                         {"average call"}
                       </span>
                     </div>
-                    <div style={{ padding: "14px", borderRadius: "14px", background: "var(--soft2)" }}>
+                    <div style={{ padding: "14px", borderRadius: "16px", background: "var(--soft2)" }}>
                       <div style={{ fontFamily: "Inter Tight, sans-serif", fontSize: "24px" }}>
                         {"0"}
                       </div>
@@ -737,19 +712,19 @@ export default function Insights() {
                     </span>
                   </div>
                   <div style={{ display: "flex", gap: "10px", marginTop: "6px", borderTop: "1px solid var(--line)", paddingTop: "6px" }}>
-                    <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                    <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                       {"Under 30 sec"}
                     </span>
-                    <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                    <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                       {"30 sec – 1 min"}
                     </span>
-                    <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                    <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                       {"1 – 2 min"}
                     </span>
-                    <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                    <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                       {"2 – 5 min"}
                     </span>
-                    <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                    <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                       {"Over 5 min"}
                     </span>
                   </div>
@@ -765,7 +740,7 @@ export default function Insights() {
                       </span>
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Complaint or refund"}
                     </span>
@@ -777,7 +752,7 @@ export default function Insights() {
                       {"14"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Price not in your list"}
                     </span>
@@ -789,7 +764,7 @@ export default function Insights() {
                       {"9"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Asked for a person"}
                     </span>
@@ -801,7 +776,7 @@ export default function Insights() {
                       {"6"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "170px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Didn’t understand twice"}
                     </span>
@@ -956,28 +931,28 @@ export default function Insights() {
                       </span>
                     </div>
                     <div style={{ display: "flex", gap: "12px", marginTop: "6px" }}>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W1"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W2"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W3"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W4"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W5"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W6"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W7"}
                       </span>
-                      <span style={{ flex: "1", textAlign: "center", fontSize: "11px", color: "var(--mut)" }}>
+                      <span style={{ flex: "1", textAlign: "center", fontSize: "12px", color: "var(--mut)" }}>
                         {"W8"}
                       </span>
                     </div>
@@ -991,7 +966,7 @@ export default function Insights() {
                       </h3>
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Skipped asking their name"}
                     </span>
@@ -1003,7 +978,7 @@ export default function Insights() {
                       {"412"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Started in their language"}
                     </span>
@@ -1015,7 +990,7 @@ export default function Insights() {
                       {"288"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Suggested their usual time"}
                     </span>
@@ -1027,7 +1002,7 @@ export default function Insights() {
                       {"176"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Brought up an open question"}
                     </span>
@@ -1039,7 +1014,7 @@ export default function Insights() {
                       {"61"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Avoided a past problem"}
                     </span>
@@ -1070,7 +1045,7 @@ export default function Insights() {
                       </h3>
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Prices"}
                     </span>
@@ -1082,7 +1057,7 @@ export default function Insights() {
                       {"31%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Booking or moving a visit"}
                     </span>
@@ -1094,7 +1069,7 @@ export default function Insights() {
                       {"27%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Timings and location"}
                     </span>
@@ -1106,7 +1081,7 @@ export default function Insights() {
                       {"18%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Follow-up on a past chat"}
                     </span>
@@ -1118,7 +1093,7 @@ export default function Insights() {
                       {"12%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Complaint or refund"}
                     </span>
@@ -1130,7 +1105,7 @@ export default function Insights() {
                       {"6%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "190px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Other"}
                     </span>
@@ -1154,7 +1129,7 @@ export default function Insights() {
                       </span>
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"English"}
                     </span>
@@ -1166,7 +1141,7 @@ export default function Insights() {
                       {"62%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Spanish"}
                     </span>
@@ -1178,7 +1153,7 @@ export default function Insights() {
                       {"31%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"French · off"}
                     </span>
@@ -1190,7 +1165,7 @@ export default function Insights() {
                       {"5%"}
                     </span>
                   </div>
-                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "14px" }}>
                     <span>
                       {"Arabic · off"}
                     </span>
@@ -1250,7 +1225,7 @@ export default function Insights() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "9px 0" }}>
-                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "12px", background: "var(--soft)", color: "var(--text)" }}>
                         {"P"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
@@ -1272,7 +1247,7 @@ export default function Insights() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
-                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "12px", background: "var(--soft)", color: "var(--text)" }}>
                         {"+"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
@@ -1294,7 +1269,7 @@ export default function Insights() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
-                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "28px", height: "28px", fontSize: "12px", background: "var(--soft)", color: "var(--text)" }}>
                         {"K"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
@@ -1319,9 +1294,6 @@ export default function Insights() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

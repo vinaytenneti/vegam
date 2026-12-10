@@ -5,6 +5,12 @@ export default function Person() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <Link href="/app/people/" style={{ color: "var(--mut)" }}>
               {"People"}
@@ -18,6 +24,9 @@ export default function Person() {
           </h1>
           <span style={{ flex: "1" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -28,7 +37,7 @@ export default function Person() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -64,7 +73,7 @@ export default function Person() {
                     </span>
                   </div>
                   <div className="fact">
-                    <span style={{ width: "110px", flex: "none", fontSize: "12.5px", color: "var(--mut)", paddingTop: "1px" }}>
+                    <span style={{ width: "110px", flex: "none", fontSize: "13px", color: "var(--mut)", paddingTop: "1px" }}>
                       {"Name"}
                     </span>
                     <span style={{ flex: "1" }}>
@@ -83,7 +92,7 @@ export default function Person() {
                     </span>
                   </div>
                   <div className="fact">
-                    <span style={{ width: "110px", flex: "none", fontSize: "12.5px", color: "var(--mut)", paddingTop: "1px" }}>
+                    <span style={{ width: "110px", flex: "none", fontSize: "13px", color: "var(--mut)", paddingTop: "1px" }}>
                       {"Language"}
                     </span>
                     <span style={{ flex: "1" }}>
@@ -102,7 +111,7 @@ export default function Person() {
                     </span>
                   </div>
                   <div className="fact">
-                    <span style={{ width: "110px", flex: "none", fontSize: "12.5px", color: "var(--mut)", paddingTop: "1px" }}>
+                    <span style={{ width: "110px", flex: "none", fontSize: "13px", color: "var(--mut)", paddingTop: "1px" }}>
                       {"Group size"}
                     </span>
                     <span style={{ flex: "1" }}>
@@ -128,7 +137,7 @@ export default function Person() {
                     </span>
                   </div>
                   <div className="fact">
-                    <span style={{ width: "110px", flex: "none", fontSize: "12.5px", color: "var(--mut)", paddingTop: "1px" }}>
+                    <span style={{ width: "110px", flex: "none", fontSize: "13px", color: "var(--mut)", paddingTop: "1px" }}>
                       {"Prefers"}
                     </span>
                     <span style={{ flex: "1" }}>
@@ -147,7 +156,7 @@ export default function Person() {
                     </span>
                   </div>
                   <div className="fact">
-                    <span style={{ width: "110px", flex: "none", fontSize: "12.5px", color: "var(--mut)", paddingTop: "1px" }}>
+                    <span style={{ width: "110px", flex: "none", fontSize: "13px", color: "var(--mut)", paddingTop: "1px" }}>
                       {"Interested in"}
                     </span>
                     <span style={{ flex: "1" }}>
@@ -178,7 +187,7 @@ export default function Person() {
                           </path>
                         </svg>
                       </span>
-                      <span style={{ fontSize: "13.5px", lineHeight: "1.5" }}>
+                      <span style={{ fontSize: "14px", lineHeight: "1.5" }}>
                         <b style={{ fontWeight: "600" }}>
                           {"Open loop closed today."}
                         </b>
@@ -210,7 +219,7 @@ export default function Person() {
                         </span>
                         <span style={{ flex: "1" }}>
                           <span style={{ display: "flex", justifyContent: "space-between", gap: "10px" }}>
-                            <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                            <b style={{ fontWeight: "500", fontSize: "14px" }}>
                               {"Today, 6:12 PM · call 0:41"}
                             </b>
                             <span className="bd good">
@@ -231,7 +240,7 @@ export default function Person() {
                         </span>
                         <span style={{ flex: "1" }}>
                           <span style={{ display: "flex", justifyContent: "space-between", gap: "10px" }}>
-                            <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                            <b style={{ fontWeight: "500", fontSize: "14px" }}>
                               {"Today, 6:13 PM · WhatsApp"}
                             </b>
                           </span>
@@ -249,7 +258,7 @@ export default function Person() {
                         </span>
                         <span style={{ flex: "1" }}>
                           <span style={{ display: "flex", justifyContent: "space-between", gap: "10px" }}>
-                            <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                            <b style={{ fontWeight: "500", fontSize: "14px" }}>
                               {"14 May · WhatsApp"}
                             </b>
                           </span>
@@ -267,7 +276,7 @@ export default function Person() {
                         </span>
                         <span style={{ flex: "1" }}>
                           <span style={{ display: "flex", justifyContent: "space-between", gap: "10px" }}>
-                            <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                            <b style={{ fontWeight: "500", fontSize: "14px" }}>
                               {"14 May · call 1:52"}
                             </b>
                             <span className="bd acc">
@@ -293,7 +302,7 @@ export default function Person() {
                       <b style={{ display: "block", fontSize: "18px", fontWeight: "600" }} data-s="s16">
                         {"Ryan Mitchell"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"+1 415 ••• ••21 · since May"}
                       </span>
                     </span>
@@ -319,7 +328,7 @@ export default function Person() {
                   <span className="pt">
                     {"IF RYAN CALLS TOMORROW, VEGHAM SAYS"}
                   </span>
-                  <div style={{ padding: "12px 14px", borderRadius: "12px", border: "1px solid var(--line)", fontSize: "13.5px", lineHeight: "1.55" }}>
+                  <div style={{ padding: "12px 14px", borderRadius: "12px", border: "1px solid var(--line)", fontSize: "14px", lineHeight: "1.55" }}>
                     {"“Hi Ryan! All set for Saturday at 10 with your group of 5?”"}
                   </div>
                 </div>
@@ -363,9 +372,6 @@ export default function Person() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

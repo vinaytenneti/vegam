@@ -32,12 +32,12 @@ export default function SetupBusiness() {
                 <h1 className="hero" style={{ margin: "0", fontSize: "38px", fontWeight: "400", lineHeight: "1.12" }}>
                   {"Let’s teach Vegham about your business"}
                 </h1>
-                <p style={{ margin: "10px 0 0", fontSize: "16px", color: "var(--mut)" }}>
+                <p style={{ margin: "10px 0 0", fontSize: "17px", color: "var(--mut)" }}>
                   {"Paste your website. Vegham reads it and learns your hours, prices and common questions."}
                 </p>
               </div>
               <div style={{ display: "flex", gap: "8px" }}>
-                <span className="fld" style={{ flex: "1", height: "54px", borderRadius: "14px", fontSize: "16px", gap: "10px" }}>
+                <span className="fld" style={{ flex: "1", height: "54px", borderRadius: "16px", fontSize: "17px", gap: "10px" }}>
                   <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="12" cy="12" r="9">
                     </circle>
@@ -73,7 +73,7 @@ export default function SetupBusiness() {
                     <span className="v" style={{ color: "var(--text)" }}>
                       {"Nila & Co"}
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
                     </span>
                   </div>
@@ -90,7 +90,7 @@ export default function SetupBusiness() {
                     <span className="v" style={{ color: "var(--text)" }}>
                       {"12, 100 Feet Rd, Downtown"}
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
                     </span>
                   </div>
@@ -107,7 +107,7 @@ export default function SetupBusiness() {
                     <span className="v" style={{ color: "var(--text)" }}>
                       {"Mon–Fri 9–8 · Sat 10–6 · Sun closed"}
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
                     </span>
                   </div>
@@ -124,7 +124,7 @@ export default function SetupBusiness() {
                     <span className="v" style={{ color: "var(--text)" }}>
                       {"12 found · Consultation $80, Group session $35…"}
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
                     </span>
                   </div>
@@ -141,7 +141,7 @@ export default function SetupBusiness() {
                     <span className="v" style={{ color: "var(--text)" }}>
                       {"Parking, walk-ins, payment"}
                     </span>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
                     </span>
                   </div>

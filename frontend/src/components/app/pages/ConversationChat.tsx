@@ -5,10 +5,19 @@ export default function ConversationChat() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Conversations"}
           </h1>
           <span style={{ flex: "1" }}>
+          </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
           </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -20,7 +29,7 @@ export default function ConversationChat() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -75,17 +84,17 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "600", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "600", fontSize: "14px" }}>
                         {"Maya Ortiz"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--warn)" }}>
                         {"12m"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Asked for a price not in your list"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -116,14 +125,14 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "600", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "600", fontSize: "14px" }}>
                         {"P. Okafor"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--warn)" }}>
                         {"25m"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Wants a call back about a refund"}
                     </span>
                   </span>
@@ -147,17 +156,17 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <Link href="/app/conversations/" style={{ cursor: "pointer", fontWeight: "500", fontSize: "13.5px" }}>
+                      <Link href="/app/conversations/" style={{ cursor: "pointer", fontWeight: "500", fontSize: "14px" }}>
                         {"Ryan Mitchell"}
                       </Link>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"6:12 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Booked Sat 10 AM group session"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -186,17 +195,17 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Sofia Martins"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"5:40 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Moved her visit to Friday"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -225,14 +234,14 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"+1 628 ••• ••88"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"3:10 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Missed · texted back in 6 sec"}
                     </span>
                   </span>
@@ -253,14 +262,14 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Anna Rossi"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"1:22 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Asked about prices · sent the list"}
                     </span>
                   </span>
@@ -281,14 +290,14 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Kofi Mensah"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"12:05 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Parking for vans? · couldn’t answer"}
                     </span>
                   </span>
@@ -312,17 +321,17 @@ export default function ConversationChat() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Diana Cole"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"Yesterday"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Confirmed tomorrow’s visit"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -381,7 +390,7 @@ export default function ConversationChat() {
                   {"Done"}
                 </span>
               </div>
-              <div style={{ margin: "14px 28px 0", padding: "12px 16px", borderRadius: "14px", background: "var(--warnbg)", fontSize: "13.5px", display: "flex", alignItems: "center", gap: "12px" }}>
+              <div style={{ margin: "14px 28px 0", padding: "12px 16px", borderRadius: "16px", background: "var(--warnbg)", fontSize: "14px", display: "flex", alignItems: "center", gap: "12px" }}>
                 <span style={{ flex: "1" }}>
                   <b style={{ fontWeight: "600" }}>
                     {"Handed to you"}
@@ -394,58 +403,58 @@ export default function ConversationChat() {
               </div>
               <div style={{ flex: "1", overflow: "hidden", padding: "18px 28px", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: "14px", WebkitMaskImage: "linear-gradient(to bottom, transparent, #000 56px)", maskImage: "linear-gradient(to bottom, transparent, #000 56px)" }} data-s="scroll">
                 <div style={{ display: "flex", gap: "10px", alignItems: "flex-end", maxWidth: "76%" }}>
-                  <span className="av" style={{ width: "28px", height: "28px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
+                  <span className="av" style={{ width: "28px", height: "28px", fontSize: "12px", background: "var(--soft)", color: "var(--text)" }}>
                     {"M"}
                   </span>
                   <div>
-                    <div style={{ background: "var(--soft2)", padding: "10px 14px", borderRadius: "18px 18px 18px 6px", fontSize: "14.5px", lineHeight: "1.5" }}>
+                    <div style={{ background: "var(--soft2)", padding: "10px 14px", borderRadius: "18px 18px 18px 6px", fontSize: "14px", lineHeight: "1.5" }}>
                       {"Hi! Can I come Friday evening instead of Saturday this week?"}
                     </div>
-                    <div style={{ marginTop: "4px", fontSize: "11.5px", color: "var(--mut2)" }}>
+                    <div style={{ marginTop: "4px", fontSize: "12px", color: "var(--mut2)" }}>
                       {"5:51 PM"}
                     </div>
                   </div>
                 </div>
                 <div style={{ alignSelf: "flex-end", maxWidth: "72%", display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-                  <div style={{ marginBottom: "4px", fontSize: "11.5px", color: "var(--mut)" }}>
+                  <div style={{ marginBottom: "4px", fontSize: "12px", color: "var(--mut)" }}>
                     {"Vegham"}
                   </div>
-                  <div style={{ background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)", padding: "10px 14px", borderRadius: "18px 18px 6px 18px", fontSize: "14.5px", lineHeight: "1.5" }}>
+                  <div style={{ background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)", padding: "10px 14px", borderRadius: "18px 18px 6px 18px", fontSize: "14px", lineHeight: "1.5" }}>
                     {"Hi Maya! "}
                     <span className="memtxt">
                       {"Sure, Friday 6 PM with Paula like usual?"}
                     </span>
                   </div>
-                  <div style={{ marginTop: "4px", fontSize: "11.5px", color: "var(--mut2)" }}>
+                  <div style={{ marginTop: "4px", fontSize: "12px", color: "var(--mut2)" }}>
                     {"5:51 PM · Read"}
                   </div>
                 </div>
                 <div style={{ display: "flex", gap: "10px", alignItems: "flex-end", maxWidth: "76%" }}>
-                  <span className="av" style={{ width: "28px", height: "28px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
+                  <span className="av" style={{ width: "28px", height: "28px", fontSize: "12px", background: "var(--soft)", color: "var(--text)" }}>
                     {"M"}
                   </span>
                   <div>
-                    <div style={{ background: "var(--soft2)", padding: "10px 14px", borderRadius: "18px 18px 18px 6px", fontSize: "14.5px", lineHeight: "1.5" }}>
+                    <div style={{ background: "var(--soft2)", padding: "10px 14px", borderRadius: "18px 18px 18px 6px", fontSize: "14px", lineHeight: "1.5" }}>
                       {"Yes. Also my sister wants to join. How much for two of us, 4 sessions each?"}
                     </div>
-                    <div style={{ marginTop: "4px", fontSize: "11.5px", color: "var(--mut2)" }}>
+                    <div style={{ marginTop: "4px", fontSize: "12px", color: "var(--mut2)" }}>
                       {"5:53 PM"}
                     </div>
                   </div>
                 </div>
                 <div style={{ alignSelf: "flex-end", maxWidth: "72%", display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-                  <div style={{ marginBottom: "4px", fontSize: "11.5px", color: "var(--mut)" }}>
+                  <div style={{ marginBottom: "4px", fontSize: "12px", color: "var(--mut)" }}>
                     {"Vegham"}
                   </div>
-                  <div style={{ background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)", padding: "10px 14px", borderRadius: "18px 18px 6px 18px", fontSize: "14.5px", lineHeight: "1.5" }}>
+                  <div style={{ background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)", padding: "10px 14px", borderRadius: "18px 18px 6px 18px", fontSize: "14px", lineHeight: "1.5" }}>
                     {"Let me check that price with the team. Someone will reply in a few minutes."}
                   </div>
-                  <div style={{ marginTop: "4px", fontSize: "11.5px", color: "var(--mut2)" }}>
+                  <div style={{ marginTop: "4px", fontSize: "12px", color: "var(--mut2)" }}>
                     {"5:53 PM · Read"}
                   </div>
                 </div>
               </div>
-              <div style={{ margin: "0 28px 10px", padding: "12px 14px", borderRadius: "14px", border: "1px dashed var(--line)" }}>
+              <div style={{ margin: "0 28px 10px", padding: "12px 14px", borderRadius: "16px", border: "1px dashed var(--line)" }}>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   <b style={{ color: "var(--text)", fontWeight: "600" }}>
                     {"Suggested reply"}
@@ -587,9 +596,6 @@ export default function ConversationChat() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

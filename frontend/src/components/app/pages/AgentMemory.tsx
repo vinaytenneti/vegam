@@ -5,6 +5,12 @@ export default function AgentMemory() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -31,6 +37,9 @@ export default function AgentMemory() {
           </span>
           <span style={{ width: "1px", height: "22px", background: "var(--line)", margin: "0 4px" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -41,7 +50,7 @@ export default function AgentMemory() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -64,7 +73,7 @@ export default function AgentMemory() {
                       <div className="hero" style={{ fontSize: "30px" }}>
                         {"1,284"}
                       </div>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"people it knows"}
                       </span>
                     </div>
@@ -72,7 +81,7 @@ export default function AgentMemory() {
                       <div className="hero" style={{ fontSize: "30px" }}>
                         {"412"}
                       </div>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"recognised when they called back this month"}
                       </span>
                     </div>
@@ -80,7 +89,7 @@ export default function AgentMemory() {
                       <div className="hero" style={{ fontSize: "30px" }}>
                         {"23"}
                       </div>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"unfinished conversations it will bring up"}
                       </span>
                     </div>
@@ -90,7 +99,7 @@ export default function AgentMemory() {
                       <b style={{ fontSize: "15px", fontWeight: "600" }}>
                         {"What it remembers"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"across everyone"}
                       </span>
                     </div>
@@ -174,7 +183,7 @@ export default function AgentMemory() {
                       <b style={{ fontSize: "15px", fontWeight: "600" }}>
                         {"Recently learned"}
                       </b>
-                      <Link href="/app/people/" style={{ cursor: "pointer", fontSize: "12.5px", fontWeight: "500" }}>
+                      <Link href="/app/people/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
                         {"All people →"}
                       </Link>
                     </div>
@@ -184,7 +193,7 @@ export default function AgentMemory() {
                           {"S"}
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
-                          <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                          <b style={{ fontWeight: "500", fontSize: "14px" }}>
                             {"Sofia Martins"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
@@ -200,7 +209,7 @@ export default function AgentMemory() {
                           {"A"}
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
-                          <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                          <b style={{ fontWeight: "500", fontSize: "14px" }}>
                             {"Anna Rossi"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
@@ -216,7 +225,7 @@ export default function AgentMemory() {
                           {"K"}
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
-                          <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                          <b style={{ fontWeight: "500", fontSize: "14px" }}>
                             {"Kofi Mensah"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
@@ -232,7 +241,7 @@ export default function AgentMemory() {
                           {"N"}
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
-                          <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                          <b style={{ fontWeight: "500", fontSize: "14px" }}>
                             {"Nora Klein"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
@@ -248,7 +257,7 @@ export default function AgentMemory() {
                           {"D"}
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
-                          <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                          <b style={{ fontWeight: "500", fontSize: "14px" }}>
                             {"Diana Cole"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
@@ -268,12 +277,12 @@ export default function AgentMemory() {
                       <b style={{ fontSize: "14px", fontWeight: "600" }}>
                         {"Not sure · please check"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"2"}
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 0" }}>
-                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "10px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
                         {"K"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
@@ -284,15 +293,15 @@ export default function AgentMemory() {
                           {"Heard two numbers on the last call"}
                         </span>
                       </span>
-                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "12.5px" }}>
+                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "13px" }}>
                         {"Confirm"}
                       </span>
-                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "12.5px" }}>
+                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "13px" }}>
                         {"Fix"}
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 0", borderTop: "1px solid var(--line)" }}>
-                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "10px", background: "var(--soft)", color: "var(--text)" }}>
+                      <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>
                         {"+"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
@@ -303,10 +312,10 @@ export default function AgentMemory() {
                           {"Same number, different name"}
                         </span>
                       </span>
-                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "12.5px" }}>
+                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "13px" }}>
                         {"Confirm"}
                       </span>
-                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "12.5px" }}>
+                      <span className="obtn" style={{ height: "30px", padding: "0 10px", fontSize: "13px" }}>
                         {"Fix"}
                       </span>
                     </div>
@@ -324,7 +333,7 @@ export default function AgentMemory() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Naturally"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Picks up where you left off"}
                         </span>
                       </span>
@@ -336,7 +345,7 @@ export default function AgentMemory() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Quietly"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Uses it to help faster, never mentions the past"}
                         </span>
                       </span>
@@ -348,7 +357,7 @@ export default function AgentMemory() {
                         <b style={{ display: "block", fontWeight: "500" }}>
                           {"Off"}
                         </b>
-                        <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                        <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                           {"Everyone is a new caller"}
                         </span>
                       </span>
@@ -401,9 +410,6 @@ export default function AgentMemory() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

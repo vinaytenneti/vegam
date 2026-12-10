@@ -5,6 +5,12 @@ export default function AgentKnowledge() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -18,6 +24,9 @@ export default function AgentKnowledge() {
           </h1>
           <span style={{ flex: "1" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -28,7 +37,7 @@ export default function AgentKnowledge() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -187,7 +196,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span>
-                        <b style={{ display: "block", fontWeight: "600", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                           {"Paste a link"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -203,7 +212,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span>
-                        <b style={{ display: "block", fontWeight: "600", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                           {"Upload a file"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -219,7 +228,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span>
-                        <b style={{ display: "block", fontWeight: "600", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
                           {"Type an answer"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -299,7 +308,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"nilaandco.com"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -317,7 +326,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Price list.pdf"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
@@ -335,7 +344,7 @@ export default function AgentKnowledge() {
                         </svg>
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
                           {"Google listing"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--text)" }}>
@@ -363,14 +372,14 @@ export default function AgentKnowledge() {
                       <b style={{ fontSize: "14px", fontWeight: "600" }}>
                         {"Always and never"}
                       </b>
-                      <span style={{ fontSize: "12.5px", fontWeight: "500" }}>
+                      <span style={{ fontSize: "13px", fontWeight: "500" }}>
                         {"+ Add rule"}
                       </span>
                     </div>
-                    <span style={{ display: "block", fontSize: "12.5px", color: "var(--mut)", margin: "2px 0 6px" }}>
+                    <span style={{ display: "block", fontSize: "13px", color: "var(--mut)", margin: "2px 0 6px" }}>
                       {"Rules it follows on every call"}
                     </span>
-                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px" }}>
+                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "14px" }}>
                       <span style={{ width: "52px", flex: "none", fontSize: "12px", fontWeight: "600", color: "#10B981" }}>
                         {"Always"}
                       </span>
@@ -378,7 +387,7 @@ export default function AgentKnowledge() {
                         {"Say prices include tax"}
                       </span>
                     </div>
-                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px", borderTop: "1px solid var(--line)" }}>
+                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "14px", borderTop: "1px solid var(--line)" }}>
                       <span style={{ width: "52px", flex: "none", fontSize: "12px", fontWeight: "600", color: "#10B981" }}>
                         {"Always"}
                       </span>
@@ -386,7 +395,7 @@ export default function AgentKnowledge() {
                         {"Offer the next free slot if one is full"}
                       </span>
                     </div>
-                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px", borderTop: "1px solid var(--line)" }}>
+                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "14px", borderTop: "1px solid var(--line)" }}>
                       <span style={{ width: "52px", flex: "none", fontSize: "12px", fontWeight: "600", color: "var(--text)" }}>
                         {"Never"}
                       </span>
@@ -394,7 +403,7 @@ export default function AgentKnowledge() {
                         {"Promise a discount over 10%"}
                       </span>
                     </div>
-                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px", borderTop: "1px solid var(--line)" }}>
+                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "14px", borderTop: "1px solid var(--line)" }}>
                       <span style={{ width: "52px", flex: "none", fontSize: "12px", fontWeight: "600", color: "var(--text)" }}>
                         {"Never"}
                       </span>
@@ -402,7 +411,7 @@ export default function AgentKnowledge() {
                         {"Give medical, legal or money advice"}
                       </span>
                     </div>
-                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px", borderTop: "1px solid var(--line)" }}>
+                    <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "14px", borderTop: "1px solid var(--line)" }}>
                       <span style={{ width: "52px", flex: "none", fontSize: "12px", fontWeight: "600", color: "var(--text)" }}>
                         {"Never"}
                       </span>
@@ -414,9 +423,6 @@ export default function AgentKnowledge() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

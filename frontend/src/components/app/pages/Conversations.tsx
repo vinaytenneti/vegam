@@ -5,10 +5,19 @@ export default function Conversations() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0" }}>
             {"Conversations"}
           </h1>
           <span style={{ flex: "1" }}>
+          </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
           </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -20,7 +29,7 @@ export default function Conversations() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -75,17 +84,17 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <Link href="/app/conversations/chat/" style={{ cursor: "pointer", fontWeight: "600", fontSize: "13.5px" }}>
+                      <Link href="/app/conversations/chat/" style={{ cursor: "pointer", fontWeight: "600", fontSize: "14px" }}>
                         {"Maya Ortiz"}
                       </Link>
-                      <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--warn)" }}>
                         {"12m"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Asked for a price not in your list"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -116,14 +125,14 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "600", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "600", fontSize: "14px" }}>
                         {"P. Okafor"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--warn)" }}>
                         {"25m"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Wants a call back about a refund"}
                     </span>
                   </span>
@@ -147,17 +156,17 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Ryan Mitchell"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"6:12 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Booked Sat 10 AM group session"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -186,17 +195,17 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Sofia Martins"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"5:40 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Moved her visit to Friday"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -225,14 +234,14 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"+1 628 ••• ••88"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"3:10 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Missed · texted back in 6 sec"}
                     </span>
                   </span>
@@ -253,14 +262,14 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Anna Rossi"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"1:22 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Asked about prices · sent the list"}
                     </span>
                   </span>
@@ -281,14 +290,14 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Kofi Mensah"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"12:05 PM"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Parking for vans? · couldn’t answer"}
                     </span>
                   </span>
@@ -312,17 +321,17 @@ export default function Conversations() {
                   </span>
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
-                      <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ fontWeight: "500", fontSize: "14px" }}>
                         {"Diana Cole"}
                       </b>
-                      <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
+                      <span style={{ fontSize: "12px", color: "var(--mut2)" }}>
                         {"Yesterday"}
                       </span>
                     </span>
-                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "12.5px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <span style={{ display: "block", width: "100%", marginTop: "2px", fontSize: "13px", color: "var(--mut)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {"Confirmed tomorrow’s visit"}
                     </span>
-                    <span className="mem" style={{ height: "20px", fontSize: "11px", padding: "0 7px", marginTop: "6px" }}>
+                    <span className="mem" style={{ height: "20px", fontSize: "12px", padding: "0 7px", marginTop: "6px" }}>
                       <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
                         </path>
@@ -397,7 +406,7 @@ export default function Conversations() {
                       {"Booked"}
                     </span>
                   </div>
-                  <p style={{ margin: "8px 0 0", fontSize: "15.5px", lineHeight: "1.6" }}>
+                  <p style={{ margin: "8px 0 0", fontSize: "15px", lineHeight: "1.6" }}>
                     {"Ryan came back about the weekend group sessions he asked about in May. Group is now 5 people. Vegham booked "}
                     <b style={{ fontWeight: "600" }}>
                       {"Saturday 10 AM for 5 ($175)"}
@@ -574,7 +583,7 @@ export default function Conversations() {
                     <span style={{ width: "3px", height: "14px", borderRadius: "2px", background: "var(--line)" }}>
                     </span>
                   </span>
-                  <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                  <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"0:12 / 0:41"}
                   </span>
                 </div>
@@ -603,7 +612,7 @@ export default function Conversations() {
                           {"Vegham"}
                         </span>
                       </span>
-                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "14px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                         <span className="memtxt">
                           {"Hi Ryan, good to hear from you again!"}
                         </span>
@@ -623,7 +632,7 @@ export default function Conversations() {
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                         {"Ryan"}
                       </span>
-                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "14px", fontSize: "14px", lineHeight: "1.55", background: "var(--soft2)" }}>
+                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.55", background: "var(--soft2)" }}>
                         {"Yeah, actually yes. Now we are 5 people. Is Saturday morning possible?"}
                       </div>
                     </div>
@@ -641,7 +650,7 @@ export default function Conversations() {
                           {"Vegham"}
                         </span>
                       </span>
-                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "14px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                         {"Yes, Saturday 10 AM has room for 5. It’s $35 per person, so $175. "}
                         <span className="memtxt">
                           {"Should I send the details on WhatsApp like last time?"}
@@ -657,7 +666,7 @@ export default function Conversations() {
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                         {"Ryan"}
                       </span>
-                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "14px", fontSize: "14px", lineHeight: "1.55", background: "var(--soft2)" }}>
+                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.55", background: "var(--soft2)" }}>
                         {"Yes please. Book it."}
                       </div>
                     </div>
@@ -675,7 +684,7 @@ export default function Conversations() {
                           {"Vegham"}
                         </span>
                       </span>
-                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "14px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                      <div style={{ marginTop: "4px", padding: "9px 13px", borderRadius: "16px", fontSize: "14px", lineHeight: "1.55", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                         {"Done. Saturday 10 AM for 5, under Ryan. Details are on WhatsApp now. See you then!"}
                       </div>
                     </div>
@@ -817,9 +826,6 @@ export default function Conversations() {
                 </span>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

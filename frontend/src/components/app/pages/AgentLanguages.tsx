@@ -5,6 +5,12 @@ export default function AgentLanguages() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -26,6 +32,9 @@ export default function AgentLanguages() {
           </span>
           <span style={{ width: "1px", height: "22px", background: "var(--line)", margin: "0 4px" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -36,7 +45,7 @@ export default function AgentLanguages() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -57,7 +66,7 @@ export default function AgentLanguages() {
                   <div className="rc" style={{ padding: "22px 24px", display: "flex", flexDirection: "column", gap: "14px" }}>
                     <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
                       <span style={{ flex: "1" }}>
-                        <b style={{ display: "block", fontSize: "16px", fontWeight: "600" }}>
+                        <b style={{ display: "block", fontSize: "17px", fontWeight: "600" }}>
                           {"It talks the way your caller talks"}
                         </b>
                         <span style={{ fontSize: "13px", color: "var(--mut)" }}>
@@ -136,7 +145,7 @@ export default function AgentLanguages() {
                           <b style={{ display: "block", fontWeight: "500" }}>
                             {"Answer in the caller’s language"}
                           </b>
-                          <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                          <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                             {"From their first few words"}
                           </span>
                         </span>
@@ -148,7 +157,7 @@ export default function AgentLanguages() {
                           <b style={{ display: "block", fontWeight: "500" }}>
                             {"Switch when asked"}
                           </b>
-                          <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                          <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                             {"“Can you speak English?” · “¿Habla español?”"}
                           </span>
                         </span>
@@ -160,7 +169,7 @@ export default function AgentLanguages() {
                           <b style={{ display: "block", fontWeight: "500" }}>
                             {"Offer another language if they seem lost"}
                           </b>
-                          <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                          <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                             {"After a repeat or a long pause"}
                           </span>
                         </span>
@@ -172,7 +181,7 @@ export default function AgentLanguages() {
                           <b style={{ display: "block", fontWeight: "500" }}>
                             {"Remember each person’s language"}
                           </b>
-                          <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                          <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                             {"Starts in it next time"}
                           </span>
                         </span>
@@ -186,7 +195,7 @@ export default function AgentLanguages() {
                       <b style={{ fontSize: "14px", fontWeight: "600" }}>
                         {"What callers spoke this month"}
                       </b>
-                      <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
+                      <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                         {"486 calls"}
                       </span>
                     </div>
@@ -240,7 +249,7 @@ export default function AgentLanguages() {
                         </span>
                       </div>
                     </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "8px", paddingTop: "8px", borderTop: "1px solid var(--line)", fontSize: "12.5px" }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "8px", paddingTop: "8px", borderTop: "1px solid var(--line)", fontSize: "13px" }}>
                       <span style={{ flex: "1", color: "var(--mut)" }}>
                         {"24 callers tried French. Vegham answered them in English."}
                       </span>
@@ -346,7 +355,7 @@ export default function AgentLanguages() {
                     <b style={{ fontSize: "14px", fontWeight: "600" }}>
                       {"Try it"}
                     </b>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", marginTop: "-8px" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", marginTop: "-8px" }}>
                       {"Say or type anything, in any language"}
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 12px", borderRadius: "12px", border: "1px solid var(--line)" }}>
@@ -381,15 +390,15 @@ export default function AgentLanguages() {
                       <b style={{ fontSize: "14px", fontWeight: "600" }}>
                         {"How it says your words"}
                       </b>
-                      <span style={{ fontSize: "12.5px", fontWeight: "500" }}>
+                      <span style={{ fontSize: "13px", fontWeight: "500" }}>
                         {"+ Add word"}
                       </span>
                     </div>
-                    <span style={{ display: "block", fontSize: "12.5px", color: "var(--mut)", margin: "2px 0 6px" }}>
+                    <span style={{ display: "block", fontSize: "13px", color: "var(--mut)", margin: "2px 0 6px" }}>
                       {"Names, prices and numbers, said the way you say them"}
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0" }}>
-                      <b style={{ width: "110px", fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ width: "110px", fontWeight: "500", fontSize: "14px" }}>
                         {"Nila & Co"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
@@ -403,7 +412,7 @@ export default function AgentLanguages() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
-                      <b style={{ width: "110px", fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ width: "110px", fontWeight: "500", fontSize: "14px" }}>
                         {"Paula"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
@@ -417,7 +426,7 @@ export default function AgentLanguages() {
                       </span>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
-                      <b style={{ width: "110px", fontWeight: "500", fontSize: "13.5px" }}>
+                      <b style={{ width: "110px", fontWeight: "500", fontSize: "14px" }}>
                         {"$120"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
@@ -434,9 +443,6 @@ export default function AgentLanguages() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>

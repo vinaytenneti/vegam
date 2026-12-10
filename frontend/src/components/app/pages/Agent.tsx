@@ -5,6 +5,12 @@ export default function Agent() {
   return (
       <main style={{ flex: "1", minWidth: "0", height: "100%", display: "flex", flexDirection: "column", background: "var(--bg)" }}>
         <div className="tb" style={{ height: "60px", flex: "none", display: "flex", alignItems: "center", gap: "8px", padding: "0 20px 0 32px", borderBottom: "1px solid var(--line)", background: "var(--bg)" }}>
+          <label htmlFor="ov-nav" className="ibtn mnav" aria-label="Open menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16">
+              </path>
+            </svg>
+          </label>
           <h1 style={{ fontSize: "15px", fontWeight: "600", margin: "0", display: "flex", alignItems: "center" }}>
             <span style={{ color: "var(--mut)" }}>
               {"Your agent"}
@@ -26,6 +32,9 @@ export default function Agent() {
           </span>
           <span style={{ width: "1px", height: "22px", background: "var(--line)", margin: "0 4px" }}>
           </span>
+          <span className="smp" style={{ marginRight: "4px" }}>
+            {"Sample data"}
+          </span>
           <label htmlFor="ov-pal" className="fld" style={{ width: "240px", height: "36px", gap: "8px", color: "var(--mut2)", cursor: "pointer" }}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="11" cy="11" r="7">
@@ -36,7 +45,7 @@ export default function Agent() {
             <span>
               {"Search"}
             </span>
-            <span style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
+            <span style={{ marginLeft: "auto", fontSize: "12px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
               {"⌘K"}
             </span>
           </label>
@@ -53,7 +62,7 @@ export default function Agent() {
           <div style={{ display: "flex", flexDirection: "column", height: "100%", position: "relative" }}>
             <div style={{ flex: "1", display: "flex", minHeight: "0" }}>
               <div style={{ flex: "1", minWidth: "0", overflow: "hidden", padding: "18px 32px" }} data-s="scroll">
-                <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 16px", borderRadius: "14px", border: "1px solid var(--line)" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 16px", borderRadius: "16px", border: "1px solid var(--line)" }}>
                   <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", fontSize: "13px" }}>
                     <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#10B981" }}>
                     </span>
@@ -290,7 +299,7 @@ export default function Agent() {
                     <b style={{ fontWeight: "600", fontSize: "14px" }}>
                       {"Warm and chatty"}
                     </b>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", lineHeight: "1.5" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
                       {"“Hi there! Lovely to hear from you. How can I help today?”"}
                     </span>
                   </div>
@@ -298,7 +307,7 @@ export default function Agent() {
                     <b style={{ fontWeight: "600", fontSize: "14px" }}>
                       {"Calm and professional"}
                     </b>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", lineHeight: "1.5" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
                       {"“Good evening, Nila & Co. How may I help you?”"}
                     </span>
                   </div>
@@ -306,7 +315,7 @@ export default function Agent() {
                     <b style={{ fontWeight: "600", fontSize: "14px" }}>
                       {"Quick and to the point"}
                     </b>
-                    <span style={{ fontSize: "12.5px", color: "var(--mut)", lineHeight: "1.5" }}>
+                    <span style={{ fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
                       {"“Nila & Co, hi. What do you need?”"}
                     </span>
                   </div>
@@ -320,7 +329,7 @@ export default function Agent() {
                   </span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "14px 16px", border: "1px solid var(--line)", borderRadius: "14px" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "14px 16px", border: "1px solid var(--line)", borderRadius: "16px" }}>
                     <span className="playb">
                       <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M7 5l12 7-12 7z">
@@ -334,7 +343,7 @@ export default function Agent() {
                       {"New callers"}
                     </span>
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "14px 16px", border: "1px solid var(--line)", borderRadius: "14px" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "14px 16px", border: "1px solid var(--line)", borderRadius: "16px" }}>
                     <span className="playb">
                       <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M7 5l12 7-12 7z">
@@ -485,7 +494,7 @@ export default function Agent() {
                 </div>
               </div>
               <div style={{ width: "400px", flex: "none", borderLeft: "1px solid var(--line)", background: "var(--side)", display: "flex", flexDirection: "column", alignItems: "center", padding: "26px 28px", gap: "16px" }}>
-                <span style={{ alignSelf: "stretch", display: "flex", justifyContent: "space-between", fontSize: "12.5px", color: "var(--mut)" }}>
+                <span style={{ alignSelf: "stretch", display: "flex", justifyContent: "space-between", fontSize: "13px", color: "var(--mut)" }}>
                   <span>
                     {"Live preview"}
                   </span>
@@ -519,7 +528,7 @@ export default function Agent() {
                 <span style={{ fontSize: "13px", color: "var(--mut)", marginTop: "-10px" }}>
                   {"Warm voice · warm and chatty · English"}
                 </span>
-                <div style={{ alignSelf: "stretch", display: "flex", alignItems: "center", gap: "12px", padding: "12px 14px", borderRadius: "14px", background: "var(--card)", border: "1px solid var(--line)" }}>
+                <div style={{ alignSelf: "stretch", display: "flex", alignItems: "center", gap: "12px", padding: "12px 14px", borderRadius: "16px", background: "var(--card)", border: "1px solid var(--line)" }}>
                   <span className="playb on">
                     <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="6" y="5" width="4" height="14" rx="1">
@@ -603,10 +612,10 @@ export default function Agent() {
                   </span>
                 </div>
                 <div style={{ alignSelf: "stretch", display: "flex", flexDirection: "column", gap: "8px", marginTop: "4px" }}>
-                  <div style={{ alignSelf: "flex-end", maxWidth: "88%", padding: "9px 12px", borderRadius: "14px", fontSize: "13px", lineHeight: "1.5", background: "var(--soft2)" }}>
+                  <div style={{ alignSelf: "flex-end", maxWidth: "88%", padding: "9px 12px", borderRadius: "16px", fontSize: "13px", lineHeight: "1.5", background: "var(--soft2)" }}>
                     {"Hi, are you open on Sunday?"}
                   </div>
-                  <div style={{ alignSelf: "flex-start", maxWidth: "88%", padding: "9px 12px", borderRadius: "14px", fontSize: "13px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
+                  <div style={{ alignSelf: "flex-start", maxWidth: "88%", padding: "9px 12px", borderRadius: "16px", fontSize: "13px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
                     {"Hi there! Lovely to hear from you. We’re closed on Sundays, but Saturday 10 to 6 is open. Shall I find you a time?"}
                   </div>
                 </div>
@@ -630,9 +639,6 @@ export default function Agent() {
                 </div>
               </div>
             </div>
-            <span className="smp" style={{ position: "absolute", right: "18px", bottom: "10px" }}>
-              {"Sample data"}
-            </span>
           </div>
         </div>
       </main>
