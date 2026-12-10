@@ -1605,3 +1605,125 @@ body {
     padding: 12px 16px;
   }
 }
+
+/* Website on phones (landing, inner pages, sign-in).
+   The menu icon must not share the hero sky's fade-out. */
+.vg-mbtn .vg-sky {
+  animation: none !important;
+  opacity: 1 !important;
+}
+@media (max-width: 760px) {
+  /* scroll-in animations finish early, so labels never sit on top of headings */
+  .vg-rv {
+    animation-range: entry 0% entry 70% !important;
+  }
+  /* comparison tables fit the screen instead of hiding columns off the edge */
+  div[style*="overflow-x:auto"] > table[style*="min-width"] {
+    min-width: 0 !important;
+    table-layout: fixed;
+  }
+  div[style*="overflow-x:auto"] > table[style*="min-width"] :is(th, td) {
+    padding: 10px 4px !important;
+    font-size: 13px !important;
+    line-height: 1.35;
+    overflow-wrap: normal;
+    hyphens: auto;
+  }
+  /* five-column comparisons: smaller type, narrower first column */
+  div[style*="overflow-x:auto"] > table[style*="min-width"]:has(th:nth-child(5)) :is(th, td) {
+    font-size: 11.5px !important;
+    padding: 10px 2px !important;
+  }
+  div[style*="overflow-x:auto"] > table[style*="min-width"]:has(th:nth-child(5)) :is(th, td):first-child {
+    width: 30% !important;
+    font-size: 12.5px !important;
+  }
+  div[style*="overflow-x:auto"] > table[style*="min-width"] :is(th, td):first-child {
+    width: 40% !important;
+    padding-left: 0 !important;
+  }
+  div[style*="overflow-x:auto"] > table[style*="min-width"] thead th {
+    font-size: 14px !important;
+    vertical-align: bottom;
+  }
+  /* sign-in and sign-up: a short picture band, the form right under it */
+  div[style*="min-height:960px"] {
+    min-height: 0 !important;
+  }
+  div[style*="min-height:960px"] > div:first-child {
+    height: 150px;
+    padding: 12px !important;
+    flex-basis: auto !important;
+  }
+  div[style*="min-height:960px"] > div:first-child * {
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+  div[style*="min-height:960px"] > div:last-child {
+    padding: 24px 20px 40px !important;
+  }
+}
+
+/* Setup steps on phones (components/setup). */
+@media (max-width: 760px) {
+  .app:has(.stepbar) > div > div:first-child {
+    padding: 0 16px !important;
+  }
+  .app:has(.stepbar) > div > div:first-child > span:nth-last-child(-n + 2) {
+    display: none;
+  }
+  .app:has(.stepbar) [data-s="scroll"] {
+    padding: 24px 16px 32px !important;
+    overflow: visible !important;
+  }
+  .app:has(.stepbar) h1.hero {
+    font-size: 28px !important;
+  }
+  .app:has(.stepbar) h1.hero + p {
+    font-size: 15px !important;
+  }
+  .app:has(.stepbar) [style*="grid-template-columns"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .app:has(.stepbar) [data-s="scroll"] [style*="display:flex"]:not([style*="flex-direction:column"]) {
+    flex-wrap: wrap;
+  }
+  .app:has(.stepbar) [data-s="scroll"] .fld {
+    flex-basis: 100% !important;
+    min-width: 0;
+  }
+  .app:has(.stepbar) [data-s="scroll"] .fld + .pbtn {
+    width: 100%;
+    justify-content: center;
+  }
+  .app:has(.stepbar) .li {
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+  .app:has(.stepbar) .li .k {
+    width: auto !important;
+    flex: 1;
+  }
+  .app:has(.stepbar) .li .v {
+    order: 5;
+    flex-basis: 100%;
+    padding-left: 27px;
+    white-space: normal !important;
+    font-size: 13px;
+  }
+  .app:has(.stepbar) .pick [style*="flex:1"] {
+    min-width: 0;
+    flex-basis: 200px !important;
+  }
+  .app:has(.stepbar) div,
+  .app:has(.stepbar) span {
+    max-width: 100%;
+  }
+  /* the Back / Continue bar stays reachable */
+  .app:has(.stepbar) > div > div:last-child:not([data-s="scroll"]) {
+    position: sticky;
+    bottom: 0;
+    background: var(--bg);
+    padding: 12px 16px !important;
+  }
+}

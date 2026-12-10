@@ -88,7 +88,7 @@ export default function SetupBusiness() {
                       {"Address"}
                     </span>
                     <span className="v" style={{ color: "var(--text)" }}>
-                      {"12, 100 Feet Rd, Downtown"}
+                      {"12 Market Street, Downtown"}
                     </span>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}
