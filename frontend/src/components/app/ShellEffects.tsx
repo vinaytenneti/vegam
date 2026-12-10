@@ -3,8 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { Toaster, toast } from "@/components/app/Toast";
-
-const THEME_KEY = "vegham-theme";
+import { followSystem } from "@/components/app/settings/theme";
 
 const isMac = () => /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
 
@@ -15,9 +14,10 @@ function fixShortcutLabels() {
   const hits: Text[] = [];
   while (walker.nextNode()) {
     const node = walker.currentNode as Text;
-    if (node.nodeValue?.trim() === "⌘K") hits.push(node);
+    const t = node.nodeValue?.trim();
+    if (t === "⌘K" || t === "⌘ ,") hits.push(node);
   }
-  hits.forEach((node) => (node.nodeValue = "Ctrl K"));
+  hits.forEach((node) => (node.nodeValue = node.nodeValue!.trim() === "⌘K" ? "Ctrl K" : "Ctrl ,"));
 }
 
 /** What a button says when it's pressed in this preview, which has no backend yet. */
@@ -132,7 +132,7 @@ export default function ShellEffects() {
   }, [path]);
 
   useEffect(() => {
-    // Cmd+K or Ctrl+K opens search; Escape closes any open menu or pop-up.
+    // Cmd+K or Ctrl+K opens search, Cmd+, or Ctrl+, opens Settings; Escape closes any open menu or pop-up.
     const onKey = (e: KeyboardEvent) => {
       const pick = (id: string) => {
         const el = document.getElementById(id) as HTMLInputElement | null;
@@ -141,6 +141,9 @@ export default function ShellEffects() {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         pick("ov-pal");
+      } else if ((e.metaKey || e.ctrlKey) && e.key === ",") {
+        e.preventDefault();
+        pick("ov-set");
       } else if (e.key === "Escape") {
         pick("ov-none");
       }
@@ -153,42 +156,8 @@ export default function ShellEffects() {
     };
   }, []);
 
-  useEffect(() => {
-    const light = document.getElementById("th-light") as HTMLInputElement | null;
-    const dark = document.getElementById("th-dark") as HTMLInputElement | null;
-    if (!light || !dark) return;
-    let saved: string | null = null;
-    try {
-      saved = localStorage.getItem(THEME_KEY);
-    } catch {
-      // Storage can be blocked; the system setting is followed instead.
-    }
-    const system = window.matchMedia("(prefers-color-scheme: dark)");
-    const follow = () => {
-      if (saved) return;
-      (system.matches ? dark : light).checked = true;
-    };
-    if (saved === "dark") dark.checked = true;
-    else if (saved === "light") light.checked = true;
-    else follow();
-    system.addEventListener("change", follow);
-
-    const save = () => {
-      saved = dark.checked ? "dark" : "light";
-      try {
-        localStorage.setItem(THEME_KEY, saved);
-      } catch {
-        // Ignored for the same reason.
-      }
-    };
-    light.addEventListener("change", save);
-    dark.addEventListener("change", save);
-    return () => {
-      system.removeEventListener("change", follow);
-      light.removeEventListener("change", save);
-      dark.removeEventListener("change", save);
-    };
-  }, []);
+  // Light, Dark or System (the default, which follows the computer). See settings/theme.ts.
+  useEffect(() => followSystem(), []);
 
   return <Toaster />;
 }

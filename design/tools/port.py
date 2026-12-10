@@ -355,14 +355,21 @@ def port_shell(keys):
             parts.append('<x-slot></x-slot>')
         elif n['tag'] == 'style':
             continue
-        elif n['tag'] == 'input' and re.match(r'(bz|st)-', n['attrs'].get('id', '')):
+        elif n['tag'] == 'input' and re.match(r'(bz|st|s2)-', n['attrs'].get('id', '')):
             continue
+        elif 'ov-set' in cls.split():
+            # Settings is hand-written so it works (components/app/settings/SettingsDialog.tsx).
+            parts.append('<x-settings></x-settings>')
         else:
-            parts.append(k.text(n))
+            # The profile menu's theme switch is hand-written too (Light, Dark, System).
+            parts.append(re.sub(r'<span style="margin-left: auto" class="seg">.*?</span>', '<x-theme></x-theme>', k.text(n), flags=re.S))
     open_tag = k.open_tag(app).replace('height: 960px', 'height: 100dvh; min-height: 720px')
     jsx, conv = to_jsx(open_tag + ''.join(parts) + '</div>', keys, {'a': nav_hook})
     jsx = re.sub(r'<x-slot>\s*</x-slot>', '{children}\n        <ShellEffects />', jsx)
-    imports = 'import type { ReactNode } from "react";\nimport NavLink from "@/components/app/NavLink";\nimport ShellEffects from "@/components/app/ShellEffects";'
+    jsx = re.sub(r'<x-settings>\s*</x-settings>', '<SettingsDialog />', jsx)
+    jsx = re.sub(r'<x-theme>\s*</x-theme>', '<ThemeSwitch />', jsx)
+    imports = ('import type { ReactNode } from "react";\nimport NavLink from "@/components/app/NavLink";\nimport ShellEffects from "@/components/app/ShellEffects";'
+               '\nimport SettingsDialog from "@/components/app/settings/SettingsDialog";\nimport ThemeSwitch from "@/components/app/settings/ThemeSwitch";')
     write('components/app/AppShell.tsx', component('AppShell', 'AppHome (sidebar, profile menu, settings)', jsx, conv, imports, props='{ children }: { children: ReactNode }', wrap=False))
 
 
