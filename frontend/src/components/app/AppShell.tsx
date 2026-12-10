@@ -22,29 +22,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 {"vegham"}
               </Link>
             </span>
-            <label htmlFor="ov-notif" className="ibtn" aria-label="Notifications" style={{ position: "relative" }}>
-              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0">
-                </path>
-              </svg>
-              <span style={{ position: "absolute", top: "7px", right: "8px", width: "7px", height: "7px", borderRadius: "50%", background: "#10B981", boxShadow: "0 0 0 2px var(--bg)" }}>
-              </span>
-            </label>
           </div>
-          <label htmlFor="ov-pal" className="nv hide-col" style={{ border: "1px solid var(--line)", background: "var(--bg)", height: "38px", margin: "2px 0 2px", cursor: "pointer" }}>
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="11" cy="11" r="7">
-              </circle>
-              <path d="m20 20-3.5-3.5">
-              </path>
-            </svg>
-            <span className="lbl">
-              {"Search"}
-            </span>
-            <span className="lbl" style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)", border: "1px solid var(--line)", borderRadius: "6px", padding: "0 6px", lineHeight: "18px" }}>
-              {"⌘K"}
-            </span>
-          </label>
           <button type="button" className="nv hide-col" style={{ border: "1px solid var(--line)", background: "var(--bg)", height: "44px", marginBottom: "4px", width: "100%", textAlign: "left", cursor: "pointer" }}>
             <span style={{ width: "24px", height: "24px", borderRadius: "7px", background: "var(--ink)", color: "var(--inkfg)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "12px", fontWeight: "600", flex: "none" }}>
               {"N"}
@@ -1058,7 +1036,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
         <div className="ov ov-notif" style={{ position: "absolute", inset: "0", zIndex: "30" }}>
           <label htmlFor="ov-none" aria-label="Close notifications" style={{ position: "absolute", inset: "0" }}>
           </label>
-          <div className="popin" role="dialog" aria-label="Notifications" style={{ position: "absolute", left: "272px", top: "12px", width: "400px", borderRadius: "18px", background: "var(--pop)", boxShadow: "var(--shadow)", overflow: "hidden", paddingBottom: "8px" }}>
+          <div className="popin" role="dialog" aria-label="Notifications" style={{ position: "absolute", right: "16px", top: "64px", width: "400px", borderRadius: "18px", background: "var(--pop)", boxShadow: "var(--shadow)", overflow: "hidden", paddingBottom: "8px" }}>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "16px 18px 6px" }}>
               <b style={{ fontSize: "15px", fontWeight: "600" }}>
                 {"Notifications"}
