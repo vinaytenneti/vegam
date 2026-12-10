@@ -127,17 +127,24 @@ header:has(> .vg-hdr-in) {
   .app main [style*="padding:24px 28px"] {
     padding: 16px !important;
   }
-  /* rows of chips, buttons and stats wrap instead of running off the screen */
-  .app main [style*="display:flex"] {
+  /* rows of chips and buttons wrap instead of running off the screen */
+  .app main :is([style*="display:flex"], [style*="display:inline-flex"]):has(> .chip2 ~ .chip2, > .chip ~ .chip, > .bd ~ .bd, > .obtn ~ .obtn, > .obtn ~ .pbtn, > .pbtn ~ .obtn) {
     flex-wrap: wrap;
   }
-  .app main [style*="display:flex"][style*="flex-direction:column"] {
-    flex-wrap: nowrap;
+  /* a row with text and an action: the action stays beside the text if it fits, else drops below */
+  .app main [style*="display:flex"]:not(.tb):has(> [style*="flex:1"] ~ :is(.obtn, .pbtn, .sel, .perm)) {
+    flex-wrap: wrap;
   }
-  .app main table {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
+  .app main [style*="display:flex"]:not(.tb):has(> [style*="flex:1"] ~ :is(.obtn, .pbtn, .sel, .perm)) > [style*="flex:1"] {
+    flex-basis: 150px !important;
+  }
+  /* a row with text and several extras (badges, times, status): the extras go on a line under the text */
+  .app main :is([style*="display:flex"], .li):not(.tb):not([style*="flex-direction:column"]):has(> [style*="flex:1"] ~ * ~ *) {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .app main :is([style*="display:flex"], .li):not(.tb):not([style*="flex-direction:column"]):has(> [style*="flex:1"] ~ * ~ *) > [style*="flex:1"] {
+    flex-basis: 200px !important;
   }
   /* top bar: secondary buttons go, the rest wraps onto a second line if needed */
   .app main .tb {
@@ -174,12 +181,136 @@ header:has(> .vg-hdr-in) {
   .app main [style*="display:flex"]:has(> [style*="width:296px"], > [style*="width:330px"], > [style*="width:340px"], > [style*="width:360px"], > [style*="width:372px"], > [style*="width:400px"]) > * {
     flex: none !important;
   }
-  .app main .list > div {
-    flex-wrap: wrap;
+  /* text in a row shrinks and wraps on its own instead of pushing things off the screen */
+  .app main [style*="display:flex"] > span[style*="flex:1"],
+  .app main [style*="display:flex"] > div[style*="flex:1"] {
+    min-width: 0;
   }
-  /* a text column in a wrapping row keeps a readable width; extra pills drop below it */
-  .app main span[style*="flex:1"][style*="min-width:0"] {
-    flex-basis: 160px !important;
+  /* number strips (People, Follow-ups): two per row */
+  .app main .st {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .app main .st > div,
+  .app main .st > div:first-child {
+    padding: 12px 16px !important;
+    border-left: 0 !important;
+    border-bottom: 1px solid var(--line);
+  }
+  .app main .st > div:nth-child(even) {
+    border-left: 1px solid var(--line) !important;
+  }
+  .app main .st > div:nth-child(3):last-child {
+    grid-column: 1 / -1;
+  }
+  /* the call heat map keeps its hour columns */
+  .app main [style*="grid-template-columns:34px"] {
+    grid-template-columns: 34px repeat(8, minmax(0, 1fr)) !important;
+  }
+  /* tables become a list of cards: name and status on top, the detail underneath */
+  .app main table.tbl2,
+  .app main table.tbl2 tbody {
+    display: block;
+    width: 100%;
+  }
+  .app main table.tbl2 tr:has(> th) {
+    display: none;
+  }
+  .app main table.tbl2 tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 12px;
+    row-gap: 4px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .app main table.tbl2 td {
+    display: block;
+    padding: 0 !important;
+    border: 0 !important;
+    max-width: none !important;
+    white-space: normal;
+  }
+  .app main table.tbl2 td:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .app main table.tbl2 td:nth-child(2) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    padding-left: 42px !important;
+    font-size: 13px;
+  }
+  .app main table.tbl2 td:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+  .app main table.tbl2 td:nth-child(n + 4) {
+    display: none;
+  }
+  /* page greeting and its status pill stack */
+  .app main [style*="align-items:flex-end;justify-content:space-between"] {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+  .app main h1.hero {
+    font-size: 30px !important;
+    line-height: 1.1;
+  }
+  /* status strip on Agent: items wrap, dividers go */
+  .app main [style*="padding:12px 16px;border-radius:16px;border:1px solid var(--line)"] {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .app main [style*="padding:12px 16px;border-radius:16px;border:1px solid var(--line)"] > [style*="width:1px"] {
+    display: none !important;
+  }
+  /* the booking funnel keeps its five steps side by side, smaller */
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+  }
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] > div > div:first-child {
+    font-size: 16px !important;
+  }
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] > div > span {
+    font-size: 11px !important;
+    line-height: 1.3;
+  }
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] [style*="height:110px"] {
+    height: 72px !important;
+  }
+  /* channel summary: the title on its own line, the numbers in a row under it */
+  .app main .rc[style*="align-items:center;gap:24px"] {
+    flex-wrap: wrap;
+    row-gap: 14px;
+  }
+  .app main .rc.rc.rc.rc[style*="align-items:center;gap:24px"] > span[style*="flex:1"][style*="flex:1"] {
+    flex-basis: 100% !important;
+  }
+  /* insight tiles inside a card: one per row */
+  .app main [style*="grid-template-columns:repeat(3"]:has(> [style*="background:var(--soft2)"]) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  /* "also recognised" rows: the name stays on one line, the note takes the rest */
+  .app main [style*="align-items:center;gap:10px;padding:8px 0;font-size:13px"] > :nth-child(2) {
+    white-space: nowrap;
+  }
+  .app main [style*="align-items:center;gap:10px;padding:8px 0;font-size:13px"] > :last-child {
+    flex: 1;
+    min-width: 0;
+  }
+  /* funnel steps: labels on top, bars lined up at the bottom */
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] {
+    align-items: stretch !important;
+  }
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] > div {
+    display: flex;
+    flex-direction: column;
+  }
+  .app main [style*="grid-template-columns:repeat(5, minmax(0, 1fr))"] [style*="height:110px"] {
+    margin-top: auto !important;
   }
 }
 
