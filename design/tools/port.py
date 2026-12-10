@@ -25,7 +25,7 @@ ROUTES = {
     'AppSetup1': '/setup/', 'AppSetup2': '/setup/voice/', 'AppSetup3': '/setup/test-call/', 'AppSetup4': '/setup/go-live/',
     'AppHome': '/app/', 'AppWelcome': '/app/welcome/', 'AppMenu': '/app/', 'AppSettings': '/app/',
     'AppConversations': '/app/conversations/', 'AppConversationChat': '/app/conversations/chat/',
-    'AppPeople': '/app/people/', 'AppPerson': '/app/people/rohan-mehra/', 'AppFollowups': '/app/follow-ups/',
+    'AppPeople': '/app/people/', 'AppPerson': '/app/people/ryan-mitchell/', 'AppFollowups': '/app/follow-ups/',
     'AppInsights': '/app/insights/', 'AppAgent': '/app/agent/', 'AppAgentLanguages': '/app/agent/languages/',
     'AppAgentMemory': '/app/agent/memory/', 'AppChannels': '/app/agent/channels/', 'AppAgentKnowledge': '/app/agent/knowledge/', 'AppAgentTest': '/app/agent/test-call/',
 }
@@ -370,7 +370,7 @@ APP_PAGES = [
     ('AppHome', 'Home', '/app/', 'Home'), ('AppWelcome', 'Welcome', '/app/welcome/', 'Welcome'),
     ('AppConversations', 'Conversations', '/app/conversations/', 'Conversations'),
     ('AppConversationChat', 'ConversationChat', '/app/conversations/chat/', 'Conversations'),
-    ('AppPeople', 'People', '/app/people/', 'People'), ('AppPerson', 'Person', '/app/people/rohan-mehra/', 'Rohan Mehra'),
+    ('AppPeople', 'People', '/app/people/', 'People'), ('AppPerson', 'Person', '/app/people/ryan-mitchell/', 'Ryan Mitchell'),
     ('AppFollowups', 'Followups', '/app/follow-ups/', 'Follow-ups'), ('AppInsights', 'Insights', '/app/insights/', 'Insights'),
     ('AppAgent', 'Agent', '/app/agent/', 'Your agent'), ('AppAgentLanguages', 'AgentLanguages', '/app/agent/languages/', 'Languages'),
     ('AppAgentMemory', 'AgentMemory', '/app/agent/memory/', 'Memory'), ('AppAgentKnowledge', 'AgentKnowledge', '/app/agent/knowledge/', 'Knowledge'),

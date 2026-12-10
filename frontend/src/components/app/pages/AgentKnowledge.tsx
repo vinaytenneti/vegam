@@ -249,7 +249,7 @@ export default function AgentKnowledge() {
                           {"Is there parking?"}
                         </b>
                         <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                          {"Free parking behind the building, enter from 7th Cross."}
+                          {"Free parking behind the building, enter from 7th Street."}
                         </span>
                       </span>
                       <span className="src">
@@ -275,7 +275,7 @@ export default function AgentKnowledge() {
                           {"Group sessions?"}
                         </b>
                         <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                          {"Saturdays 9 AM – 2 PM, up to 8 people, ₹350 each."}
+                          {"Saturdays 9 AM – 2 PM, up to 8 people, $35 each."}
                         </span>
                       </span>
                       <span className="src">
@@ -300,7 +300,7 @@ export default function AgentKnowledge() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                          {"nilaandco.in"}
+                          {"nilaandco.com"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Read 2 days ago · 14 pages"}
@@ -375,7 +375,7 @@ export default function AgentKnowledge() {
                         {"Always"}
                       </span>
                       <span>
-                        {"Say prices include GST"}
+                        {"Say prices include tax"}
                       </span>
                     </div>
                     <div style={{ display: "flex", gap: "10px", padding: "8px 0", fontSize: "13.5px", borderTop: "1px solid var(--line)" }}>

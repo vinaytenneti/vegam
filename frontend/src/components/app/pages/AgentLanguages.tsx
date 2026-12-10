@@ -61,7 +61,7 @@ export default function AgentLanguages() {
                           {"It talks the way your caller talks"}
                         </b>
                         <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                          {"Hear a caller switch from English to Hindi mid-call"}
+                          {"Hear a caller switch from English to Spanish mid-call"}
                         </span>
                       </span>
                       <span className="pbtn">
@@ -86,7 +86,7 @@ export default function AgentLanguages() {
                           {"Caller"}
                         </span>
                         <span style={{ flex: "1", fontSize: "14px", lineHeight: "1.5" }}>
-                          {"Sorry… Hindi mein baat kar sakte hain?"}
+                          {"Sorry… ¿podemos hablar en español?"}
                         </span>
                       </div>
                       <div style={{ display: "flex", gap: "12px", alignItems: "flex-start" }}>
@@ -94,7 +94,7 @@ export default function AgentLanguages() {
                           {"Vegham"}
                         </span>
                         <span style={{ flex: "1", fontSize: "14px", lineHeight: "1.5" }}>
-                          {"Bilkul! Bataiye, main aapki kaise madad kar sakti hoon? "}
+                          {"¡Claro! Dígame, ¿en qué le puedo ayudar? "}
                           <span className="src">
                             <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                               <path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8">
@@ -102,7 +102,7 @@ export default function AgentLanguages() {
                               <path d="M13 21l4-9 4 9M14.5 18h5">
                               </path>
                             </svg>
-                            {"Switched to Hindi"}
+                            {"Switched to Spanish"}
                           </span>
                         </span>
                       </div>
@@ -111,7 +111,7 @@ export default function AgentLanguages() {
                           {"Caller"}
                         </span>
                         <span style={{ flex: "1", fontSize: "14px", lineHeight: "1.5" }}>
-                          {"Saturday ko slot hai?"}
+                          {"¿Hay hueco el sábado?"}
                         </span>
                       </div>
                       <div style={{ display: "flex", gap: "12px", alignItems: "flex-start" }}>
@@ -119,7 +119,7 @@ export default function AgentLanguages() {
                           {"Vegham"}
                         </span>
                         <span style={{ flex: "1", fontSize: "14px", lineHeight: "1.5" }}>
-                          {"Haan, Saturday 11 baje khali hai. Book kar doon?"}
+                          {"Sí, el sábado a las 11 está libre. ¿Se lo reservo?"}
                         </span>
                       </div>
                     </div>
@@ -149,7 +149,7 @@ export default function AgentLanguages() {
                             {"Switch when asked"}
                           </b>
                           <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                            {"“Can you speak English?” · “Tamil-la pesalama?”"}
+                            {"“Can you speak English?” · “¿Habla español?”"}
                           </span>
                         </span>
                         <span className="sw on">
@@ -205,7 +205,7 @@ export default function AgentLanguages() {
                       </div>
                       <div style={{ display: "grid", gridTemplateColumns: "80px 1fr 44px", gap: "12px", alignItems: "center", padding: "3px 0", fontSize: "13px" }}>
                         <span>
-                          {"Hindi"}
+                          {"Spanish"}
                         </span>
                         <span style={{ height: "6px", borderRadius: "3px", background: "var(--soft)" }}>
                           <span style={{ display: "block", width: "31%", height: "100%", borderRadius: "3px", background: "#10B981" }}>
@@ -217,7 +217,7 @@ export default function AgentLanguages() {
                       </div>
                       <div style={{ display: "grid", gridTemplateColumns: "80px 1fr 44px", gap: "12px", alignItems: "center", padding: "3px 0", fontSize: "13px" }}>
                         <span>
-                          {"Kannada"}
+                          {"French"}
                         </span>
                         <span style={{ height: "6px", borderRadius: "3px", background: "var(--soft)" }}>
                           <span style={{ display: "block", width: "5%", height: "100%", borderRadius: "3px", background: "var(--mut2)" }}>
@@ -229,7 +229,7 @@ export default function AgentLanguages() {
                       </div>
                       <div style={{ display: "grid", gridTemplateColumns: "80px 1fr 44px", gap: "12px", alignItems: "center", padding: "3px 0", fontSize: "13px" }}>
                         <span>
-                          {"Tamil"}
+                          {"Arabic"}
                         </span>
                         <span style={{ height: "6px", borderRadius: "3px", background: "var(--soft)" }}>
                           <span style={{ display: "block", width: "2%", height: "100%", borderRadius: "3px", background: "var(--mut2)" }}>
@@ -242,10 +242,10 @@ export default function AgentLanguages() {
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "8px", paddingTop: "8px", borderTop: "1px solid var(--line)", fontSize: "12.5px" }}>
                       <span style={{ flex: "1", color: "var(--mut)" }}>
-                        {"24 callers tried Kannada. Vegham answered them in English."}
+                        {"24 callers tried French. Vegham answered them in English."}
                       </span>
                       <span className="obtn">
-                        {"Turn on Kannada"}
+                        {"Turn on French"}
                       </span>
                     </div>
                   </div>
@@ -283,23 +283,15 @@ export default function AgentLanguages() {
                           </svg>
                         </span>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Hindi"}
+                          {"Spanish"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                          {"Mixed Hindi-English too"}
+                          {"Mixed Spanish-English too"}
                         </span>
                       </div>
                       <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Kannada"}
-                        </b>
-                        <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                          {"Tap to add"}
-                        </span>
-                      </div>
-                      <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
-                        <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Tamil"}
+                          {"French"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Tap to add"}
@@ -307,7 +299,7 @@ export default function AgentLanguages() {
                       </div>
                       <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Telugu"}
+                          {"Arabic"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Tap to add"}
@@ -315,7 +307,7 @@ export default function AgentLanguages() {
                       </div>
                       <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Marathi"}
+                          {"Portuguese"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Tap to add"}
@@ -323,7 +315,7 @@ export default function AgentLanguages() {
                       </div>
                       <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Bengali"}
+                          {"German"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Tap to add"}
@@ -331,7 +323,15 @@ export default function AgentLanguages() {
                       </div>
                       <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
                         <b style={{ fontWeight: "600", fontSize: "14px" }}>
-                          {"Malayalam"}
+                          {"Japanese"}
+                        </b>
+                        <span style={{ fontSize: "12px", color: "var(--mut)" }}>
+                          {"Tap to add"}
+                        </span>
+                      </div>
+                      <div className="pick" style={{ padding: "12px 14px", gap: "2px" }}>
+                        <b style={{ fontWeight: "600", fontSize: "14px" }}>
+                          {"Mandarin"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Tap to add"}
@@ -351,7 +351,7 @@ export default function AgentLanguages() {
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 12px", borderRadius: "12px", border: "1px solid var(--line)" }}>
                       <span style={{ flex: "1", fontSize: "14px" }}>
-                        {"Nimma hattira parking ide-ya?"}
+                        {"Vous avez un parking ?"}
                       </span>
                       <span className="playb">
                         <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -370,10 +370,10 @@ export default function AgentLanguages() {
                           <path d="M13 21l4-9 4 9M14.5 18h5">
                           </path>
                         </svg>
-                        {"Kannada · not turned on"}
+                        {"French · not turned on"}
                       </span>
                       <br />
-                      {"Vegham would reply in English: “Sorry, I don’t speak Kannada yet. Yes, there’s free parking behind the building.”"}
+                      {"Vegham would reply in English: “Sorry, I don’t speak French yet. Yes, there’s free parking behind the building.”"}
                     </div>
                   </div>
                   <div className="rc" style={{ padding: "18px 20px" }}>
@@ -404,10 +404,10 @@ export default function AgentLanguages() {
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
                       <b style={{ width: "110px", fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Priya"}
+                        {"Paula"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
-                        {"says “PREE-ya”"}
+                        {"says “PAW-luh”"}
                       </span>
                       <span className="playb" style={{ width: "28px", height: "28px" }}>
                         <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -418,10 +418,10 @@ export default function AgentLanguages() {
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0", borderTop: "1px solid var(--line)" }}>
                       <b style={{ width: "110px", fontWeight: "500", fontSize: "13.5px" }}>
-                        {"₹1,200"}
+                        {"$120"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
-                        {"says “twelve hundred rupees”"}
+                        {"says “a hundred and twenty dollars”"}
                       </span>
                       <span className="playb" style={{ width: "28px", height: "28px" }}>
                         <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">

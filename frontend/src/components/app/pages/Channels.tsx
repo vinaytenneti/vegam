@@ -101,7 +101,7 @@ export default function Channels() {
                           {"Phone number"}
                         </b>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                          {"080 4719 2200 · picks up when you miss a call"}
+                          {"(415) 555 0199 · picks up when you miss a call"}
                         </span>
                       </span>
                       <span style={{ display: "inline-flex", gap: "6px" }}>
@@ -130,7 +130,7 @@ export default function Channels() {
                           {"WhatsApp"}
                         </b>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                          {"+91 98450 33221 · same number as your calls"}
+                          {"+1 415 555 0177 · same number as your calls"}
                         </span>
                       </span>
                       <span style={{ display: "inline-flex", gap: "6px" }}>

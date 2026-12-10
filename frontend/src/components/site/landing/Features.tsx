@@ -186,10 +186,10 @@ export default function Features() {
                   {"English"}
                 </span>
                 <span className="vg-pop" style={{ display: "inline-flex", alignItems: "center", height: "32px", padding: "0 13px", borderRadius: "999px", background: "#F5F5F7", fontSize: "14px", color: "#2B2B2B", animationRange: "entry 16% cover 32%" } as CSSProperties} data-s="s1">
-                  {"हिन्दी"}
+                  {"日本語"}
                 </span>
                 <span className="vg-pop" style={{ display: "inline-flex", alignItems: "center", height: "32px", padding: "0 13px", borderRadius: "999px", background: "#F5F5F7", fontSize: "14px", color: "#2B2B2B", animationRange: "entry 18% cover 34%" } as CSSProperties} data-s="s1">
-                  {"தமிழ்"}
+                  {"中文"}
                 </span>
                 <span className="vg-pop" style={{ display: "inline-flex", alignItems: "center", height: "32px", padding: "0 13px", borderRadius: "999px", background: "#F5F5F7", fontSize: "14px", color: "#2B2B2B", animationRange: "entry 20% cover 36%" } as CSSProperties} data-s="s1">
                   {"Español"}
@@ -207,7 +207,7 @@ export default function Features() {
                   {"Deutsch"}
                 </span>
                 <span className="vg-pop" style={{ display: "inline-flex", alignItems: "center", height: "32px", padding: "0 13px", borderRadius: "999px", background: "#F5F5F7", fontSize: "14px", color: "#2B2B2B", animationRange: "entry 30% cover 46%" } as CSSProperties} data-s="s1">
-                  {"తెలుగు"}
+                  {"Italiano"}
                 </span>
                 <span className="vg-pop" style={{ display: "inline-flex", alignItems: "center", height: "32px", padding: "0 13px", borderRadius: "999px", background: "#F5F5F7", fontSize: "14px", color: "#2B2B2B", animationRange: "entry 32% cover 48%" } as CSSProperties} data-s="s1">
                   {"Bahasa"}
@@ -259,7 +259,7 @@ export default function Features() {
                   <span style={{ width: "28px", height: "28px", borderRadius: "50%", background: "#F1F1F4", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "12px" }}>
                     {"R"}
                   </span>
-                  {"Rohan"}
+                  {"Ryan"}
                 </span>
               </div>
             </div>
@@ -336,7 +336,7 @@ export default function Features() {
                   </span>
                 </span>
                 <span style={{ display: "block", marginTop: "6px", color: "#5C5C5C" }}>
-                  {"Kabir wants a custom price for a group of 12. Summary and transcript attached."}
+                  {"Kofi wants a custom price for a group of 12. Summary and transcript attached."}
                 </span>
                 <span style={{ display: "inline-flex", marginTop: "12px", gap: "8px" }}>
                   <span style={{ display: "inline-flex", alignItems: "center", height: "30px", padding: "0 14px", borderRadius: "999px", background: "#16182A", color: "#FFFFFF", fontWeight: "500" }} data-s="s1">

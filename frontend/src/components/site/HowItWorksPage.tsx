@@ -101,7 +101,7 @@ export default function HowItWorksPage() {
                         </path>
                       </svg>
                     </span>
-                    {"nilaandco.in"}
+                    {"nilaandco.com"}
                     <span style={{ marginLeft: "auto", fontSize: "12.5px", color: "#0B8F63", fontWeight: "500" }}>
                       {"14 pages read"}
                     </span>
@@ -302,16 +302,16 @@ export default function HowItWorksPage() {
                       {"English"}
                     </span>
                     <span className="vg-pop" style={{ animationRange: "entry 36% cover 56%", display: "inline-flex", alignItems: "center", height: "30px", padding: "0 12px", borderRadius: "999px", background: "#16182A", color: "#FFFFFF", fontSize: "13.5px" } as CSSProperties} data-s="s1">
-                      {"हिन्दी"}
+                      {"Español"}
                     </span>
                     <span className="vg-pop" style={{ animationRange: "entry 40% cover 60%", display: "inline-flex", alignItems: "center", height: "30px", padding: "0 12px", borderRadius: "999px", background: "#F5F5F7", color: "#2B2B2B", fontSize: "13.5px" } as CSSProperties} data-s="s1">
-                      {"ಕನ್ನಡ"}
+                      {"Français"}
                     </span>
                     <span className="vg-pop" style={{ animationRange: "entry 44% cover 64%", display: "inline-flex", alignItems: "center", height: "30px", padding: "0 12px", borderRadius: "999px", background: "#F5F5F7", color: "#2B2B2B", fontSize: "13.5px" } as CSSProperties} data-s="s1">
-                      {"தமிழ்"}
+                      {"العربية"}
                     </span>
                     <span className="vg-pop" style={{ animationRange: "entry 48% cover 68%", display: "inline-flex", alignItems: "center", height: "30px", padding: "0 12px", borderRadius: "999px", background: "#F5F5F7", color: "#2B2B2B", fontSize: "13.5px" } as CSSProperties} data-s="s1">
-                      {"తెలుగు"}
+                      {"Português"}
                     </span>
                   </span>
                 </div>
@@ -433,7 +433,7 @@ export default function HowItWorksPage() {
                       {"Switch language"}
                     </b>
                     <span style={{ color: "#6B6B6B" }}>
-                      {"“Hindi mein baat karein?”"}
+                      {"“¿Hablamos en español?”"}
                     </span>
                   </span>
                   <span className="vg-slide" style={{ animationRange: "entry 24% cover 44%", display: "flex", alignItems: "center", gap: "12px", padding: "11px 0", borderTop: "1px solid #F0F0F3" } as CSSProperties}>

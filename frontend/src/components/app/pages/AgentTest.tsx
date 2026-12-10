@@ -54,7 +54,7 @@ export default function AgentTest() {
                       {"A new caller"}
                     </span>
                     <span className="on">
-                      {"Rohan (returning)"}
+                      {"Ryan (returning)"}
                     </span>
                     <span className="">
                       {"An unhappy customer"}
@@ -90,7 +90,7 @@ export default function AgentTest() {
                       {"Vegham"}
                     </span>
                     <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
-                      {"Hi Rohan, good to hear from you again! All set for Saturday at 10 with your group of 5?"}
+                      {"Hi Ryan, good to hear from you again! All set for Saturday at 10 with your group of 5?"}
                     </div>
                     <span style={{ display: "flex", gap: "6px" }}>
                       <span className="src">
@@ -111,7 +111,7 @@ export default function AgentTest() {
                       {"You"}
                     </span>
                     <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--soft2)" }}>
-                      {"Haan… Hindi mein baat karein? Aur parking hai wahan?"}
+                      {"Sí… ¿hablamos en español? ¿Y hay parking?"}
                     </div>
                   </div>
                   <div style={{ alignSelf: "flex-start", maxWidth: "76%", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "5px" }}>
@@ -119,7 +119,7 @@ export default function AgentTest() {
                       {"Vegham"}
                     </span>
                     <div style={{ padding: "10px 14px", borderRadius: "16px", fontSize: "14.5px", lineHeight: "1.5", background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)" }}>
-                      {"Bilkul Rohan ji. Haan, building ke peeche free parking hai, 7th Cross se entry."}
+                      {"¡Claro, Ryan! Sí, hay parking gratis detrás del edificio, entrando por la calle 7."}
                     </div>
                     <span style={{ display: "flex", gap: "6px" }}>
                       <span className="src">
@@ -129,7 +129,7 @@ export default function AgentTest() {
                           <path d="M13 21l4-9 4 9M14.5 18h5">
                           </path>
                         </svg>
-                        {"switched to Hindi"}
+                        {"switched to Spanish"}
                       </span>
                       <span className="src">
                         <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -191,7 +191,7 @@ export default function AgentTest() {
                       </svg>
                     </span>
                     <span style={{ fontSize: "14px" }}>
-                      {"Greeted Rohan by name"}
+                      {"Greeted Ryan by name"}
                     </span>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "11px 0", borderTop: "1px solid var(--line)" }}>
@@ -213,7 +213,7 @@ export default function AgentTest() {
                       </svg>
                     </span>
                     <span style={{ fontSize: "14px" }}>
-                      {"Switched to Hindi when asked"}
+                      {"Switched to Spanish when asked"}
                     </span>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "11px 0", borderTop: "1px solid var(--line)" }}>
@@ -244,7 +244,7 @@ export default function AgentTest() {
                     {"Suggestion"}
                   </b>
                   <br />
-                  {"End calls by repeating the booking: “See you Saturday at 10, Rohan.”"}
+                  {"End calls by repeating the booking: “See you Saturday at 10, Ryan.”"}
                 </div>
                 <div style={{ marginTop: "auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" }}>
                   <span className="obtn">

@@ -76,7 +76,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "600", fontSize: "13.5px" }}>
-                        {"Meera Iyer"}
+                        {"Maya Ortiz"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
                         {"12m"}
@@ -117,7 +117,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "600", fontSize: "13.5px" }}>
-                        {"P. Iyer"}
+                        {"P. Okafor"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--warn)" }}>
                         {"25m"}
@@ -148,7 +148,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <Link href="/app/conversations/" style={{ cursor: "pointer", fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Rohan Mehra"}
+                        {"Ryan Mitchell"}
                       </Link>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"6:12 PM"}
@@ -187,7 +187,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Sunita Das"}
+                        {"Sofia Martins"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"5:40 PM"}
@@ -226,7 +226,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                        {"+91 70•• ••88"}
+                        {"+1 628 ••• ••88"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"3:10 PM"}
@@ -254,7 +254,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Ananya Rao"}
+                        {"Anna Rossi"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"1:22 PM"}
@@ -282,7 +282,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Kabir Rao"}
+                        {"Kofi Mensah"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"12:05 PM"}
@@ -313,7 +313,7 @@ export default function ConversationChat() {
                   <span style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
                     <span style={{ display: "flex", justifyContent: "space-between", width: "100%", gap: "8px" }}>
                       <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                        {"Divya Menon"}
+                        {"Diana Cole"}
                       </b>
                       <span style={{ fontSize: "11.5px", color: "var(--mut2)" }}>
                         {"Yesterday"}
@@ -355,7 +355,7 @@ export default function ConversationChat() {
                   </span>
                   <span>
                     <b style={{ display: "block", fontWeight: "600", fontSize: "15px" }}>
-                      {"Meera Iyer "}
+                      {"Maya Ortiz "}
                       <span className="mem" style={{ marginLeft: "6px" }}>
                         <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                           <path d="M3 12a9 9 0 1 0 3-6.7L3 8">
@@ -369,7 +369,7 @@ export default function ConversationChat() {
                       </span>
                     </b>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                      {"WhatsApp · +91 98450 33221"}
+                      {"WhatsApp · +1 415 555 0177"}
                     </span>
                   </span>
                 </span>
@@ -386,7 +386,7 @@ export default function ConversationChat() {
                   <b style={{ fontWeight: "600" }}>
                     {"Handed to you"}
                   </b>
-                  {" · a price for 2 people × 4 sessions isn’t in your list. Vegham told Meera someone will reply."}
+                  {" · a price for 2 people × 4 sessions isn’t in your list. Vegham told Maya someone will reply."}
                 </span>
                 <span style={{ fontWeight: "500", whiteSpace: "nowrap" }}>
                   {"Let Vegham continue"}
@@ -411,9 +411,9 @@ export default function ConversationChat() {
                     {"Vegham"}
                   </div>
                   <div style={{ background: "var(--bg)", boxShadow: "inset 0 0 0 1px var(--line)", padding: "10px 14px", borderRadius: "18px 18px 6px 18px", fontSize: "14.5px", lineHeight: "1.5" }}>
-                    {"Hi Meera! "}
+                    {"Hi Maya! "}
                     <span className="memtxt">
-                      {"Sure, Friday 6 PM with Priya like usual?"}
+                      {"Sure, Friday 6 PM with Paula like usual?"}
                     </span>
                   </div>
                   <div style={{ marginTop: "4px", fontSize: "11.5px", color: "var(--mut2)" }}>
@@ -450,10 +450,10 @@ export default function ConversationChat() {
                   <b style={{ color: "var(--text)", fontWeight: "600" }}>
                     {"Suggested reply"}
                   </b>
-                  {" · from your prices and Meera’s history"}
+                  {" · from your prices and Maya’s history"}
                 </span>
                 <p style={{ margin: "6px 0 10px", fontSize: "14px", lineHeight: "1.5" }}>
-                  {"For two people, 4 sessions each, it’s ₹8,000. As you’ve been coming for 2 years, we can do ₹7,200. Shall I book Friday 6 PM for both?"}
+                  {"For two people, 4 sessions each, it’s $280. As you’ve been coming for 2 years, we can do $250. Shall I book Friday 6 PM for both?"}
                 </p>
                 <div style={{ display: "flex", gap: "8px" }}>
                   <span className="pbtn">
@@ -471,7 +471,7 @@ export default function ConversationChat() {
               </div>
               <div style={{ margin: "0 28px 18px", border: "1px solid var(--line)", borderRadius: "16px", padding: "12px 14px", display: "flex", alignItems: "center", gap: "10px", color: "var(--mut2)", fontSize: "14px" }}>
                 <span style={{ flex: "1" }}>
-                  {"Reply to Meera… Vegham pauses while you write"}
+                  {"Reply to Maya… Vegham pauses while you write"}
                 </span>
                 <span style={{ fontSize: "12px", display: "inline-flex", alignItems: "center", gap: "6px", color: "var(--mut)" }}>
                   <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="#25D366">
@@ -511,7 +511,7 @@ export default function ConversationChat() {
                     </svg>
                   </span>
                   <span>
-                    {"Comes every Saturday 11 AM, with Priya"}
+                    {"Comes every Saturday 11 AM, with Paula"}
                   </span>
                 </div>
                 <div style={{ display: "flex", gap: "10px", padding: "7px 0", fontSize: "13px", lineHeight: "1.45" }}>

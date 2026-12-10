@@ -167,8 +167,8 @@ export default function People() {
                               </span>
                             </span>
                           </span>
-                          <Link href="/app/people/rohan-mehra/" style={{ cursor: "pointer", fontWeight: "500" }}>
-                            {"Rohan Mehra"}
+                          <Link href="/app/people/ryan-mitchell/" style={{ cursor: "pointer", fontWeight: "500" }}>
+                            {"Ryan Mitchell"}
                           </Link>
                         </span>
                       </td>
@@ -214,7 +214,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Meera Iyer"}
+                            {"Maya Ortiz"}
                           </b>
                         </span>
                       </td>
@@ -229,7 +229,7 @@ export default function People() {
                             </path>
                           </svg>
                         </span>
-                        {"Every Saturday with Priya · 10-visit pack"}
+                        {"Every Saturday with Paula · 10-visit pack"}
                       </td>
                       <td>
                         <span className="bd warn">
@@ -260,7 +260,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Sunita Das"}
+                            {"Sofia Martins"}
                           </b>
                         </span>
                       </td>
@@ -275,7 +275,7 @@ export default function People() {
                             </path>
                           </svg>
                         </span>
-                        {"Likes early slots · pays by UPI"}
+                        {"Likes early slots · pays by card"}
                       </td>
                       <td>
                         <span className="bd mut">
@@ -306,7 +306,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Ananya Rao"}
+                            {"Anna Rossi"}
                           </b>
                         </span>
                       </td>
@@ -352,7 +352,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"P. Iyer"}
+                            {"P. Okafor"}
                           </b>
                         </span>
                       </td>
@@ -398,7 +398,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Divya Menon"}
+                            {"Diana Cole"}
                           </b>
                         </span>
                       </td>
@@ -444,7 +444,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Vikram Singh"}
+                            {"Victor Hale"}
                           </b>
                         </span>
                       </td>
@@ -490,7 +490,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Kavya Nair"}
+                            {"Kate Nolan"}
                           </b>
                         </span>
                       </td>
@@ -536,7 +536,7 @@ export default function People() {
                             </span>
                           </span>
                           <b style={{ fontWeight: "500" }}>
-                            {"Neha Kapoor"}
+                            {"Nora Klein"}
                           </b>
                         </span>
                       </td>
@@ -551,7 +551,7 @@ export default function People() {
                             </path>
                           </svg>
                         </span>
-                        {"Speaks Tamil and English"}
+                        {"Speaks Arabic and English"}
                       </td>
                       <td>
                         <span className="bd mut">

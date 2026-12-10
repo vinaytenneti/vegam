@@ -102,7 +102,7 @@ export default function Home() {
                     {"7"}
                   </div>
                   <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                    {"₹8,400 if all come in"}
+                    {"$840 if all come in"}
                   </span>
                 </div>
               </div>
@@ -138,7 +138,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
-                          {"P. Iyer "}
+                          {"P. Okafor "}
                           <span style={{ fontWeight: "400", color: "var(--mut)" }}>
                             {"· Wants a call back about a refund"}
                           </span>
@@ -167,7 +167,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
-                          {"Meera Iyer "}
+                          {"Maya Ortiz "}
                           <span style={{ fontWeight: "400", color: "var(--mut)" }}>
                             {"· Asked for a price that isn’t in your list"}
                           </span>
@@ -196,7 +196,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
-                          {"Kabir Rao "}
+                          {"Kofi Mensah "}
                           <span style={{ fontWeight: "400", color: "var(--mut)" }}>
                             {"· Asked if you have parking for vans"}
                           </span>
@@ -237,7 +237,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <Link href="/app/conversations/" style={{ cursor: "pointer", display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                          {"Rohan Mehra"}
+                          {"Ryan Mitchell"}
                         </Link>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                           {"Booked Sat 10 AM group session"}
@@ -274,7 +274,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                          {"Sunita Das"}
+                          {"Sofia Martins"}
                         </b>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                           {"Moved her visit to Friday"}
@@ -303,7 +303,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                          {"+91 70•• ••88"}
+                          {"+1 628 ••• ••88"}
                         </b>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                           {"Missed while busy · texted back in 6 sec"}
@@ -329,7 +329,7 @@ export default function Home() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                          {"Ananya Rao"}
+                          {"Anna Rossi"}
                         </b>
                         <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                           {"Asked about prices · sent the list"}
@@ -358,7 +358,7 @@ export default function Home() {
                   </span>
                   <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.55" }}>
                     <b style={{ fontWeight: "600" }}>
-                      {"Rohan Mehra"}
+                      {"Ryan Mitchell"}
                     </b>
                     {" called after "}
                     <b style={{ fontWeight: "600" }}>
@@ -371,7 +371,7 @@ export default function Home() {
                       {"Vegham said"}
                     </span>
                     <br />
-                    {"“Hi Rohan, good to hear from you again! Last time, back in May, you were asking about our weekend group sessions. Still thinking about those?”"}
+                    {"“Hi Ryan, good to hear from you again! Last time, back in May, you were asking about our weekend group sessions. Still thinking about those?”"}
                   </div>
                   <Link href="/app/conversations/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
                     {"Listen to the call →"}
@@ -385,7 +385,7 @@ export default function Home() {
                         {"S"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
-                        {"Sunita Das"}
+                        {"Sofia Martins"}
                       </b>
                       <span style={{ color: "var(--mut)" }}>
                         {"· knew she likes early slots"}
@@ -396,7 +396,7 @@ export default function Home() {
                         {"D"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
-                        {"Divya Menon"}
+                        {"Diana Cole"}
                       </b>
                       <span style={{ color: "var(--mut)" }}>
                         {"· booked the ground-floor room again"}
@@ -407,10 +407,10 @@ export default function Home() {
                         {"N"}
                       </span>
                       <b style={{ fontWeight: "500" }}>
-                        {"Neha Kapoor"}
+                        {"Nora Klein"}
                       </b>
                       <span style={{ color: "var(--mut)" }}>
-                        {"· replied in Tamil, as she prefers"}
+                        {"· replied in Arabic, as she prefers"}
                       </span>
                     </div>
                   </div>

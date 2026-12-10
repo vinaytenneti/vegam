@@ -658,7 +658,7 @@ export default function CodePage() {
               <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#6B6B6B" }}>
                 {"We sent a 6-digit code on WhatsApp to "}
                 <b style={{ fontWeight: "600", color: "#1F1F1F" }}>
-                  {"+91 98765 43210"}
+                  {"+1 415 555 0132"}
                 </b>
               </p>
               <div style={{ marginTop: "28px" }}>

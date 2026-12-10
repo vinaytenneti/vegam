@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Person from "@/components/app/pages/Person";
 
-export const metadata: Metadata = { title: "Rohan Mehra · Vegham" };
+export const metadata: Metadata = { title: "Ryan Mitchell · Vegham" };
 
 export default function Page() {
   return <Person />;

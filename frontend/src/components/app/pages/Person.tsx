@@ -13,7 +13,7 @@ export default function Person() {
               {"/"}
             </span>
             <span>
-              {"Rohan Mehta"}
+              {"Ryan Mitchell"}
             </span>
           </h1>
           <span style={{ flex: "1" }}>
@@ -52,7 +52,7 @@ export default function Person() {
                         {"What Vegham remembers"}
                       </b>
                       <span className="rs">
-                        {"Used to recognise Rohan and talk naturally"}
+                        {"Used to recognise Ryan and talk naturally"}
                       </span>
                     </span>
                     <span className="obtn">
@@ -69,7 +69,7 @@ export default function Person() {
                     </span>
                     <span style={{ flex: "1" }}>
                       <span style={{ fontSize: "14px" }}>
-                        {"Rohan Mehra"}
+                        {"Ryan Mitchell"}
                       </span>
                       <span style={{ display: "block", fontSize: "12px", color: "var(--mut2)", marginTop: "2px" }}>
                         {"Said on a call · 14 May"}
@@ -88,7 +88,7 @@ export default function Person() {
                     </span>
                     <span style={{ flex: "1" }}>
                       <span style={{ fontSize: "14px" }}>
-                        {"Hindi and English, switches mid-sentence"}
+                        {"Spanish and English, switches mid-sentence"}
                       </span>
                       <span style={{ display: "block", fontSize: "12px", color: "var(--mut2)", marginTop: "2px" }}>
                         {"Every call"}
@@ -291,10 +291,10 @@ export default function Person() {
                     </span>
                     <span>
                       <b style={{ display: "block", fontSize: "18px", fontWeight: "600" }} data-s="s16">
-                        {"Rohan Mehra"}
+                        {"Ryan Mitchell"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                        {"+91 98•• ••21 · since May"}
+                        {"+1 415 ••• ••21 · since May"}
                       </span>
                     </span>
                   </div>
@@ -317,10 +317,10 @@ export default function Person() {
                 </div>
                 <div className="ps">
                   <span className="pt">
-                    {"IF ROHAN CALLS TOMORROW, VEGHAM SAYS"}
+                    {"IF RYAN CALLS TOMORROW, VEGHAM SAYS"}
                   </span>
                   <div style={{ padding: "12px 14px", borderRadius: "12px", border: "1px solid var(--line)", fontSize: "13.5px", lineHeight: "1.55" }}>
-                    {"“Hi Rohan! All set for Saturday at 10 with your group of 5?”"}
+                    {"“Hi Ryan! All set for Saturday at 10 with your group of 5?”"}
                   </div>
                 </div>
                 <div className="ps">
@@ -357,7 +357,7 @@ export default function Person() {
                         <path d="M4 7h16M10 11v6M14 11v6M5 7l1 13h12l1-13M9 7V4h6v3">
                         </path>
                       </svg>
-                      {"Forget Rohan"}
+                      {"Forget Ryan"}
                     </span>
                   </div>
                 </div>

@@ -328,7 +328,7 @@ export default function Agent() {
                       </svg>
                     </span>
                     <span style={{ flex: "1", fontSize: "14px" }}>
-                      {"Namaste, Nila & Co. How can I help?"}
+                      {"Hello, Nila & Co. How can I help?"}
                     </span>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"New callers"}
@@ -344,7 +344,7 @@ export default function Agent() {
                     <span style={{ flex: "1", fontSize: "14px" }}>
                       {"Hi "}
                       <span className="memtxt">
-                        {"Rohan"}
+                        {"Ryan"}
                       </span>
                       {", good to hear from you again!"}
                     </span>
@@ -368,13 +368,13 @@ export default function Agent() {
                         {"English"}
                       </span>
                       <span className="chip2 on">
-                        {"Hindi"}
+                        {"Spanish"}
                       </span>
                       <span className="chip2">
-                        {"Kannada"}
+                        {"French"}
                       </span>
                       <span className="chip2">
-                        {"Tamil"}
+                        {"Arabic"}
                       </span>
                       <span className="chip2">
                         {"+ 4 more"}

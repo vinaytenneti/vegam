@@ -185,7 +185,7 @@ export default function AgentMemory() {
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
                           <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Sunita Das"}
+                            {"Sofia Martins"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
                             {"Prefers early morning slots"}
@@ -201,7 +201,7 @@ export default function AgentMemory() {
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
                           <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Ananya Rao"}
+                            {"Anna Rossi"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
                             {"Wants to bring a friend next time"}
@@ -217,7 +217,7 @@ export default function AgentMemory() {
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
                           <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Kabir Rao"}
+                            {"Kofi Mensah"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
                             {"Asked about parking for a van"}
@@ -233,10 +233,10 @@ export default function AgentMemory() {
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
                           <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Neha Kapoor"}
+                            {"Nora Klein"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
-                            {"Prefers to talk in Tamil"}
+                            {"Prefers to talk in Arabic"}
                           </span>
                         </span>
                         <span style={{ fontSize: "12px", color: "var(--mut2)", whiteSpace: "nowrap" }}>
@@ -249,7 +249,7 @@ export default function AgentMemory() {
                         </span>
                         <span style={{ flex: "1", minWidth: "0" }}>
                           <b style={{ fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Divya Menon"}
+                            {"Diana Cole"}
                           </b>
                           <span style={{ display: "block", fontSize: "13px", color: "var(--mut)" }}>
                             {"Needs the ground-floor room"}
@@ -278,7 +278,7 @@ export default function AgentMemory() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13px" }}>
-                          {"Kavya Nair · Group size: 8 or 10?"}
+                          {"Kate Nolan · Group size: 8 or 10?"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Heard two numbers on the last call"}
@@ -297,7 +297,7 @@ export default function AgentMemory() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13px" }}>
-                          {"+91 70•• ••88 · Same person as Ananya Rao?"}
+                          {"+1 628 ••• ••88 · Same person as Anna Rossi?"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Same number, different name"}

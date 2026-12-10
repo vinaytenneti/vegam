@@ -143,9 +143,9 @@ export default function BookDemoPage() {
                     </label>
                     <div style={{ display: "flex", gap: "8px" }}>
                       <span style={{ flex: "none", display: "inline-flex", alignItems: "center", height: "48px", padding: "0 12px", border: "1px solid #E2E2E6", borderRadius: "12px", fontSize: "15px" }}>
-                        {"+91"}
+                        {"+1"}
                       </span>
-                      <input id="bd-p" type="tel" placeholder="98765 43210" style={{ display: "block", width: "100%", boxSizing: "border-box", height: "48px", padding: "0 16px", border: "1px solid #E2E2E6", borderRadius: "12px", background: "#FFFFFF", font: "inherit", fontSize: "15px", color: "#1F1F1F" }} />
+                      <input id="bd-p" type="tel" placeholder="415 555 0132" style={{ display: "block", width: "100%", boxSizing: "border-box", height: "48px", padding: "0 16px", border: "1px solid #E2E2E6", borderRadius: "12px", background: "#FFFFFF", font: "inherit", fontSize: "15px", color: "#1F1F1F" }} />
                     </div>
                   </div>
                   <div>
@@ -232,13 +232,13 @@ export default function BookDemoPage() {
                       {"English"}
                     </option>
                     <option>
-                      {"हिन्दी"}
+                      {"日本語"}
                     </option>
                     <option>
-                      {"తెలుగు"}
+                      {"Italiano"}
                     </option>
                     <option>
-                      {"தமிழ்"}
+                      {"中文"}
                     </option>
                   </select>
                 </div>
@@ -499,7 +499,7 @@ export default function BookDemoPage() {
                   {"© 2026 Vegham. All rights reserved."}
                 </span>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
-                  {"Made in India 🇮🇳 for businesses everywhere"}
+                  {"Made for businesses everywhere"}
                 </span>
               </div>
               <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "12px" }}>
@@ -510,7 +510,7 @@ export default function BookDemoPage() {
                     <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18">
                     </path>
                   </svg>
-                  {"English · ₹ INR"}
+                  {"English · $ USD"}
                   <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" strokeWidth="2">
                     <path d="M6 9l6 6 6-6">
                     </path>

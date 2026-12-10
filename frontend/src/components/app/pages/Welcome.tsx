@@ -78,7 +78,7 @@ export default function Welcome() {
                         {"Your number is ready"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"080 4719 2200 · Vegham answers here"}
+                        {"(415) 555 0199 · Vegham answers here"}
                       </span>
                     </span>
                   </div>
@@ -91,7 +91,7 @@ export default function Welcome() {
                         {"Forward your calls"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"On your phone, dial *21*08047192200# or forward only when busy: *67*…#"}
+                        {"On your phone, dial *72 415 555 0199 or forward only when busy: *90…"}
                       </span>
                     </span>
                     <span className="pbtn">
@@ -139,7 +139,7 @@ export default function Welcome() {
                         {"Call and hear it"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"Call 080 4719 2200 from your phone. Then call again: it will remember you."}
+                        {"Call (415) 555 0199 from your phone. Then call again: it will remember you."}
                       </span>
                     </span>
                     <span className="obtn">
@@ -160,7 +160,7 @@ export default function Welcome() {
                         {"Hear your greeting"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                        {"“Namaste, Nila & Co. How can I help?” · Warm voice"}
+                        {"“Hello, Nila & Co. How can I help?” · Warm voice"}
                       </span>
                     </span>
                   </div>

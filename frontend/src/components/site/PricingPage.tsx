@@ -36,7 +36,7 @@ export default function PricingPage() {
                   {"Starter"}
                 </span>
                 <span style={{ display: "block", marginTop: "20px", fontFamily: "var(--font-tight), sans-serif", fontSize: "46px", letterSpacing: "-0.04em", lineHeight: "1.1" }}>
-                  {"₹2,999"}
+                  {"$49"}
                   <span style={{ fontFamily: "var(--font-inter), sans-serif", fontSize: "14px", letterSpacing: "0", color: "#5C5C5C" }}>
                     {" / month"}
                   </span>
@@ -103,7 +103,7 @@ export default function PricingPage() {
                   </span>
                 </span>
                 <span style={{ display: "block", marginTop: "20px", fontFamily: "var(--font-tight), sans-serif", fontSize: "46px", letterSpacing: "-0.04em", lineHeight: "1.1" }}>
-                  {"₹7,999"}
+                  {"$149"}
                   <span style={{ fontFamily: "var(--font-inter), sans-serif", fontSize: "14px", letterSpacing: "0", color: "#C3C6DA" }}>
                     {" / month"}
                   </span>
@@ -167,7 +167,7 @@ export default function PricingPage() {
                   {"Pro"}
                 </span>
                 <span style={{ display: "block", marginTop: "20px", fontFamily: "var(--font-tight), sans-serif", fontSize: "46px", letterSpacing: "-0.04em", lineHeight: "1.1" }}>
-                  {"from ₹19,999"}
+                  {"from $399"}
                   <span style={{ fontFamily: "var(--font-inter), sans-serif", fontSize: "14px", letterSpacing: "0", color: "#5C5C5C" }}>
                     {" / month"}
                   </span>

@@ -109,10 +109,10 @@ export default function Insights() {
                   </div>
                   <div style={{ padding: "14px 16px", borderRadius: "14px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
                     <b style={{ display: "block", fontWeight: "600" }}>
-                      {"24 callers tried Kannada"}
+                      {"24 callers tried French"}
                     </b>
                     <span style={{ color: "var(--mut)" }}>
-                      {"Turn it on so they get answers in Kannada."}
+                      {"Turn it on so they get answers in French."}
                     </span>
                     <span style={{ display: "block", marginTop: "6px", fontWeight: "500" }}>
                       {"Turn on →"}
@@ -211,7 +211,7 @@ export default function Insights() {
                     {"Est. revenue from them"}
                   </span>
                   <div className="v">
-                    {"₹2,56,800"}
+                    {"$25,680"}
                   </div>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginTop: "4px" }}>
                     <span style={{ fontSize: "12px", color: "#10B981" }}>
@@ -585,7 +585,7 @@ export default function Insights() {
                         {"Missed calls recovered"}
                       </h3>
                       <span className="s">
-                        {"₹45,600 from calls you couldn’t take"}
+                        {"$4,560 from calls you couldn’t take"}
                       </span>
                     </span>
                   </div>
@@ -1168,7 +1168,7 @@ export default function Insights() {
                   </div>
                   <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
                     <span>
-                      {"Hindi"}
+                      {"Spanish"}
                     </span>
                     <span className="bar">
                       <span style={{ width: "50%", background: "var(--text)" }}>
@@ -1180,7 +1180,7 @@ export default function Insights() {
                   </div>
                   <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
                     <span>
-                      {"Kannada · off"}
+                      {"French · off"}
                     </span>
                     <span className="bar">
                       <span style={{ width: "8%", background: "var(--text)" }}>
@@ -1192,7 +1192,7 @@ export default function Insights() {
                   </div>
                   <div style={{ display: "grid", gridTemplateColumns: "120px 1fr 52px", gap: "12px", alignItems: "center", padding: "6px 0", fontSize: "13.5px" }}>
                     <span>
-                      {"Tamil · off"}
+                      {"Arabic · off"}
                     </span>
                     <span className="bar">
                       <span style={{ width: "3%", background: "var(--text)" }}>
@@ -1255,7 +1255,7 @@ export default function Insights() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13px" }}>
-                          {"P. Iyer"}
+                          {"P. Okafor"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Unhappy · refund"}
@@ -1277,7 +1277,7 @@ export default function Insights() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13px" }}>
-                          {"+91 80•• ••14"}
+                          {"+1 415 ••• ••14"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Hung up after 2 tries"}
@@ -1299,7 +1299,7 @@ export default function Insights() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "13px" }}>
-                          {"Kabir Rao"}
+                          {"Kofi Mensah"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Couldn’t answer: van parking"}

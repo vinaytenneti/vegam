@@ -377,19 +377,19 @@ export default function SetupVoice() {
                     {"English"}
                   </span>
                   <span className="chip2 on" style={{ height: "38px", padding: "0 16px" }}>
-                    {"Hindi"}
+                    {"Spanish"}
                   </span>
                   <span className="chip2" style={{ height: "38px", padding: "0 16px" }}>
-                    {"Kannada"}
+                    {"French"}
                   </span>
                   <span className="chip2" style={{ height: "38px", padding: "0 16px" }}>
-                    {"Tamil"}
+                    {"Arabic"}
                   </span>
                   <span className="chip2" style={{ height: "38px", padding: "0 16px" }}>
-                    {"Telugu"}
+                    {"Portuguese"}
                   </span>
                   <span className="chip2" style={{ height: "38px", padding: "0 16px" }}>
-                    {"Marathi"}
+                    {"German"}
                   </span>
                 </div>
                 <span style={{ display: "block", marginTop: "10px", fontSize: "13px", color: "var(--mut)" }}>

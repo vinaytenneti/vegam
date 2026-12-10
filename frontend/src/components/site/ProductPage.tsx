@@ -134,7 +134,7 @@ export default function ProductPage() {
                   </span>
                 </span>
                 <span style={{ marginTop: "auto", display: "inline-flex", alignItems: "center", gap: "8px", alignSelf: "flex-start", padding: "8px 12px", borderRadius: "12px", background: "#F7F7F8", fontSize: "13px", color: "#0B8F63" }}>
-                  {"Rohan Mehta · last called 6 months ago"}
+                  {"Ryan Mitchell · last called 6 months ago"}
                 </span>
               </div>
               <div className="vg-lift vg-rv" style={{ display: "flex", flexDirection: "column", gap: "14px", padding: "26px", borderRadius: "24px", background: "#FFFFFF", border: "1px solid #ECECEF", animationRange: "entry 14% cover 40%" } as CSSProperties}>
@@ -539,7 +539,7 @@ export default function ProductPage() {
                       {"Greeting"}
                     </span>
                     <span style={{ flex: "1", fontSize: "14.5px" }}>
-                      {"“Namaste, Nila & Co. How can I help?”"}
+                      {"“Hello, Nila & Co. How can I help?”"}
                     </span>
                     <span style={{ fontSize: "12px", color: "#0B8F63", fontWeight: "500" }}>
                       {"Heard in your voice"}
@@ -574,26 +574,26 @@ export default function ProductPage() {
                     </div>
                     <div className="vg-pop" style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "14px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", boxShadow: "0 0 0 2px rgba(16,185,129,.55)", animationRange: "entry 17% cover 39%" } as CSSProperties}>
                       <span style={{ fontFamily: "var(--font-tight), sans-serif", fontSize: "22px", letterSpacing: "-0.02em" }}>
-                        {"नमस्ते"}
+                        {"Hallo"}
                       </span>
                       <span style={{ fontSize: "12px", color: "#8A8A8A" }}>
-                        {"Hindi"}
+                        {"German"}
                       </span>
                     </div>
                     <div className="vg-pop" style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "14px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", animationRange: "entry 22% cover 44%" } as CSSProperties}>
                       <span style={{ fontFamily: "var(--font-tight), sans-serif", fontSize: "22px", letterSpacing: "-0.02em" }}>
-                        {"வணக்கம்"}
+                        {"こんにちは"}
                       </span>
                       <span style={{ fontSize: "12px", color: "#8A8A8A" }}>
-                        {"Tamil"}
+                        {"Japanese"}
                       </span>
                     </div>
                     <div className="vg-pop" style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "14px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", animationRange: "entry 27% cover 49%" } as CSSProperties}>
                       <span style={{ fontFamily: "var(--font-tight), sans-serif", fontSize: "22px", letterSpacing: "-0.02em" }}>
-                        {"నమస్కారం"}
+                        {"你好"}
                       </span>
                       <span style={{ fontSize: "12px", color: "#8A8A8A" }}>
-                        {"Telugu"}
+                        {"Mandarin"}
                       </span>
                     </div>
                     <div className="vg-pop" style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "14px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", animationRange: "entry 32% cover 54%" } as CSSProperties}>
@@ -631,10 +631,10 @@ export default function ProductPage() {
                   </div>
                   <div className="vg-slide" style={{ marginTop: "14px", padding: "14px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", animationRange: "entry 52% cover 74%" } as CSSProperties}>
                     <span style={{ alignSelf: "flex-end", background: "#F1F1F4", padding: "8px 12px", borderRadius: "14px 14px 4px 14px" }}>
-                      {"Hindi mein baat karein?"}
+                      {"¿Hablamos en español?"}
                     </span>
                     <span style={{ alignSelf: "flex-start", background: "#16182A", color: "#FFFFFF", padding: "8px 12px", borderRadius: "14px 14px 14px 4px" }}>
-                      {"Bilkul! Bataiye, kaise madad karoon?"}
+                      {"¡Claro! Dígame, ¿cómo le ayudo?"}
                     </span>
                     <span style={{ alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "12px", color: "#0B8F63" }}>
                       <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -645,7 +645,7 @@ export default function ProductPage() {
                         <path d="M12 3.5c2.5 2.3 3.7 5.2 3.7 8.5s-1.2 6.2-3.7 8.5c-2.5-2.3-3.7-5.2-3.7-8.5S9.5 5.8 12 3.5z">
                         </path>
                       </svg>
-                      {"Switched to Hindi, and saved for next time"}
+                      {"Switched to Spanish, and saved for next time"}
                     </span>
                   </div>
                   <div style={{ marginTop: "14px", textAlign: "right" }}>
@@ -674,7 +674,7 @@ export default function ProductPage() {
                         </span>
                         <span>
                           <b style={{ display: "block", fontWeight: "600" }}>
-                            {"Rohan Mehta"}
+                            {"Ryan Mitchell"}
                           </b>
                           <span style={{ fontSize: "12.5px", color: "#8A8A8A" }}>
                             {"Known since May · 4 conversations"}
@@ -686,7 +686,7 @@ export default function ProductPage() {
                           {"Language"}
                         </span>
                         <span style={{ flex: "1" }}>
-                          {"Hindi and English"}
+                          {"Spanish and English"}
                         </span>
                       </div>
                       <div className="vg-slide" style={{ display: "flex", gap: "14px", padding: "11px 0", borderTop: "1px solid #F0F0F3", fontSize: "14px", animationRange: "entry 22% cover 44%" } as CSSProperties}>
@@ -1018,7 +1018,7 @@ export default function ProductPage() {
                         </span>
                       </span>
                       <b style={{ display: "block", marginTop: "8px", fontWeight: "500", fontSize: "16px" }}>
-                        {"Meera wants a price for 2 people"}
+                        {"Maya wants a price for 2 people"}
                       </b>
                       <span style={{ display: "block", marginTop: "6px", fontSize: "13.5px", color: "#C3C6DA" }}>
                         {"Not in your list. Vegham told her someone will reply in a few minutes."}
@@ -1061,7 +1061,7 @@ export default function ProductPage() {
                       </span>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 12% cover 34%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"Ananya Rao"}
+                          {"Anna Rossi"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Decide on prices by Monday"}
@@ -1069,7 +1069,7 @@ export default function ProductPage() {
                       </div>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 17% cover 39%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"P. Iyer"}
+                          {"P. Okafor"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Promised a call back"}
@@ -1085,7 +1085,7 @@ export default function ProductPage() {
                       </span>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 22% cover 44%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"Vikram Singh"}
+                          {"Victor Hale"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Evening slots now open"}
@@ -1093,7 +1093,7 @@ export default function ProductPage() {
                       </div>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 27% cover 49%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"Kavya Nair"}
+                          {"Kate Nolan"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Group of 8, maybe November"}
@@ -1109,7 +1109,7 @@ export default function ProductPage() {
                       </span>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 32% cover 54%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"Sunita Das"}
+                          {"Sofia Martins"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Came back and booked"}
@@ -1117,7 +1117,7 @@ export default function ProductPage() {
                       </div>
                       <div className="vg-slide" style={{ padding: "12px 14px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", fontSize: "13.5px", animationRange: "entry 37% cover 59%" } as CSSProperties}>
                         <b style={{ display: "block", fontWeight: "500" }}>
-                          {"Divya Menon"}
+                          {"Diana Cole"}
                         </b>
                         <span style={{ color: "#6B6B6B" }}>
                           {"Replied, not now"}

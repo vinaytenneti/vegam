@@ -96,7 +96,7 @@ export default function SetupTestCall() {
                         {"Switch language"}
                       </span>
                       <span className="v">
-                        {"“Hindi mein baat karein?”"}
+                        {"“¿Hablamos en español?”"}
                       </span>
                     </div>
                     <div className="li">
@@ -113,7 +113,7 @@ export default function SetupTestCall() {
                   <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Or call "}
                     <b style={{ color: "var(--text)", fontWeight: "600" }}>
-                      {"080 4719 2200"}
+                      {"(415) 555 0199"}
                     </b>
                     {" from your phone. Call twice and it will remember you."}
                   </span>

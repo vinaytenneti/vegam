@@ -44,7 +44,7 @@ export default function SetupBusiness() {
                     <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18">
                     </path>
                   </svg>
-                  {"nilaandco.in"}
+                  {"nilaandco.com"}
                 </span>
                 <span className="pbtn">
                   {"Read my website"}
@@ -88,7 +88,7 @@ export default function SetupBusiness() {
                       {"Address"}
                     </span>
                     <span className="v" style={{ color: "var(--text)" }}>
-                      {"12, 100 Feet Rd, Indiranagar"}
+                      {"12, 100 Feet Rd, Downtown"}
                     </span>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                       {"Edit"}
@@ -122,7 +122,7 @@ export default function SetupBusiness() {
                       {"Services and prices"}
                     </span>
                     <span className="v" style={{ color: "var(--text)" }}>
-                      {"12 found · Consultation ₹800, Group session ₹350…"}
+                      {"12 found · Consultation $80, Group session $35…"}
                     </span>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                       {"Edit"}

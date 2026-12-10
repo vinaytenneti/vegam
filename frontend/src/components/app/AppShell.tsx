@@ -32,7 +32,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 {"Nila & Co"}
               </b>
               <span style={{ fontSize: "11.5px", color: "var(--mut)" }}>
-                {"Indiranagar · 2 locations"}
+                {"Downtown · 2 locations"}
               </span>
             </span>
             <span className="lbl" style={{ marginLeft: "auto", color: "var(--mut2)" }}>
@@ -266,7 +266,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   {"Vinay"}
                 </b>
                 <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                  {"vinay@nilaandco.in"}
+                  {"vinay@nilaandco.com"}
                 </span>
               </span>
             </div>
@@ -454,7 +454,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Phone people know"}
                     </span>
                     <span className="fld">
-                      {"+91 80 4123 5678"}
+                      {"+1 415 555 0100"}
                     </span>
                   </div>
                   <div>
@@ -462,7 +462,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Address"}
                     </span>
                     <span className="fld">
-                      {"12, 100 Feet Rd, Indiranagar"}
+                      {"12, 100 Feet Rd, Downtown"}
                     </span>
                   </div>
                   <div>
@@ -470,7 +470,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Website"}
                     </span>
                     <span className="fld">
-                      {"nilaandco.in"}
+                      {"nilaandco.com"}
                     </span>
                   </div>
                 </div>
@@ -518,7 +518,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Vegham number"}
                     </b>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                      {"080 4719 2200"}
+                      {"(415) 555 0199"}
                     </span>
                   </span>
                   <span className="bd good">
@@ -531,7 +531,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Forwarding"}
                     </b>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                      {"From +91 80 4123 5678 when you’re busy or don’t pick up"}
+                      {"From +1 415 555 0100 when you’re busy or don’t pick up"}
                     </span>
                   </span>
                   <span className="obtn">
@@ -544,7 +544,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"WhatsApp"}
                     </b>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
-                      {"+91 98765 43210 · Nila & Co"}
+                      {"+1 415 555 0132 · Nila & Co"}
                     </span>
                   </span>
                   <span className="bd good">
@@ -580,7 +580,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Vinay"}
                     </b>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                      {"Owner · vinay@nilaandco.in"}
+                      {"Owner · vinay@nilaandco.com"}
                     </span>
                   </span>
                   <span className="bd mut">
@@ -593,7 +593,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   </span>
                   <span style={{ flex: "1" }}>
                     <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                      {"Priya Nair"}
+                      {"Paula Nolan"}
                     </b>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"Gets hand-overs on WhatsApp"}
@@ -613,7 +613,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   </span>
                   <span style={{ flex: "1" }}>
                     <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                      {"Rahul Menon"}
+                      {"Raul Cole"}
                     </b>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"Invite sent"}
@@ -767,7 +767,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   {"Privacy"}
                 </b>
                 <span style={{ display: "block", fontSize: "13px", color: "var(--mut)", margin: "2px 0 18px" }}>
-                  {"India’s DPDP Act: tell people, keep only what you need, forget on request"}
+                  {"GDPR and local privacy laws: tell people, keep only what you need, forget on request"}
                 </span>
                 <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "12px 0" }}>
                   <span style={{ flex: "1", minWidth: "0" }}>
@@ -845,7 +845,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Email"}
                     </span>
                     <span className="fld">
-                      {"vinay@nilaandco.in"}
+                      {"vinay@nilaandco.com"}
                     </span>
                   </div>
                   <div>
@@ -853,7 +853,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                       {"Phone"}
                     </span>
                     <span className="fld">
-                      {"+91 98450 11220"}
+                      {"+1 415 555 0148"}
                     </span>
                   </div>
                   <div>
@@ -895,7 +895,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 </svg>
               </span>
               <span style={{ flex: "1", fontSize: "16px" }}>
-                {"rohan"}
+                {"ryan"}
                 <span style={{ display: "inline-block", width: "1.5px", height: "18px", background: "var(--text)", verticalAlign: "middle", marginLeft: "1px" }}>
                 </span>
               </span>
@@ -914,7 +914,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                     </path>
                   </svg>
                 </span>
-                {"When did Rohan last call, and what did he want?"}
+                {"When did Ryan last call, and what did he want?"}
                 <span className="kb" style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)" }}>
                   {"↵"}
                 </span>
@@ -922,15 +922,15 @@ export default function AppShell({ children }: { children: ReactNode }) {
               <span style={{ display: "block", padding: "10px 12px 4px", fontSize: "11.5px", color: "var(--mut2)" }}>
                 {"People"}
               </span>
-              <Link href="/app/people/rohan-mehra/" className="mi" style={{ height: "40px" }} data-s="s2">
+              <Link href="/app/people/ryan-mitchell/" className="mi" style={{ height: "40px" }} data-s="s2">
                 <span style={{ color: "var(--mut)", display: "inline-flex" }}>
                   <span style={{ width: "22px", height: "22px", borderRadius: "50%", background: "var(--soft)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "11px", fontWeight: "600", color: "var(--text)" }}>
                     {"R"}
                   </span>
                 </span>
-                {"Rohan Mehta "}
+                {"Ryan Mitchell "}
                 <span style={{ color: "var(--mut)", fontSize: "12.5px" }}>
-                  {"· +91 98•• ••21 · 4 conversations"}
+                  {"· +1 415 ••• ••21 · 4 conversations"}
                 </span>
                 <span className="kb" style={{ marginLeft: "auto", fontSize: "11.5px", color: "var(--mut2)" }}>
                 </span>
@@ -941,7 +941,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                     {"R"}
                   </span>
                 </span>
-                {"Rohan Iyer "}
+                {"Ryan Lee "}
                 <span style={{ color: "var(--mut)", fontSize: "12.5px" }}>
                   {"· Instagram · new this week"}
                 </span>
@@ -958,7 +958,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                     </path>
                   </svg>
                 </span>
-                {"Rohan Mehta · call, today 6:12 PM "}
+                {"Ryan Mitchell · call, today 6:12 PM "}
                 <span style={{ color: "var(--mut)", fontSize: "12.5px" }}>
                   {"· booked Saturday 10 AM for 5"}
                 </span>
@@ -1057,7 +1057,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
               </span>
               <span style={{ flex: "1" }}>
                 <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                  {"Arjun is waiting for a person"}
+                  {"Aaron is waiting for a person"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   {"Group price for 8 · 9 min ago"}
@@ -1075,7 +1075,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
               </span>
               <span style={{ flex: "1" }}>
                 <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                  {"P. Iyer asked for a call back"}
+                  {"P. Okafor asked for a call back"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   {"25 min ago"}
@@ -1096,7 +1096,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
               </span>
               <span style={{ flex: "1" }}>
                 <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                  {"Riya booked Standard · tomorrow 6:30 PM"}
+                  {"Rita booked Standard · tomorrow 6:30 PM"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   {"Booked by Vegham · just now"}
@@ -1112,7 +1112,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
               </span>
               <span style={{ flex: "1" }}>
                 <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                  {"Meera moved her visit to Saturday"}
+                  {"Maya moved her visit to Saturday"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   {"1 hour ago"}

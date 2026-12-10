@@ -575,7 +575,7 @@ export default function SecurityPage() {
                   {"© 2026 Vegham. All rights reserved."}
                 </span>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
-                  {"Made in India 🇮🇳 for businesses everywhere"}
+                  {"Made for businesses everywhere"}
                 </span>
               </div>
               <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "12px" }}>
@@ -586,7 +586,7 @@ export default function SecurityPage() {
                     <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18">
                     </path>
                   </svg>
-                  {"English · ₹ INR"}
+                  {"English · $ USD"}
                   <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" strokeWidth="2">
                     <path d="M6 9l6 6 6-6">
                     </path>

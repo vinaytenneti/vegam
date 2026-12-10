@@ -55,7 +55,7 @@ export default function SetupGoLive() {
                       </span>
                     </span>
                     <span className="chip2" style={{ fontFamily: "ui-monospace, Menlo, monospace" }}>
-                      {"*61*08047192200*11*20# "}
+                      {"*71 415 555 0199 "}
                       <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                         <rect x="8" y="8" width="12" height="12" rx="2">
                         </rect>

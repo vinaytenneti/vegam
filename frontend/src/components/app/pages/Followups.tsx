@@ -121,7 +121,7 @@ export default function Followups() {
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
                       <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
-                        {"Ananya Rao"}
+                        {"Anna Rossi"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
@@ -142,7 +142,7 @@ export default function Followups() {
                     </span>
                   </div>
                   <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
-                    {"“Hi Ananya! Just checking in on the prices I shared on Saturday. Would you like me to book a first visit this week?”"}
+                    {"“Hi Anna! Just checking in on the prices I shared on Saturday. Would you like me to book a first visit this week?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
@@ -176,7 +176,7 @@ export default function Followups() {
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
                       <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
-                        {"P. Iyer"}
+                        {"P. Okafor"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
@@ -231,7 +231,7 @@ export default function Followups() {
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
                       <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
-                        {"Vikram Singh"}
+                        {"Victor Hale"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
@@ -252,7 +252,7 @@ export default function Followups() {
                     </span>
                   </div>
                   <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
-                    {"“Hi Vikram, we now have evening slots till 8 PM on weekdays. Want me to hold one for you?”"}
+                    {"“Hi Victor, we now have evening slots till 8 PM on weekdays. Want me to hold one for you?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>
@@ -286,7 +286,7 @@ export default function Followups() {
                     </span>
                     <span style={{ flex: "1", minWidth: "0" }}>
                       <b style={{ display: "block", fontWeight: "600", fontSize: "14.5px" }}>
-                        {"Kavya Nair"}
+                        {"Kate Nolan"}
                       </b>
                       <span style={{ fontSize: "12.5px", color: "var(--mut)" }}>
                         <span style={{ color: "#10B981" }}>
@@ -307,7 +307,7 @@ export default function Followups() {
                     </span>
                   </div>
                   <div style={{ padding: "12px 14px", borderRadius: "12px", background: "var(--soft2)", fontSize: "13.5px", lineHeight: "1.55" }}>
-                    {"“Hi Kavya! You mentioned your group might come back in November. Saturday mornings have room. Shall I check a date?”"}
+                    {"“Hi Kate! You mentioned your group might come back in November. Saturday mornings have room. Shall I check a date?”"}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                     <span style={{ fontSize: "12.5px", color: "var(--mut)", flex: "1" }}>

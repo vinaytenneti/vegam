@@ -643,7 +643,7 @@ export default function Hero() {
                       </span>
                       <span>
                         <b style={{ fontWeight: "600" }}>
-                          {"Rohan Mehta"}
+                          {"Ryan Mitchell"}
                         </b>
                         <span style={{ display: "block", fontSize: "12px", color: "#8A8A8A" }}>
                           {"Phone call · 0:38"}
@@ -657,7 +657,7 @@ export default function Hero() {
                     </span>
                   </span>
                   <span style={{ alignSelf: "flex-start", maxWidth: "78%", background: "#16182A", color: "#FFFFFF", padding: "9px 13px", borderRadius: "16px 16px 16px 4px" }}>
-                    {"Hi Rohan, good to hear from you again. Still looking at weekend sessions?"}
+                    {"Hi Ryan, good to hear from you again. Still looking at weekend sessions?"}
                   </span>
                   <span style={{ alignSelf: "flex-end", maxWidth: "72%", background: "#F3F3F5", padding: "9px 13px", borderRadius: "16px 16px 4px 16px" }}>
                     {"Yes! You remembered. Is Saturday morning open?"}
@@ -775,7 +775,7 @@ export default function Hero() {
                     </span>
                     <span style={{ minWidth: "0" }}>
                       <span style={{ display: "block", fontSize: "13.5px", color: "#1F1F1F" }}>
-                        {"Speaks Hindi and English"}
+                        {"Speaks Spanish and English"}
                       </span>
                       <span style={{ display: "block", fontSize: "12px", color: "#8A8A8A" }}>
                         {"Switches between both"}

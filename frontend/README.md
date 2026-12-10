@@ -89,6 +89,6 @@ The app shell keeps the boards' mechanism for menus, the settings pop-up, the th
 | `/setup/`, `/setup/voice/`, `/setup/test-call/`, `/setup/go-live/` | Set-up steps |
 | `/app/`, `/app/welcome/` | Home, first-login Home |
 | `/app/conversations/`, `/app/conversations/chat/` | A call, a WhatsApp hand-over |
-| `/app/people/`, `/app/people/rohan-mehra/` | People, one person's memory |
+| `/app/people/`, `/app/people/ryan-mitchell/` | People, one person's memory |
 | `/app/follow-ups/`, `/app/insights/` | Follow-ups, Insights |
 | `/app/agent/` + `languages/`, `memory/`, `knowledge/`, `channels/`, `test-call/` | Your agent |
