@@ -368,8 +368,6 @@ def port_shell(keys):
 
 APP_PAGES = [
     ('AppHome', 'Home', '/app/', 'Home'), ('AppWelcome', 'Welcome', '/app/welcome/', 'Welcome'),
-    ('AppConversations', 'Conversations', '/app/conversations/', 'Conversations'),
-    ('AppConversationChat', 'ConversationChat', '/app/conversations/chat/', 'Conversations'),
     ('AppPeople', 'People', '/app/people/', 'People'), ('AppPerson', 'Person', '/app/people/ryan-mitchell/', 'Ryan Mitchell'),
     ('AppFollowups', 'Followups', '/app/follow-ups/', 'Follow-ups'), ('AppInsights', 'Insights', '/app/insights/', 'Insights'),
     ('AppAgent', 'Agent', '/app/agent/', 'Your agent'), ('AppAgentLanguages', 'AgentLanguages', '/app/agent/languages/', 'Languages'),

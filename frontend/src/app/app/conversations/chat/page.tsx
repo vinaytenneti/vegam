@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import ConversationChat from "@/components/app/pages/ConversationChat";
+import Inbox from "@/components/app/inbox/Inbox";
 
 export const metadata: Metadata = { title: "Conversations · Vegham" };
 
 export default function Page() {
-  return <ConversationChat />;
+  return <Inbox initial="maya" />;
 }
