@@ -100,7 +100,7 @@ export default function SetupGoLive() {
                 </svg>
                 <span style={{ flex: "1" }}>
                   <b style={{ display: "block", fontWeight: "600" }}>
-                    {"Also answer WhatsApp"}
+                    {"Also answer WhatsApp and other chat apps and other chat apps and other chat apps and other chat apps and other chat apps"}
                   </b>
                   <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                     {"Same receptionist, same memory. Takes 2 minutes."}

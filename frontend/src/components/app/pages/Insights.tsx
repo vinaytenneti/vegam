@@ -219,7 +219,7 @@ export default function Insights() {
                       <span className="lgd">
                         <i style={{ background: "#10B981" }}>
                         </i>
-                        {"WhatsApp chats"}
+                        {"Texts and chats"}
                       </span>
                     </span>
                   </div>
@@ -578,7 +578,7 @@ export default function Insights() {
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0", borderTop: "1px solid var(--line)" }}>
                     <span style={{ flex: "1", fontSize: "14px" }}>
-                      {"Texted back on WhatsApp"}
+                      {"Texted back"}
                     </span>
                     <span className="bar" style={{ width: "150px" }}>
                       <span style={{ width: "100%", background: "var(--text)" }}>
@@ -645,7 +645,7 @@ export default function Insights() {
                         {"2.1 sec"}
                       </div>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                        {"first reply on WhatsApp"}
+                        {"first reply to a text"}
                       </span>
                     </div>
                     <div style={{ padding: "14px", borderRadius: "16px", background: "var(--soft2)" }}>

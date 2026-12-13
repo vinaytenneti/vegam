@@ -1,4 +1,4 @@
-// Small icons for the conversations screen (Lucide-style strokes, plus the WhatsApp mark).
+// Small icons for the conversations screen (Lucide-style strokes, plus the WhatsApp mark; texts use a plain speech bubble).
 import type { ReactNode } from "react";
 
 function Stroke({ size = 16, children }: { size?: number; children: ReactNode }) {
@@ -12,6 +12,11 @@ function Stroke({ size = 16, children }: { size?: number; children: ReactNode })
 export const PhoneIcon = ({ size }: { size?: number }) => (
   <Stroke size={size}>
     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" />
+  </Stroke>
+);
+export const TextIcon = ({ size }: { size?: number }) => (
+  <Stroke size={size}>
+    <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" />
   </Stroke>
 );
 export const MemoryIcon = ({ size }: { size?: number }) => (

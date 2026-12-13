@@ -55,7 +55,7 @@ export default function PricingPage() {
                         </path>
                       </svg>
                     </span>
-                    {"WhatsApp, Instagram, Messenger and Telegram"}
+                    {"Text messages, WhatsApp, Instagram, Messenger and Telegram"}
                   </span>
                   <span className="vg-slide" style={{ animationRange: "entry 20% cover 40%", display: "flex", gap: "10px", fontSize: "14.5px", color: "#5C5C5C" } as CSSProperties}>
                     <span style={{ flex: "none", marginTop: "2px", color: "#10B981" }}>
@@ -269,6 +269,35 @@ export default function PricingPage() {
                   <tr className="vg-rv">
                     <td colSpan={4} style={{ padding: "28px 0 10px", fontSize: "12px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#6B6B6B" }}>
                       {"Channels"}
+                    </td>
+                  </tr>
+                  <tr className="vg-rv">
+                    <td style={{ padding: "14px 16px 14px 0", fontSize: "15px", borderTop: "1px solid #F0F0F3" }}>
+                      {"Text messages (SMS)"}
+                    </td>
+                    <td style={{ padding: "14px 16px", textAlign: "center", fontSize: "14.5px", color: "#3D3D3D", borderTop: "1px solid #F0F0F3" }}>
+                      <span className="vg-pop" style={{ display: "inline-flex", color: "#10B981", animationRange: "entry 30% cover 50%" } as CSSProperties}>
+                        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M5 12.5l4.5 4.5L19 7.5">
+                          </path>
+                        </svg>
+                      </span>
+                    </td>
+                    <td style={{ padding: "14px 16px", textAlign: "center", fontSize: "14.5px", color: "#3D3D3D", borderTop: "1px solid #F0F0F3" }}>
+                      <span className="vg-pop" style={{ display: "inline-flex", color: "#10B981", animationRange: "entry 30% cover 50%" } as CSSProperties}>
+                        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M5 12.5l4.5 4.5L19 7.5">
+                          </path>
+                        </svg>
+                      </span>
+                    </td>
+                    <td style={{ padding: "14px 16px", textAlign: "center", fontSize: "14.5px", color: "#3D3D3D", borderTop: "1px solid #F0F0F3" }}>
+                      <span className="vg-pop" style={{ display: "inline-flex", color: "#10B981", animationRange: "entry 30% cover 50%" } as CSSProperties}>
+                        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M5 12.5l4.5 4.5L19 7.5">
+                          </path>
+                        </svg>
+                      </span>
                     </td>
                   </tr>
                   <tr className="vg-rv">
@@ -755,10 +784,10 @@ export default function PricingPage() {
                   </svg>
                 </span>
                 <b style={{ display: "block", marginTop: "18px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "500", fontSize: "22px", letterSpacing: "-0.025em" }}>
-                  {"Call and WhatsApp charges at cost"}
+                  {"Call and message charges at cost"}
                 </b>
                 <span style={{ display: "block", marginTop: "8px", fontSize: "15.5px", color: "#5C5C5C" }}>
-                  {"Phone minutes and WhatsApp’s own message fees are passed on with no mark-up, and shown separately on your bill."}
+                  {"Phone minutes and message fees from carriers and chat apps are passed on with no mark-up, and shown separately on your bill."}
                 </span>
               </div>
               <div className="vg-rv" style={{ padding: "32px 0 0", borderTop: "1px solid #E2E2E6" }}>
@@ -836,7 +865,7 @@ export default function PricingPage() {
                   </span>
                 </summary>
                 <p style={{ margin: "12px 0 0", maxWidth: "620px", fontSize: "16px", color: "#5C5C5C" }}>
-                  {"Only what the phone company and WhatsApp charge for calls and messages. We pass those on at cost and show them separately."}
+                  {"Only what phone carriers and chat apps charge for calls and messages. We pass those on at cost and show them separately."}
                 </p>
               </details>
               <details className="vg-rv" style={{ borderTop: "1px solid #E8E8EC", padding: "22px 0" }}>

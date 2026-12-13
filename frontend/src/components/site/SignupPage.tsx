@@ -559,7 +559,7 @@ export default function SignupPage() {
                     </span>
                     <span>
                       <span style={{ display: "block", fontSize: "15px", color: "#FFFFFF" }}>
-                        {"Connect WhatsApp and your phone"}
+                        {"Connect your phone number"}
                       </span>
                       <span style={{ display: "block", fontSize: "13.5px", color: "#9EA3BD" }}>
                         {"Guided, about 10 minutes"}

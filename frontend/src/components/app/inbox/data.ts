@@ -1,6 +1,6 @@
 // Sample conversations for the demo inbox. Nothing here is real customer data.
 
-export type Channel = "call" | "whatsapp";
+export type Channel = "call" | "text" | "whatsapp";
 export type Status = "needs" | "open" | "done";
 
 export type Message =
@@ -36,8 +36,8 @@ export const CONVERSATIONS: Conversation[] = [
     id: "maya",
     name: "Maya Ortiz",
     initial: "M",
-    channel: "whatsapp",
-    contact: "WhatsApp · +1 415 555 0177",
+    channel: "text",
+    contact: "Text · +1 415 555 0177",
     time: "12m",
     preview: "Asked for a price not in your list",
     status: "needs",
@@ -51,8 +51,7 @@ export const CONVERSATIONS: Conversation[] = [
       { from: "vegham", text: "Let me check that price with the team. Someone will reply in a few minutes.", time: "5:53 PM" },
     ],
     suggested: "For two people, 4 sessions each, it’s $280. As you’ve been coming for 2 years, we can do $250. Shall I book Friday 6 PM for both?",
-    replyWindow: "23 h left to reply free on WhatsApp",
-    knew: ["Comes every Saturday 11 AM, with Paula", "Has a 10-visit pack · 4 left", "Prefers WhatsApp, never calls", "Customer since Nov 2024 · 38 visits"],
+    knew: ["Comes every Saturday 11 AM, with Paula", "Has a 10-visit pack · 4 left", "Prefers texts, never calls", "Customer since Nov 2024 · 38 visits"],
     learned: ["Wants Friday 6 PM this week only", "Her sister may join (new person)", "Asked for a 2-person price"],
   },
   {
@@ -93,17 +92,17 @@ export const CONVERSATIONS: Conversation[] = [
     tag: "Returning · 6 months",
     call: {
       length: "0:41",
-      summary: "Came back about the weekend group sessions he asked about in May. The group is now 5 people. Vegham booked Saturday 10 AM for 5 ($175) and sent the details on WhatsApp.",
+      summary: "Came back about the weekend group sessions he asked about in May. The group is now 5 people. Vegham booked Saturday 10 AM for 5 ($175) and texted the details.",
       outcome: "Booked",
     },
     messages: [
       { from: "vegham", text: "Hi Ryan, good to hear from you again! Last time, back in May, you were asking about our weekend group sessions. Still thinking about those?", time: "0:01", remembered: "Last time, back in May, you were asking about our weekend group sessions" },
       { from: "customer", text: "Yeah, actually yes. Now we are 5 people. Is Saturday morning possible?", time: "0:07" },
-      { from: "vegham", text: "Yes, Saturday 10 AM has room for 5. It’s $35 per person, so $175. Should I send the details on WhatsApp like last time?", time: "0:12", remembered: "Should I send the details on WhatsApp like last time?" },
+      { from: "vegham", text: "Yes, Saturday 10 AM has room for 5. It’s $35 per person, so $175. Should I text you the details like last time?", time: "0:12", remembered: "Should I text you the details like last time?" },
       { from: "customer", text: "Yes please. Book it.", time: "0:21" },
       { from: "vegham", text: "Done. Saturday 10 AM for 5, under Ryan. The details are on their way.", time: "0:24" },
     ],
-    knew: ["Speaks Spanish and English", "Asked about weekend group sessions · “will think about it” · 14 May", "Prefers details on WhatsApp", "Group of 3 then"],
+    knew: ["Speaks Spanish and English", "Asked about weekend group sessions · “will think about it” · 14 May", "Prefers details by text", "Group of 3 then"],
     learned: ["Group is now 5 people (was 3)", "Booked Sat 15 Nov, 10 AM group session", "Open loop closed: group sessions"],
     profile: "/app/people/ryan-mitchell/",
   },
@@ -131,7 +130,7 @@ export const CONVERSATIONS: Conversation[] = [
     name: "+1 628 ••• ••88",
     initial: "+",
     channel: "call",
-    contact: "Missed call · texted back on WhatsApp",
+    contact: "Missed call · texted back",
     time: "3:10 PM",
     preview: "Missed · texted back in 6 sec",
     status: "open",
@@ -139,7 +138,7 @@ export const CONVERSATIONS: Conversation[] = [
     tag: "New",
     messages: [
       { from: "event", text: "Missed call while you were busy · Vegham texted back in 6 seconds", time: "3:10 PM" },
-      { from: "vegham", text: "Sorry we missed your call! This is Nila & Co. How can we help?", time: "3:10 PM" },
+      { from: "vegham", text: "Sorry we missed your call! This is Harbor & Co. How can we help?", time: "3:10 PM" },
       { from: "customer", text: "Do you have anything Saturday morning?", time: "3:14 PM" },
       { from: "vegham", text: "Yes, 9 AM and 11 AM are free. Would you like one of them?", time: "3:14 PM" },
     ],
@@ -150,8 +149,8 @@ export const CONVERSATIONS: Conversation[] = [
     id: "anna",
     name: "Anna Rossi",
     initial: "A",
-    channel: "whatsapp",
-    contact: "WhatsApp · +1 415 555 0163",
+    channel: "text",
+    contact: "Text · +1 415 555 0163",
     time: "1:22 PM",
     preview: "Asked about prices · sent the list",
     status: "open",

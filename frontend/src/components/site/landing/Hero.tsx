@@ -663,7 +663,7 @@ export default function Hero() {
                     {"Yes! You remembered. Is Saturday morning open?"}
                   </span>
                   <span style={{ alignSelf: "flex-start", maxWidth: "78%", background: "#16182A", color: "#FFFFFF", padding: "9px 13px", borderRadius: "16px 16px 16px 4px" }}>
-                    {"Saturday 10 AM is free. Shall I hold it and send the details on WhatsApp, like last time?"}
+                    {"Saturday 10 AM is free. Shall I hold it and text you the details, like last time?"}
                   </span>
                   <span style={{ marginTop: "auto", display: "flex", alignItems: "center", gap: "12px", paddingTop: "12px", borderTop: "1px solid #F0F0F3", fontSize: "12.5px", color: "#8A8A8A" }}>
                     <span aria-hidden="true" style={{ display: "inline-flex", alignItems: "center", gap: "3px", height: "22px" }}>
@@ -791,7 +791,7 @@ export default function Hero() {
                     </span>
                     <span style={{ minWidth: "0" }}>
                       <span style={{ display: "block", fontSize: "13.5px", color: "#1F1F1F" }}>
-                        {"Likes details on WhatsApp"}
+                        {"Likes details by text"}
                       </span>
                       <span style={{ display: "block", fontSize: "12px", color: "#8A8A8A" }}>
                         {"Same number as his calls"}

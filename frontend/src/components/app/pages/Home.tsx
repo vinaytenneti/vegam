@@ -66,7 +66,7 @@ export default function Home() {
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", height: "30px", padding: "0 12px", borderRadius: "999px", background: "var(--goodbg)", color: "var(--good)", fontSize: "13px", fontWeight: "500" }} data-s="s1">
                   <span style={{ width: "7px", height: "7px", borderRadius: "50%", background: "var(--good)" }}>
                   </span>
-                  {"Answering calls and WhatsApp"}
+                  {"Answering calls and texts"}
                 </span>
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "12px" }}>
@@ -94,7 +94,7 @@ export default function Home() {
                 </div>
                 <div className="rc" style={{ padding: "16px 18px" }}>
                   <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                    {"WhatsApp replies"}
+                    {"Text and chat replies"}
                   </span>
                   <div className="hero" style={{ fontSize: "30px", marginTop: "2px" }}>
                     {"41"}

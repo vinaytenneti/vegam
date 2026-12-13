@@ -23,7 +23,7 @@ export default function PrivacyPage() {
                 {"Terms"}
               </span>
               <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
-                {"Data protection (DPDP)"}
+                {"Data protection (GDPR, CCPA)"}
               </span>
               <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
                 {"Cookies"}
@@ -225,6 +225,11 @@ export default function PrivacyPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

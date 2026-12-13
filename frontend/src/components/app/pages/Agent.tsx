@@ -308,7 +308,7 @@ export default function Agent() {
                       {"Calm and professional"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
-                      {"“Good evening, Nila & Co. How may I help you?”"}
+                      {"“Good evening, Harbor & Co. How may I help you?”"}
                     </span>
                   </div>
                   <div className="pick" style={{ gap: "6px" }}>
@@ -316,7 +316,7 @@ export default function Agent() {
                       {"Quick and to the point"}
                     </b>
                     <span style={{ fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
-                      {"“Nila & Co, hi. What do you need?”"}
+                      {"“Harbor & Co, hi. What do you need?”"}
                     </span>
                   </div>
                 </div>
@@ -337,7 +337,7 @@ export default function Agent() {
                       </svg>
                     </span>
                     <span style={{ flex: "1", fontSize: "14px" }}>
-                      {"Hello, Nila & Co. How can I help?"}
+                      {"Hello, Harbor & Co. How can I help?"}
                     </span>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                       {"New callers"}
@@ -471,7 +471,7 @@ export default function Agent() {
                         </path>
                       </svg>
                     </span>
-                    {"Send the caller a WhatsApp summary"}
+                    {"Text the caller a summary"}
                   </span>
                   <span className="chip2" style={{ height: "32px" }}>
                     <span style={{ color: "#10B981" }}>

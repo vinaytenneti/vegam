@@ -7,14 +7,16 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "@/components/app/Toast";
 import { CONVERSATIONS, type Conversation, type Message } from "./data";
-import { BackIcon, BookIcon, CheckIcon, CloseIcon, MemoryIcon, PauseIcon, PhoneIcon, PlayIcon, PlusIcon, SearchIcon, SendIcon, WhatsAppIcon } from "./icons";
+import { BackIcon, BookIcon, CheckIcon, CloseIcon, MemoryIcon, PauseIcon, PhoneIcon, PlayIcon, PlusIcon, SearchIcon, SendIcon, TextIcon, WhatsAppIcon } from "./icons";
 
-type Filter = "all" | "calls" | "whatsapp" | "needs";
+type Filter = "all" | "calls" | "messages" | "needs";
+
+const CHANNEL_LABEL = { call: "Phone call", text: "Text message", whatsapp: "WhatsApp" } as const;
 
 function ChannelBadge({ channel }: { channel: Conversation["channel"] }) {
   return (
-    <span className="ib-badge" aria-label={channel === "call" ? "Phone call" : "WhatsApp"}>
-      {channel === "call" ? <PhoneIcon size={10} /> : <WhatsAppIcon size={11} />}
+    <span className="ib-badge" aria-label={CHANNEL_LABEL[channel]}>
+      {channel === "call" ? <PhoneIcon size={10} /> : channel === "text" ? <TextIcon size={10} /> : <WhatsAppIcon size={11} />}
     </span>
   );
 }
@@ -64,7 +66,7 @@ export default function Inbox({ initial = "maya" }: { initial?: string }) {
     const q = query.trim().toLowerCase();
     return items.filter((c) => {
       if (filter === "calls" && c.channel !== "call") return false;
-      if (filter === "whatsapp" && c.channel !== "whatsapp") return false;
+      if (filter === "messages" && c.channel === "call") return false;
       if (filter === "needs" && c.status !== "needs") return false;
       if (q && !`${c.name} ${c.preview}`.toLowerCase().includes(q)) return false;
       return true;
@@ -95,7 +97,7 @@ export default function Inbox({ initial = "maya" }: { initial?: string }) {
       messages: [...c.messages, { from: "you", text: body, time: "now" }],
     }));
     setDraft("");
-    toast(conv.channel === "whatsapp" ? `Sent to ${conv.name} on WhatsApp` : "Reply saved");
+    toast(conv.channel === "call" ? "Note saved" : `Sent to ${conv.name} by ${conv.channel === "text" ? "text" : "WhatsApp"}`);
   };
 
   const letVeghamContinue = () => {
@@ -128,7 +130,7 @@ export default function Inbox({ initial = "maya" }: { initial?: string }) {
   const filters: { id: Filter; label: string; count?: number }[] = [
     { id: "all", label: "All" },
     { id: "calls", label: "Calls" },
-    { id: "whatsapp", label: "WhatsApp" },
+    { id: "messages", label: "Messages" },
     { id: "needs", label: "Needs you", count: needsCount },
   ];
 
@@ -340,7 +342,7 @@ export default function Inbox({ initial = "maya" }: { initial?: string }) {
                   }
                 }}
                 rows={1}
-                placeholder={conv.channel === "whatsapp" ? `Reply to ${conv.name.split(" ")[0]}… Vegham pauses while you write` : `Add a note for ${conv.name.split(" ")[0]}…`}
+                placeholder={conv.channel !== "call" ? `Reply to ${conv.name.split(" ")[0]}… Vegham pauses while you write` : `Add a note for ${conv.name.split(" ")[0]}…`}
                 aria-label="Your reply"
               />
               <button type="submit" className="pbtn" disabled={!draft.trim()} aria-label="Send">

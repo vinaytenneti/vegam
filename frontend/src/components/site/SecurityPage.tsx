@@ -358,7 +358,7 @@ export default function SecurityPage() {
                 </Link>
                 {" · "}
                 <a href="#" style={{ color: "#16182A" }}>
-                  {"Data protection (DPDP)"}
+                  {"Data protection (GDPR, CCPA)"}
                 </a>
               </p>
             </div>
@@ -474,6 +474,11 @@ export default function SecurityPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

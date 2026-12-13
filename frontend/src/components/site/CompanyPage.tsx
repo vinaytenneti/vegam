@@ -24,9 +24,6 @@ export default function CompanyPage() {
                 {"One that picks up every call and message, speaks the customer’s language, and remembers each person it talks to."}
               </p>
               <div className="vg-hero" style={{ animationDelay: ".42s", margin: "40px auto 0", maxWidth: "640px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "14px 28px", padding: "22px 32px", borderRadius: "24px", background: "#FFFFFF", border: "1px solid #ECECEF", textAlign: "left" }}>
-                <span style={{ flex: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "52px", lineHeight: "1.1", letterSpacing: "-0.03em", color: "transparent", background: "linear-gradient(100deg, #10B981 0%, #0EA5A4 25%, #3B6CF6 55%, #7C3AED 80%, #DB2777 100%)", WebkitBackgroundClip: "text", backgroundClip: "text" }} data-s="s4">
-                  {"वेग"}
-                </span>
                 <p style={{ flex: "1 1 320px", margin: "0", fontSize: "16px", color: "#5C5C5C" }}>
                   <b style={{ fontWeight: "600", color: "#141414" }}>
                     {"Vegham"}
@@ -35,7 +32,7 @@ export default function CompanyPage() {
                   <i>
                     {"vegam"}
                   </i>
-                  {", the Sanskrit word for speed. It’s our promise: every customer answered in seconds."}
+                  {", an old word for speed. It’s our promise: every customer answered in seconds."}
                 </p>
               </div>
             </div>
@@ -50,7 +47,7 @@ export default function CompanyPage() {
             </div>
             <div style={{ flex: "2 1 560px", fontSize: "21px", lineHeight: "1.6", color: "#2B2B2B" }}>
               <p className="vg-rv" style={{ margin: "0" }}>
-                {"Most businesses don’t lose customers because of their service. They lose them in the first few minutes: a WhatsApp that sits unread, a call nobody could pick up, a follow-up nobody had time to send."}
+                {"Most businesses don’t lose customers because of their service. They lose them in the first few minutes: a message that sits unread, a call nobody could pick up, a follow-up nobody had time to send."}
               </p>
               <p className="vg-rv" style={{ margin: "22px 0 0", color: "#5C5C5C" }}>
                 {"Big companies solve this with call centres and large teams. Vegham gives every business the same: an AI voice agent that answers in seconds, remembers every customer and follows up, in the language the customer speaks."}
@@ -62,37 +59,37 @@ export default function CompanyPage() {
           <div className="vg-rowL" style={{ display: "flex", width: "max-content", fontFamily: "var(--font-tight), sans-serif", fontSize: "40px", lineHeight: "1", letterSpacing: "-0.04em", color: "#16182A", whiteSpace: "nowrap" }} data-s="s6">
             <span style={{ display: "flex", gap: "48px", paddingRight: "48px" }}>
               <span>
-                {"वेग"}
-              </span>
-              <span style={{ color: "#C4C4CC" }}>
-                {"·"}
-              </span>
-              <span>
                 {"speed"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"వేగం"}
+                {"vitesse"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"வேகம்"}
+                {"velocidad"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"ವೇಗ"}
+                {"Tempo"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"বেগ"}
+                {"snelheid"}
+              </span>
+              <span style={{ color: "#C4C4CC" }}>
+                {"·"}
+              </span>
+              <span>
+                {"velocità"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
@@ -100,37 +97,37 @@ export default function CompanyPage() {
             </span>
             <span aria-hidden="true" style={{ display: "flex", gap: "48px", paddingRight: "48px" }}>
               <span>
-                {"वेग"}
-              </span>
-              <span style={{ color: "#C4C4CC" }}>
-                {"·"}
-              </span>
-              <span>
                 {"speed"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"వేగం"}
+                {"vitesse"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"வேகம்"}
+                {"velocidad"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"ವೇಗ"}
+                {"Tempo"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
               </span>
               <span>
-                {"বেগ"}
+                {"snelheid"}
+              </span>
+              <span style={{ color: "#C4C4CC" }}>
+                {"·"}
+              </span>
+              <span>
+                {"velocità"}
               </span>
               <span style={{ color: "#C4C4CC" }}>
                 {"·"}
@@ -160,7 +157,7 @@ export default function CompanyPage() {
               </h2>
             </div>
             <div className="vg-par" style={{ marginTop: "44px", display: "flex", flexWrap: "wrap", gap: "16px" }}>
-              <div className="vg-lift vg-rv" style={{ flex: "1 1 260px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
+              <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
                 <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
                   {"01"}
                 </span>
@@ -171,7 +168,7 @@ export default function CompanyPage() {
                   {"A message left unanswered is a person left waiting. We build so nobody has to wait."}
                 </p>
               </div>
-              <div className="vg-lift vg-rv" style={{ flex: "1 1 260px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
+              <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
                 <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
                   {"02"}
                 </span>
@@ -179,10 +176,10 @@ export default function CompanyPage() {
                   {"Built for everyone, everywhere"}
                 </h3>
                 <p style={{ margin: "0", color: "#6B6B6B" }}>
-                  {"Made for how people really talk: in many languages, on WhatsApp, on the phone."}
+                  {"Made for how people really talk: in many languages, by text, on the phone."}
                 </p>
               </div>
-              <div className="vg-lift vg-rv" style={{ flex: "1 1 260px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
+              <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
                 <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
                   {"03"}
                 </span>
@@ -193,7 +190,7 @@ export default function CompanyPage() {
                   {"The AI handles the routine. You decide what it says and when it hands over."}
                 </p>
               </div>
-              <div className="vg-lift vg-rv" style={{ flex: "1 1 260px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
+              <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
                 <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
                   {"04"}
                 </span>
@@ -370,6 +367,11 @@ export default function CompanyPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

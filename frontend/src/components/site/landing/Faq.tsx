@@ -46,7 +46,7 @@ export default function Faq() {
                 </span>
               </summary>
               <p style={{ margin: "12px 0 0", maxWidth: "620px", fontSize: "16px", color: "#5C5C5C" }}>
-                {"Phone calls, WhatsApp, Instagram, Messenger, Telegram and a link you can share or place on your website. Voice works on phone calls and the link. Instagram, Messenger and Telegram are chat."}
+                {"Phone calls, text messages, WhatsApp, Instagram, Messenger, Telegram and a link you can share or place on your website. Voice works on phone calls and the link. Instagram, Messenger and Telegram are chat."}
               </p>
             </details>
             <details className="vg-rv" style={{ borderTop: "1px solid #E8E8EC", padding: "22px 0" }}>

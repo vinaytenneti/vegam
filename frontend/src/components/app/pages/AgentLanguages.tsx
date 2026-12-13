@@ -87,7 +87,7 @@ export default function AgentLanguages() {
                           {"Vegham"}
                         </span>
                         <span style={{ flex: "1", fontSize: "14px", lineHeight: "1.5" }}>
-                          {"Hello, Nila & Co. How can I help?"}
+                          {"Hello, Harbor & Co. How can I help?"}
                         </span>
                       </div>
                       <div style={{ display: "flex", gap: "12px", alignItems: "flex-start" }}>
@@ -399,10 +399,10 @@ export default function AgentLanguages() {
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "9px 0" }}>
                       <b style={{ width: "110px", fontWeight: "500", fontSize: "14px" }}>
-                        {"Nila & Co"}
+                        {"Harbor & Co"}
                       </b>
                       <span style={{ flex: "1", fontSize: "13px", color: "var(--mut)" }}>
-                        {"says “NEE-la and co”"}
+                        {"says “HAR-bor and co”"}
                       </span>
                       <span className="playb" style={{ width: "28px", height: "28px" }}>
                         <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">

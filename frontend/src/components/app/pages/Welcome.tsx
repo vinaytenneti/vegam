@@ -113,10 +113,10 @@ export default function Welcome() {
                     </span>
                     <span style={{ flex: "1" }}>
                       <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
-                        {"Connect WhatsApp"}
+                        {"Turn on text messages"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"Scan once with your business number. Takes 2 minutes."}
+                        {"Uses the number customers already call. Takes 2 minutes."}
                       </span>
                     </span>
                     <span className="obtn">
@@ -169,7 +169,7 @@ export default function Welcome() {
                         {"Hear your greeting"}
                       </b>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"“Hello, Nila & Co. How can I help?” · Warm voice"}
+                        {"“Hello, Harbor & Co. How can I help?” · Warm voice"}
                       </span>
                     </span>
                   </div>

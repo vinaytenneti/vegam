@@ -83,6 +83,11 @@ export default function SiteFooter() {
                   </Link>
                 </li>
                 <li>
+                  <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                    {"Text messages"}
+                  </a>
+                </li>
+                <li>
                   <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                     {"WhatsApp"}
                   </Link>

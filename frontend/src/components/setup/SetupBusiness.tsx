@@ -44,7 +44,7 @@ export default function SetupBusiness() {
                     <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18">
                     </path>
                   </svg>
-                  {"nilaandco.com"}
+                  {"harborandco.com"}
                 </span>
                 <span className="pbtn">
                   {"Read my website"}
@@ -71,7 +71,7 @@ export default function SetupBusiness() {
                       {"Business name"}
                     </span>
                     <span className="v" style={{ color: "var(--text)" }}>
-                      {"Nila & Co"}
+                      {"Harbor & Co"}
                     </span>
                     <span style={{ fontSize: "13px", color: "var(--mut)" }}>
                       {"Edit"}

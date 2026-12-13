@@ -15,7 +15,7 @@ const I = ({ d, children }: { d?: string; children?: ReactNode }) => (
 
 const TABS: { id: Tab; label: string; icon: ReactNode; group?: string }[] = [
   { id: "business", label: "Business", group: "Workspace", icon: <I d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3" /> },
-  { id: "phone", label: "Phone and WhatsApp", icon: <I d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /> },
+  { id: "phone", label: "Phone and messaging", icon: <I d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /> },
   { id: "team", label: "Team", icon: <I d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0" /> },
   { id: "plan", label: "Plan and usage", icon: <I d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18M16 15h2" /> },
   { id: "privacy", label: "Privacy", icon: <I d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" /> },
@@ -36,25 +36,25 @@ type Hours = { open: boolean; from: string; to: string };
 type Member = { name: string; email: string; role: "Owner" | "Admin" | "Member"; note: string; invited?: boolean };
 
 const INITIAL = {
-  businessName: "Nila & Co",
+  businessName: "Harbor & Co",
   businessPhone: "+1 415 555 0100",
   address: "12 Market Street, Downtown",
-  website: "nilaandco.com",
+  website: "harborandco.com",
   timezone: "America/Los_Angeles",
   hours: Object.fromEntries(
     DAYS.map((d) => [d, d === "Sunday" ? { open: false, from: "10:00 AM", to: "4:00 PM" } : d === "Saturday" ? { open: true, from: "10:00 AM", to: "6:00 PM" } : { open: true, from: "9:00 AM", to: "8:00 PM" }]),
   ) as Record<(typeof DAYS)[number], Hours>,
   textBack: true,
   forwardWhen: "busy",
-  handovers: "WhatsApp",
-  callbacks: "WhatsApp and app",
-  summary: "8 PM on WhatsApp",
+  handovers: "Text message",
+  callbacks: "Text and app",
+  summary: "8 PM by text",
   weekly: "Email, Monday",
   notifyNew: true,
   notice: true,
   keepFor: "12 months",
   name: "Vinay",
-  email: "vinay@nilaandco.com",
+  email: "vinay@harborandco.com",
   phone: "+1 415 555 0148",
   language: "English",
   twoStep: true,
@@ -64,9 +64,9 @@ const INITIAL = {
 type Values = typeof INITIAL;
 
 const TEAM: Member[] = [
-  { name: "Vinay", email: "vinay@nilaandco.com", role: "Owner", note: "You" },
-  { name: "Paula Nolan", email: "paula@nilaandco.com", role: "Member", note: "Gets hand-overs on WhatsApp" },
-  { name: "Raul Cole", email: "raul@nilaandco.com", role: "Member", note: "Invite sent", invited: true },
+  { name: "Vinay", email: "vinay@harborandco.com", role: "Owner", note: "You" },
+  { name: "Paula Nolan", email: "paula@harborandco.com", role: "Member", note: "Gets hand-overs by text" },
+  { name: "Raul Cole", email: "raul@harborandco.com", role: "Member", note: "Invite sent", invited: true },
 ];
 
 /* Small building blocks */
@@ -265,10 +265,13 @@ export default function SettingsDialog() {
           <Row title="Forward your calls" hint={`From ${v.businessPhone}`}>
             <Select label="When to forward" value={v.forwardWhen} options={["busy", "always", "after hours"]} onChange={set("forwardWhen")} />
           </Row>
+          <Row title="Text messages" hint="(415) 555 0199 · same number as your calls">
+            <span className="sd-pill good">On</span>
+          </Row>
           <Row title="WhatsApp" hint={`+1 415 555 0132 · ${v.businessName}`}>
             <span className="sd-pill good">Connected</span>
           </Row>
-          <Row title="Text back missed calls" hint="On WhatsApp within seconds">
+          <Row title="Text back missed calls" hint="By text within seconds">
             <Switch label="Text back missed calls" on={v.textBack} onChange={set("textBack")} />
           </Row>
           <div className="sd-actions">
@@ -335,13 +338,13 @@ export default function SettingsDialog() {
       body: (
         <>
           <Row title="Hand-overs" hint="When Vegham needs a person">
-            <Select label="Hand-overs" value={v.handovers} options={["WhatsApp", "WhatsApp and app", "App only", "Email"]} onChange={set("handovers")} />
+            <Select label="Hand-overs" value={v.handovers} options={["Text message", "Text and app", "WhatsApp", "App only", "Email"]} onChange={set("handovers")} />
           </Row>
           <Row title="Call-back requests">
-            <Select label="Call-back requests" value={v.callbacks} options={["WhatsApp", "WhatsApp and app", "App only", "Email"]} onChange={set("callbacks")} />
+            <Select label="Call-back requests" value={v.callbacks} options={["Text message", "Text and app", "WhatsApp", "App only", "Email"]} onChange={set("callbacks")} />
           </Row>
           <Row title="Daily summary" hint="What Vegham did today">
-            <Select label="Daily summary" value={v.summary} options={["6 PM on WhatsApp", "8 PM on WhatsApp", "8 PM by email", "Off"]} onChange={set("summary")} />
+            <Select label="Daily summary" value={v.summary} options={["6 PM by text", "8 PM by text", "8 PM by email", "Off"]} onChange={set("summary")} />
           </Row>
           <Row title="Weekly insights">
             <Select label="Weekly insights" value={v.weekly} options={["Email, Monday", "Email, Friday", "Off"]} onChange={set("weekly")} />
@@ -367,7 +370,7 @@ export default function SettingsDialog() {
           </div>
           <div className="sd-section">This month</div>
           <Meter label="Call minutes" used={212} of={500} />
-          <Meter label="WhatsApp conversations" used={742} of={1500} />
+          <Meter label="Text and chat conversations" used={742} of={1500} />
           <Meter label="People remembered" used={1284} />
           <div className="sd-actions">
             <button type="button" className="sd-btn" onClick={() => toast("Invoices: none yet during the pilot")}>
@@ -413,7 +416,7 @@ export default function SettingsDialog() {
               <Select id="sd-lang" label="Language" value={v.language} options={["English", "Español", "Français", "Deutsch", "Português"]} onChange={set("language")} />
             </div>
           </div>
-          <Row title="Two-step sign-in" hint="Code on WhatsApp when you log in on a new device">
+          <Row title="Two-step sign-in" hint="Code by text when you log in on a new device">
             <Switch label="Two-step sign-in" on={v.twoStep} onChange={set("twoStep")} />
           </Row>
           <div className="sd-actions">

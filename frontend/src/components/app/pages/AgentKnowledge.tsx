@@ -309,7 +309,7 @@ export default function AgentKnowledge() {
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
                         <b style={{ display: "block", fontWeight: "500", fontSize: "14px" }}>
-                          {"nilaandco.com"}
+                          {"harborandco.com"}
                         </b>
                         <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                           {"Read 2 days ago · 14 pages"}

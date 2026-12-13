@@ -133,13 +133,13 @@ export default function BookDemoPage() {
                     <label htmlFor="bd-b" style={{ display: "block", marginBottom: "8px", fontSize: "14px", fontWeight: "500", color: "#2B2B2B" }}>
                       {"Business name"}
                     </label>
-                    <input id="bd-b" type="text" placeholder="Nila & Co" style={{ display: "block", width: "100%", boxSizing: "border-box", height: "48px", padding: "0 16px", border: "1px solid #E2E2E6", borderRadius: "12px", background: "#FFFFFF", font: "inherit", fontSize: "15px", color: "#1F1F1F" }} />
+                    <input id="bd-b" type="text" placeholder="Harbor & Co" style={{ display: "block", width: "100%", boxSizing: "border-box", height: "48px", padding: "0 16px", border: "1px solid #E2E2E6", borderRadius: "12px", background: "#FFFFFF", font: "inherit", fontSize: "15px", color: "#1F1F1F" }} />
                   </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "14px" }}>
                   <div>
                     <label htmlFor="bd-p" style={{ display: "block", marginBottom: "8px", fontSize: "14px", fontWeight: "500", color: "#2B2B2B" }}>
-                      {"Mobile (WhatsApp)"}
+                      {"Mobile"}
                     </label>
                     <div style={{ display: "flex", gap: "8px" }}>
                       <span style={{ flex: "none", display: "inline-flex", alignItems: "center", height: "48px", padding: "0 12px", border: "1px solid #E2E2E6", borderRadius: "12px", fontSize: "15px" }}>
@@ -193,7 +193,7 @@ export default function BookDemoPage() {
                   <legend style={{ display: "block", marginBottom: "8px", fontSize: "14px", fontWeight: "500", color: "#2B2B2B", padding: "0" }}>
                     {"Pick a time "}
                     <span style={{ color: "#8A8A8A", fontWeight: "400" }}>
-                      {"(30 minutes, IST)"}
+                      {"(30 minutes, your time)"}
                     </span>
                   </legend>
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "8px" }}>
@@ -246,7 +246,7 @@ export default function BookDemoPage() {
                   {"Book my demo"}
                 </button>
                 <p style={{ margin: "0", fontSize: "13px", color: "#8A8A8A", textAlign: "center" }}>
-                  {"We’ll confirm on WhatsApp. No spam, ever."}
+                  {"We’ll confirm by text. No spam, ever."}
                 </p>
               </form>
             </div>
@@ -277,7 +277,7 @@ export default function BookDemoPage() {
                       {"A live demo on your channels"}
                     </span>
                     <span style={{ display: "block", marginTop: "2px", fontSize: "15px", color: "#6B6B6B" }}>
-                      {"Watch Vegham answer a WhatsApp, take a call and remember the caller."}
+                      {"Watch Vegham take a call, answer a text and remember the caller."}
                     </span>
                   </span>
                 </li>
@@ -311,9 +311,9 @@ export default function BookDemoPage() {
                   </path>
                 </svg>
                 <span>
-                  {"Prefer WhatsApp? Message us at "}
+                  {"Prefer to text? Message us at "}
                   <b style={{ fontWeight: "600" }}>
-                    {"[WhatsApp number]"}
+                    {"[Phone number]"}
                   </b>
                 </span>
               </div>
@@ -398,6 +398,11 @@ export default function BookDemoPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

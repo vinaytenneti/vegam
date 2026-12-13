@@ -33,7 +33,7 @@ export default function ProductPage() {
                   {"Book a demo"}
                 </Link>
               </div>
-              <div style={{ margin: "40px auto 0", maxWidth: "820px", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px" }}>
+              <div style={{ margin: "40px auto 0", maxWidth: "960px", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px" }}>
                 <a href="#voice" className="vg-hero" style={{ animationDelay: "0.45s", display: "inline-flex", alignItems: "center", height: "38px", padding: "0 16px", borderRadius: "999px", background: "#FFFFFF", border: "1px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "14.5px" }} data-s="s1">
                   {"Voice"}
                 </a>
@@ -108,7 +108,7 @@ export default function ProductPage() {
                   </span>
                 </span>
                 <span style={{ marginTop: "auto", display: "inline-flex", alignItems: "center", gap: "8px", alignSelf: "flex-start", padding: "8px 12px", borderRadius: "12px", background: "#F7F7F8", fontSize: "13px", color: "#0B8F63" }}>
-                  {"“Hi, thanks for calling Nila & Co.”"}
+                  {"“Hi, thanks for calling Harbor & Co.”"}
                 </span>
               </div>
               <div className="vg-lift vg-rv" style={{ display: "flex", flexDirection: "column", gap: "14px", padding: "26px", borderRadius: "24px", background: "#FFFFFF", border: "1px solid #ECECEF", animationRange: "entry 9% cover 35%" } as CSSProperties}>
@@ -539,7 +539,7 @@ export default function ProductPage() {
                       {"Greeting"}
                     </span>
                     <span style={{ flex: "1", fontSize: "14.5px" }}>
-                      {"“Hello, Nila & Co. How can I help?”"}
+                      {"“Hello, Harbor & Co. How can I help?”"}
                     </span>
                     <span style={{ fontSize: "12px", color: "#0B8F63", fontWeight: "500" }}>
                       {"Heard in your voice"}
@@ -694,7 +694,7 @@ export default function ProductPage() {
                           {"Prefers"}
                         </span>
                         <span style={{ flex: "1" }}>
-                          {"Saturday mornings, details on WhatsApp"}
+                          {"Saturday mornings, details by text"}
                         </span>
                       </div>
                       <div className="vg-slide" style={{ display: "flex", gap: "14px", padding: "11px 0", borderTop: "1px solid #F0F0F3", fontSize: "14px", animationRange: "entry 27% cover 49%" } as CSSProperties}>
@@ -736,14 +736,16 @@ export default function ProductPage() {
                       </div>
                       <div className="vg-slide" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0", animationRange: "entry 32% cover 54%" } as CSSProperties}>
                         <span style={{ width: "34px", height: "34px", flex: "none", borderRadius: "12px", background: "#FFFFFF", border: "1px solid #ECECEF", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
-                          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#25D366">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z">
+                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16182A" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z">
+                            </path>
+                            <path d="M8.5 12h.01M12 12h.01M15.5 12h.01">
                             </path>
                           </svg>
                         </span>
                         <span style={{ minWidth: "0" }}>
                           <b style={{ display: "block", fontWeight: "500", fontSize: "13.5px" }}>
-                            {"Today · WhatsApp"}
+                            {"Today · Text"}
                           </b>
                           <span style={{ fontSize: "12.5px", color: "#6B6B6B" }}>
                             {"Sent the details and location"}
@@ -799,7 +801,7 @@ export default function ProductPage() {
                   {"Switch on the channels you use"}
                 </h3>
                 <p className="vg-rv" style={{ margin: "14px 0 0", maxWidth: "640px", fontSize: "17px", color: "#5C5C5C" }}>
-                  {"Phone, WhatsApp and a link for your website to start with; Instagram, Messenger and Telegram when you want them. Each takes about two minutes."}
+                  {"Phone, text messages and a link for your website to start with; WhatsApp, Instagram, Messenger and Telegram when you want them. Each takes about two minutes."}
                 </p>
                 <div className="vg-zoomc" style={{ marginTop: "32px", borderRadius: "24px", background: "linear-gradient(180deg, #F7F7F8 0%, #F0F1F3 100%)", padding: "28px", overflow: "hidden" }}>
                   <div className="vg-g3" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "10px" }}>
@@ -816,6 +818,31 @@ export default function ProductPage() {
                         </b>
                         <span style={{ fontSize: "12.5px", color: "#8A8A8A" }}>
                           {"Voice"}
+                        </span>
+                      </span>
+                      <span style={{ fontSize: "12.5px", color: "#0B8F63", width: "92px", textAlign: "right" }}>
+                        {"Connected"}
+                      </span>
+                      <span style={{ width: "38px", height: "22px", flex: "none", borderRadius: "999px", background: "#10B981", position: "relative" }} data-s="s1">
+                        <span style={{ position: "absolute", top: "3px", right: "3px", width: "16px", height: "16px", borderRadius: "50%", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(0,0,0,.2)" }}>
+                        </span>
+                      </span>
+                    </div>
+                    <div className="vg-slide" style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", animationRange: "entry 12% cover 34%" } as CSSProperties}>
+                      <span style={{ width: "38px", height: "38px", flex: "none", borderRadius: "12px", background: "#FFFFFF", border: "1px solid #ECECEF", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+                        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16182A" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z">
+                          </path>
+                          <path d="M8.5 12h.01M12 12h.01M15.5 12h.01">
+                          </path>
+                        </svg>
+                      </span>
+                      <span style={{ flex: "1", minWidth: "0" }}>
+                        <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
+                          {"Text messages"}
+                        </b>
+                        <span style={{ fontSize: "12.5px", color: "#8A8A8A" }}>
+                          {"SMS · same number"}
                         </span>
                       </span>
                       <span style={{ fontSize: "12.5px", color: "#0B8F63", width: "92px", textAlign: "right" }}>
@@ -910,31 +937,6 @@ export default function ProductPage() {
                         </b>
                         <span style={{ fontSize: "12.5px", color: "#8A8A8A" }}>
                           {"Chat"}
-                        </span>
-                      </span>
-                      <span style={{ fontSize: "12.5px", color: "#8A8A8A", width: "92px", textAlign: "right" }}>
-                        {"Connect"}
-                      </span>
-                      <span style={{ width: "38px", height: "22px", flex: "none", borderRadius: "999px", background: "#D9D9DE", position: "relative" }} data-s="s1">
-                        <span style={{ position: "absolute", top: "3px", left: "3px", width: "16px", height: "16px", borderRadius: "50%", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(0,0,0,.2)" }}>
-                        </span>
-                      </span>
-                    </div>
-                    <div className="vg-slide" style={{ display: "flex", alignItems: "center", gap: "14px", padding: "12px 16px", background: "#FFFFFF", border: "1px solid #E8E8EC", borderRadius: "16px", animationRange: "entry 37% cover 59%" } as CSSProperties}>
-                      <span style={{ width: "38px", height: "38px", flex: "none", borderRadius: "12px", background: "#FFFFFF", border: "1px solid #ECECEF", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
-                        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
-                          <circle cx="12" cy="12" r="12" fill="#29A9EB">
-                          </circle>
-                          <path d="M5.4 11.7l11.4-4.4c.5-.2 1 .1.8.9l-1.9 9.1c-.1.6-.5.8-1 .5l-2.9-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3 5.5-5c.2-.2 0-.3-.4-.1l-6.8 4.3-2.9-.9c-.6-.2-.6-.6 0-.9z" fill="#FFFFFF">
-                          </path>
-                        </svg>
-                      </span>
-                      <span style={{ flex: "1", minWidth: "0" }}>
-                        <b style={{ display: "block", fontWeight: "500", fontSize: "14.5px" }}>
-                          {"Telegram"}
-                        </b>
-                        <span style={{ fontSize: "12.5px", color: "#8A8A8A" }}>
-                          {"Chat · voice notes"}
                         </span>
                       </span>
                       <span style={{ fontSize: "12.5px", color: "#8A8A8A", width: "92px", textAlign: "right" }}>

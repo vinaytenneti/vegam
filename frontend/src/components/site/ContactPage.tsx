@@ -37,10 +37,10 @@ export default function ContactPage() {
                 {"WhatsApp"}
               </b>
               <span style={{ color: "#6B6B6B", fontSize: "15px" }}>
-                {"Fastest. Usually within the hour, 9 AM–9 PM IST."}
+                {"Fastest. Usually within the hour, 9 AM–9 PM, Monday to Saturday."}
               </span>
               <span style={{ marginTop: "4px", fontWeight: "500", color: "#16182A" }}>
-                {"[WhatsApp number]"}
+                {"[Phone number]"}
               </span>
             </div>
             <div className="vg-lift" style={{ flex: "1 1 280px", display: "flex", flexDirection: "column", gap: "8px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF" }}>
@@ -99,7 +99,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <label htmlFor="ct-c" style={{ display: "block", marginBottom: "8px", fontSize: "14px", fontWeight: "500", color: "#2B2B2B" }}>
-                      {"Email or WhatsApp number"}
+                      {"Email or mobile number"}
                     </label>
                     <input id="ct-c" type="text" style={{ display: "block", width: "100%", boxSizing: "border-box", height: "48px", padding: "0 16px", border: "1px solid #E2E2E6", borderRadius: "12px", background: "#FFFFFF", font: "inherit", fontSize: "15px", color: "#1F1F1F" }} />
                   </div>
@@ -246,6 +246,11 @@ export default function ContactPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

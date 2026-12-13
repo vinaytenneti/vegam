@@ -656,7 +656,7 @@ export default function CodePage() {
                 {"Enter your code"}
               </h1>
               <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#6B6B6B" }}>
-                {"We sent a 6-digit code on WhatsApp to "}
+                {"We sent a 6-digit code by text to "}
                 <b style={{ fontWeight: "600", color: "#1F1F1F" }}>
                   {"+1 415 555 0132"}
                 </b>

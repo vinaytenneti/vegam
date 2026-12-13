@@ -101,7 +101,7 @@ export default function HowItWorksPage() {
                         </path>
                       </svg>
                     </span>
-                    {"nilaandco.com"}
+                    {"harborandco.com"}
                     <span style={{ marginLeft: "auto", fontSize: "12.5px", color: "#0B8F63", fontWeight: "500" }}>
                       {"14 pages read"}
                     </span>
@@ -118,7 +118,7 @@ export default function HowItWorksPage() {
                         {"Business name"}
                       </span>
                       <span style={{ flex: "1", minWidth: "0" }}>
-                        {"Nila & Co"}
+                        {"Harbor & Co"}
                       </span>
                     </span>
                     <span className="vg-slide" style={{ animationRange: "entry 24% cover 44%", display: "flex", alignItems: "center", gap: "12px", padding: "12px 0", borderTop: "1px solid #F0F0F3" } as CSSProperties}>
@@ -737,7 +737,7 @@ export default function HowItWorksPage() {
                   </span>
                 </summary>
                 <p style={{ margin: "12px 0 0", maxWidth: "620px", fontSize: "16px", color: "#5C5C5C" }}>
-                  {"Most people finish in about ten minutes. Connecting WhatsApp or a phone number can take a little longer, depending on your provider."}
+                  {"Most people finish in about ten minutes. Connecting a phone number or WhatsApp can take a little longer, depending on your provider."}
                 </p>
               </details>
               <details className="vg-rv" style={{ borderTop: "1px solid #E8E8EC", padding: "22px 0" }}>

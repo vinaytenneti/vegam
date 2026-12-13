@@ -30,11 +30,11 @@ export default function AppShell({ children }: { children: ReactNode }) {
           </div>
           <button type="button" className="nv hide-col" style={{ border: "1px solid var(--line)", background: "var(--bg)", height: "44px", marginBottom: "4px", width: "100%", textAlign: "left", cursor: "pointer" }}>
             <span style={{ width: "24px", height: "24px", borderRadius: "7px", background: "var(--ink)", color: "var(--inkfg)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "12px", fontWeight: "600", flex: "none" }}>
-              {"N"}
+              {"H"}
             </span>
             <span className="lbl" style={{ display: "flex", flexDirection: "column", lineHeight: "1.2", color: "var(--text)" }}>
               <b style={{ fontWeight: "500", fontSize: "14px" }}>
-                {"Nila & Co"}
+                {"Harbor & Co"}
               </b>
               <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                 {"Downtown · 2 locations"}
@@ -244,7 +244,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   {"Vinay"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                  {"Owner · Nila & Co"}
+                  {"Owner · Harbor & Co"}
                 </span>
               </span>
               <span className="lbl" style={{ marginLeft: "auto", color: "var(--mut2)" }}>
@@ -271,7 +271,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   {"Vinay"}
                 </b>
                 <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                  {"vinay@nilaandco.com"}
+                  {"vinay@harborandco.com"}
                 </span>
               </span>
             </div>

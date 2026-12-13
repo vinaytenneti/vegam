@@ -87,7 +87,7 @@ export default function HowItWorks() {
                       {"Connect and go live"}
                     </b>
                     <span style={{ display: "block", marginTop: "10px", fontSize: "15px", color: "#B4B8CC" }}>
-                      {"Add your phone number, WhatsApp or the link. It starts answering straight away."}
+                      {"Add your phone number, text messages or the link. It starts answering straight away."}
                     </span>
                   </div>
                 </div>

@@ -94,10 +94,10 @@ export default function Anywhere() {
               </div>
               <div style={{ marginTop: "12px", borderRadius: "20px", background: "#FFFFFF", border: "1px solid #ECECEF", padding: "36px 28px 28px", textAlign: "center" }}>
                 <span style={{ display: "inline-flex", width: "64px", height: "64px", borderRadius: "50%", background: "#16182A", color: "#FFFFFF", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-tight), sans-serif", fontSize: "24px" }}>
-                  {"N"}
+                  {"H"}
                 </span>
                 <b style={{ display: "block", marginTop: "16px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "500", fontSize: "24px", letterSpacing: "-0.03em" }}>
-                  {"Nila & Co"}
+                  {"Harbor & Co"}
                 </b>
                 <span style={{ fontSize: "14.5px", color: "#6B6B6B" }}>
                   {"Ask anything. We answer right away."}

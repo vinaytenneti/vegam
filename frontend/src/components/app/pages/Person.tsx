@@ -142,7 +142,7 @@ export default function Person() {
                     </span>
                     <span style={{ flex: "1" }}>
                       <span style={{ fontSize: "14px" }}>
-                        {"Details on WhatsApp, calls in the evening"}
+                        {"Details by text, calls in the evening"}
                       </span>
                       <span style={{ display: "block", fontSize: "12px", color: "var(--mut2)", marginTop: "2px" }}>
                         {"14 May"}
@@ -241,7 +241,7 @@ export default function Person() {
                         <span style={{ flex: "1" }}>
                           <span style={{ display: "flex", justifyContent: "space-between", gap: "10px" }}>
                             <b style={{ fontWeight: "500", fontSize: "14px" }}>
-                              {"Today, 6:13 PM · WhatsApp"}
+                              {"Today, 6:13 PM · Text"}
                             </b>
                           </span>
                           <span style={{ display: "block", marginTop: "2px", fontSize: "13px", color: "var(--mut)", lineHeight: "1.5" }}>
@@ -354,7 +354,7 @@ export default function Person() {
                   </div>
                   <div className="kv2">
                     <span>
-                      {"Offers on WhatsApp"}
+                      {"Offers by text"}
                     </span>
                     <span style={{ color: "var(--good)" }}>
                       {"Opted in"}

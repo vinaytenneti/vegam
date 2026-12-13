@@ -192,7 +192,7 @@ export default function People() {
                             </path>
                           </svg>
                         </span>
-                        {"Group of 5 now · prefers WhatsApp for details"}
+                        {"Group of 5 now · prefers details by text"}
                       </td>
                       <td>
                         <span className="bd good">

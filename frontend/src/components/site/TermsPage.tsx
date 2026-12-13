@@ -23,7 +23,7 @@ export default function TermsPage() {
                 {"Terms"}
               </span>
               <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
-                {"Data protection (DPDP)"}
+                {"Data protection (GDPR, CCPA)"}
               </span>
               <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
                 {"Cookies"}
@@ -56,7 +56,7 @@ export default function TermsPage() {
                 {"Your data and your customers"}
               </a>
               <a href="#" style={{ display: "block", padding: "8px 12px", borderRadius: "12px", fontSize: "14.5px", color: "#5C5C5C", textDecoration: "none" }}>
-                {"WhatsApp, Meta and phone rules"}
+                {"Phone, text and messaging platform rules"}
               </a>
               <a href="#" style={{ display: "block", padding: "8px 12px", borderRadius: "12px", fontSize: "14.5px", color: "#5C5C5C", textDecoration: "none" }}>
                 {"AI answers and your responsibility"}
@@ -131,10 +131,10 @@ export default function TermsPage() {
               </section>
               <section style={{ padding: "28px 0", borderTop: "1px solid #EFEFEF" }}>
                 <h2 style={{ margin: "0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "28px", letterSpacing: "-0.02em" }}>
-                  {"7. WhatsApp, Meta and phone rules"}
+                  {"7. Phone, text and messaging platform rules"}
                 </h2>
                 <p style={{ margin: "12px 0 0", color: "#8A8A8A", fontSize: "16px", lineHeight: "1.75" }}>
-                  {"[Terms text for “WhatsApp, Meta and phone rules” to be provided by your lawyer.]"}
+                  {"[Terms text for “Phone, text and messaging platform rules” to be provided by your lawyer.]"}
                 </p>
               </section>
               <section style={{ padding: "28px 0", borderTop: "1px solid #EFEFEF" }}>
@@ -258,6 +258,11 @@ export default function TermsPage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

@@ -80,7 +80,7 @@ export default function HelpArticlePage() {
                     <p style={{ margin: "0", color: "#3D3D3D", fontSize: "16px", lineHeight: "1.7" }}>
                       {"Go to "}
                       <b style={{ fontWeight: "600" }}>
-                        {"Settings → Phone and WhatsApp"}
+                        {"Settings → Phone and messaging"}
                       </b>
                       {" and choose "}
                       <b style={{ fontWeight: "600" }}>
@@ -282,6 +282,11 @@ export default function HelpArticlePage() {
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
                       {"Phone calls"}
                     </Link>
+                  </li>
+                  <li>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Text messages"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/product/#channels" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
