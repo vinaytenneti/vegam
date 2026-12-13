@@ -116,7 +116,7 @@ export default function BookDemoPage() {
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "960px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"See Vegham answer"}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"your customers."}
               </span>
             </h1>
@@ -312,7 +312,7 @@ export default function BookDemoPage() {
                 <br />
                 {"Start free and set up in minutes. "}
                 <Link href="/signup/" style={{ color: "#16182A" }}>
-                  {"Start free →"}
+                  {"Start free"}
                 </Link>
               </div>
               <div style={{ marginTop: "14px", padding: "22px", borderRadius: "20px", border: "1px solid #ECECF0", fontSize: "15px", color: "#3D3D3D", display: "flex", gap: "12px", alignItems: "center" }}>

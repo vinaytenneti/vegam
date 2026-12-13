@@ -530,12 +530,12 @@ export default function Hero() {
               <span style={{ padding: "3px 10px", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", fontSize: "12px", fontWeight: "500" }} data-s="s1">
                 {"New"}
               </span>
-              {"An AI voice agent with a long memory →"}
+              {"An AI voice agent with a long memory"}
             </a>
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "28px auto 0", maxWidth: "1000px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.045em", fontSize: "76px", lineHeight: "1.04", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"Never miss a customer."}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"Never forget one either."}
               </span>
             </h1>

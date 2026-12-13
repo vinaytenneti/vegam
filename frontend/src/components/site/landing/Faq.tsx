@@ -13,7 +13,7 @@ export default function Faq() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"questions"}
                 </span>
               </span>

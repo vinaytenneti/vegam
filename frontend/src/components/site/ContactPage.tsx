@@ -25,7 +25,7 @@ export default function ContactPage() {
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "900px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"Talk to a person."}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"We’re quick to reply."}
               </span>
             </h1>
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 {"See Vegham live in 30 minutes, in your language."}
               </span>
               <span style={{ marginTop: "4px", fontWeight: "500", color: "#16182A" }}>
-                {"Pick a time →"}
+                {"Pick a time"}
               </span>
             </div>
           </div>
@@ -172,7 +172,7 @@ export default function ContactPage() {
                   {"."}
                 </span>
                 <a href="#" style={{ display: "inline-block", marginTop: "10px", color: "#16182A" }}>
-                  {"Visit the help center →"}
+                  {"Visit the help center"}
                 </a>
               </div>
             </div>

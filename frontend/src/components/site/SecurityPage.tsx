@@ -25,7 +25,7 @@ export default function SecurityPage() {
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "960px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"Your customers trust you."}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"We protect that trust."}
               </span>
             </h1>
@@ -37,9 +37,6 @@ export default function SecurityPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "112px 32px" }} data-s="s9 s11">
             <div>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Our principles"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "48px", lineHeight: "1.08" }} data-s="s3">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -48,7 +45,7 @@ export default function SecurityPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"kept by design."}
                     </span>
                   </span>
@@ -158,9 +155,6 @@ export default function SecurityPage() {
         <section style={{ background: "#F7F7F8" }}>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "112px 32px" }} data-s="s9 s11">
             <div>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"What we collect and why"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "48px", lineHeight: "1.08" }} data-s="s3">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -169,7 +163,7 @@ export default function SecurityPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"to run your agent."}
                     </span>
                   </span>
@@ -267,13 +261,10 @@ export default function SecurityPage() {
               </div>
             </div>
             <div style={{ flex: "1 1 340px" }}>
-              <span style={{ fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#8C90A8" }}>
-                {"Your controls"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "42px", lineHeight: "1.1" }}>
                 {"You decide."}
                 <br />
-                <span style={{ color: "#8C90A8" }}>
+                <span>
                   {"Always."}
                 </span>
               </h2>
@@ -330,9 +321,6 @@ export default function SecurityPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "112px 32px", display: "flex", flexWrap: "wrap", gap: "16px" }} data-s="s9 s11">
             <div style={{ flex: "1 1 340px", padding: "32px", border: "1px solid #ECECF0", borderRadius: "28px" }}>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Questions about data"}
-              </span>
               <h3 style={{ margin: "10px 0 6px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "28px" }}>
                 {"Talk to us"}
               </h3>
@@ -341,9 +329,6 @@ export default function SecurityPage() {
               </p>
             </div>
             <div style={{ flex: "1 1 340px", padding: "32px", border: "1px solid #ECECF0", borderRadius: "28px" }}>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Found a security issue?"}
-              </span>
               <h3 style={{ margin: "10px 0 6px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "28px" }}>
                 {"Report it responsibly"}
               </h3>
@@ -352,9 +337,6 @@ export default function SecurityPage() {
               </p>
             </div>
             <div style={{ flex: "1 1 340px", padding: "32px", border: "1px solid #ECECF0", borderRadius: "28px" }}>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"The fine print"}
-              </span>
               <h3 style={{ margin: "10px 0 6px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "28px" }}>
                 {"Policies"}
               </h3>

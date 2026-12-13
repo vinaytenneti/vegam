@@ -27,7 +27,7 @@ export default function CareersPage() {
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "900px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "1.04", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"We’re not hiring yet."}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"But we will be."}
               </span>
             </h1>
@@ -51,9 +51,6 @@ export default function CareersPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "112px 32px 0" }} data-s="s9 s11">
             <div>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"How we work"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "48px", lineHeight: "1.08" }} data-s="s3">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -62,7 +59,7 @@ export default function CareersPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"will feel like."}
                     </span>
                   </span>
@@ -128,7 +125,7 @@ export default function CareersPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"hire for first"}
                     </span>
                   </span>

@@ -227,7 +227,7 @@ export default function Home() {
                         </b>
                       </span>
                       <Link href="/app/conversations/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
-                        {"All conversations →"}
+                        {"All conversations"}
                       </Link>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "11px 0" }}>
@@ -383,7 +383,7 @@ export default function Home() {
                     {"“Hi Ryan, good to hear from you again! Last time, back in May, you were asking about our weekend group sessions. Still thinking about those?”"}
                   </div>
                   <Link href="/app/conversations/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
-                    {"Listen to the call →"}
+                    {"Listen to the call"}
                   </Link>
                   <div style={{ marginTop: "6px", paddingTop: "14px", borderTop: "1px solid var(--line)" }}>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>

@@ -1727,3 +1727,101 @@ body {
     padding: 12px 16px !important;
   }
 }
+
+/* One theme across website, sign-in, setup and app.
+   Display type: Bricolage Grotesque (loaded as --font-tight) for headlines and figures; Inter for body and UI.
+   Bricolage is already tight at display sizes, so the very negative tracking drawn for Inter Tight is eased. */
+[style*="Inter Tight"] {
+  font-family: var(--font-tight), sans-serif !important;
+}
+h1[style*="--font-tight"],
+h2[style*="--font-tight"],
+h3[style*="--font-tight"] {
+  letter-spacing: -0.03em !important;
+}
+:is(b, span, div, p)[style*="--font-tight"] {
+  letter-spacing: -0.02em !important;
+}
+/* Small labels read in sentence case, not tracked capitals. */
+[style*="text-transform:uppercase"] {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 13px !important;
+  font-weight: 500;
+}
+/* Motion: the hero's load sequence is the one orchestrated moment. Sections no longer fade in on scroll,
+   and cards don't lift on hover. */
+.vg-rv,
+.vg-slide,
+.vg-pop,
+.vg-rise,
+.vg-zoom,
+.vg-zoomc,
+.vg-par,
+.vg-line-in,
+.vg-heroout,
+.vg-hubline,
+.vg-hubdot,
+.vg-ico *,
+.vg-mockin,
+.vg-step,
+.vg-screen,
+.vg-stackc,
+.vg-tickfill {
+  animation: none !important;
+}
+.vg-aurtext.vg-rise {
+  animation: vg-aurtext 16s ease-in-out infinite alternate !important;
+}
+.vg-lift,
+.vg-lift:hover {
+  transform: none !important;
+  transition: none !important;
+}
+@media (max-width: 760px) {
+  h1[style*="--font-tight"] {
+    letter-spacing: -0.025em !important;
+  }
+}
+/* "Live in minutes" on the home page: a plain row of four steps instead of a pinned sideways scroll. */
+.vg-pin-how {
+  height: auto !important;
+}
+.vg-pin-how .vg-sticky {
+  position: relative !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+.vg-pin-how .vg-htrack {
+  animation: none !important;
+  transform: none !important;
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: auto !important;
+}
+.vg-pin-how .vg-hstep {
+  animation: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+  width: auto !important;
+}
+.vg-pin-how .vg-hfill {
+  animation: none !important;
+  transform: none !important;
+}
+@media (max-width: 900px) {
+  .vg-pin-how .vg-htrack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .vg-pin-how .vg-htrack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* App: the sample-data tag in sentence case, like the website. */
+.app .smp {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 12px !important;
+}

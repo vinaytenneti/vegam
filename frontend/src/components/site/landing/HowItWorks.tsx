@@ -20,9 +20,6 @@ export default function HowItWorks() {
             <div className="vg-pinpad" style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "104px 32px", boxSizing: "border-box" }} data-s="s10 s11">
               <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "24px" }}>
                 <div>
-                  <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#A9AECB" }}>
-                    {"How it works"}
-                  </span>
                   <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "52px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#FFFFFF" }} data-s="s4">
                     <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                       <span className="vg-line-in" style={{ display: "block" }}>
@@ -30,7 +27,7 @@ export default function HowItWorks() {
                       </span>
                     </span>
                     <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                      <span className="vg-line-in" style={{ display: "block", color: "#8C90A8" }}>
+                      <span className="vg-line-in" style={{ display: "block" }}>
                         {"not weeks."}
                       </span>
                     </span>

@@ -94,7 +94,7 @@ export default function Agent() {
                     {"Voice"}
                   </span>
                   <span style={{ color: "var(--text)", fontWeight: "500" }}>
-                    {"All 9 voices →"}
+                    {"All 9 voices"}
                   </span>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: "10px" }}>
@@ -369,7 +369,7 @@ export default function Agent() {
                         {"Languages"}
                       </span>
                       <Link href="/app/agent/languages/" style={{ cursor: "pointer", color: "var(--text)", fontWeight: "500" }}>
-                        {"Change →"}
+                        {"Change"}
                       </Link>
                     </div>
                     <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>

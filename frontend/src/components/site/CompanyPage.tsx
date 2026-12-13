@@ -117,7 +117,7 @@ export default function CompanyPage() {
               <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
                 {"We’re building the voice agent"}
                 <br />
-                <span style={{ color: "#A9AECB" }}>
+                <span>
                   {"every business deserves."}
                 </span>
               </h1>
@@ -239,9 +239,6 @@ export default function CompanyPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px" }} data-s="s10 s11">
             <div>
-              <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"What we believe"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "48px", lineHeight: "1.08" }} data-s="s3">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -250,7 +247,7 @@ export default function CompanyPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"we won’t compromise on."}
                     </span>
                   </span>
@@ -259,9 +256,6 @@ export default function CompanyPage() {
             </div>
             <div className="vg-par" style={{ marginTop: "44px", display: "flex", flexWrap: "wrap", gap: "16px" }}>
               <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
-                <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
-                  {"01"}
-                </span>
                 <h3 style={{ margin: "14px 0 8px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "24px", lineHeight: "1.2" }}>
                   {"Every customer deserves an answer"}
                 </h3>
@@ -270,9 +264,6 @@ export default function CompanyPage() {
                 </p>
               </div>
               <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
-                <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
-                  {"02"}
-                </span>
                 <h3 style={{ margin: "14px 0 8px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "24px", lineHeight: "1.2" }}>
                   {"Built for everyone, everywhere"}
                 </h3>
@@ -281,9 +272,6 @@ export default function CompanyPage() {
                 </p>
               </div>
               <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
-                <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
-                  {"03"}
-                </span>
                 <h3 style={{ margin: "14px 0 8px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "24px", lineHeight: "1.2" }}>
                   {"Owners stay in charge"}
                 </h3>
@@ -292,9 +280,6 @@ export default function CompanyPage() {
                 </p>
               </div>
               <div className="vg-lift vg-rv" style={{ flex: "1 1 220px", background: "#F6F6F8", borderRadius: "28px", padding: "28px", minHeight: "220px" }}>
-                <span style={{ display: "inline-flex", width: "36px", height: "36px", borderRadius: "12px", background: "#FFFFFF", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", color: "#16182A" }}>
-                  {"04"}
-                </span>
                 <h3 style={{ margin: "14px 0 8px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "24px", lineHeight: "1.2" }}>
                   {"Respect by default"}
                 </h3>
@@ -308,9 +293,6 @@ export default function CompanyPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px", display: "flex", flexWrap: "wrap", gap: "16px" }} data-s="s10 s11">
             <div className="vg-rv" style={{ flex: "1 1 360px", border: "1px solid #ECECF0", borderRadius: "20px", padding: "32px", display: "flex", flexDirection: "column", gap: "10px" }}>
-              <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Talk to us"}
-              </span>
               <h3 style={{ margin: "4px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "30px" }}>
                 {"Questions, partnerships, press"}
               </h3>
@@ -322,9 +304,6 @@ export default function CompanyPage() {
               </Link>
             </div>
             <div className="vg-rv" style={{ flex: "1 1 360px", border: "1px solid #ECECF0", borderRadius: "20px", padding: "32px", display: "flex", flexDirection: "column", gap: "10px" }}>
-              <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Careers"}
-              </span>
               <h3 style={{ margin: "4px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "30px" }}>
                 {"Build Vegham with us"}
               </h3>

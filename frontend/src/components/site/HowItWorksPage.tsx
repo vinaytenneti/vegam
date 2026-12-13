@@ -119,7 +119,7 @@ export default function HowItWorksPage() {
               <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
                 {"Live in minutes,"}
                 <br />
-                <span style={{ color: "#A9AECB" }}>
+                <span>
                   {"not weeks."}
                 </span>
               </h1>
@@ -150,7 +150,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"your business."}
                   </span>
                 </span>
@@ -288,7 +288,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"and languages."}
                   </span>
                 </span>
@@ -438,7 +438,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"test call."}
                   </span>
                 </span>
@@ -570,7 +570,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"go live."}
                   </span>
                 </span>
@@ -734,9 +734,6 @@ export default function HowItWorksPage() {
               </div>
             </div>
             <div className="vg-pad" style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "104px 32px", boxSizing: "border-box" }} data-s="s10 s11">
-              <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#A9AECB" }}>
-                {"Once you are live"}
-              </span>
               <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "52px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#FFFFFF" }} data-s="s4">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -744,7 +741,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8C90A8" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"it runs itself."}
                   </span>
                 </span>
@@ -816,7 +813,7 @@ export default function HowItWorksPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"know"}
                   </span>
                 </span>

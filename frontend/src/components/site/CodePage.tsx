@@ -527,9 +527,6 @@ export default function CodePage() {
                 </g>
               </svg>
               <div style={{ position: "relative", width: "100%", maxWidth: "460px", borderRadius: "28px", padding: "30px 30px 26px", boxSizing: "border-box", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.12)", boxShadow: "0 30px 80px -30px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08)", backdropFilter: "blur(18px) saturate(1.3)", WebkitBackdropFilter: "blur(18px) saturate(1.3)", color: "#FFFFFF" }} data-s="s24">
-                <span style={{ fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#9EA3BD" }}>
-                  {"Welcome back"}
-                </span>
                 <h2 style={{ margin: "10px 0 14px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.03em" }}>
                   {"Your agent kept answering."}
                 </h2>
@@ -578,7 +575,7 @@ export default function CodePage() {
                         {"Every channel"}
                       </span>
                       <span style={{ display: "block", fontSize: "13.5px", color: "#9EA3BD" }}>
-                        {"WhatsApp, Instagram, Telegram and a link"}
+                        {"Calls, texts, WhatsApp and a link"}
                       </span>
                     </span>
                   </li>

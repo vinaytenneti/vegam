@@ -6,9 +6,6 @@ export default function Features() {
       <section id="product" style={{ viewTimelineName: "--vg-sec-product", background: "linear-gradient(180deg, #FFFFFF 0%, #F7F7F8 100%)" } as CSSProperties}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "56px 32px 112px" }} data-s="s11">
           <div style={{ textAlign: "center" }}>
-            <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-              {"What Vegham does"}
-            </span>
             <h2 style={{ margin: "16px auto 0", maxWidth: "820px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "52px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s4">
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                 <span className="vg-line-in" style={{ display: "block" }}>
@@ -16,7 +13,7 @@ export default function Features() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"understands and remembers."}
                 </span>
               </span>

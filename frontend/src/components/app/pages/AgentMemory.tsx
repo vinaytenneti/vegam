@@ -184,7 +184,7 @@ export default function AgentMemory() {
                         {"Recently learned"}
                       </b>
                       <Link href="/app/people/" style={{ cursor: "pointer", fontSize: "13px", fontWeight: "500" }}>
-                        {"All people →"}
+                        {"All people"}
                       </Link>
                     </div>
                     <div style={{ marginTop: "6px" }}>

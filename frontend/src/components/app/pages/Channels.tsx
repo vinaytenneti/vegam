@@ -412,7 +412,7 @@ export default function Channels() {
                       </b>
                       <span style={{ fontSize: "13px", fontWeight: "500" }}>
                         <Link href="/app/agent/">
-                          {"Change →"}
+                          {"Change"}
                         </Link>
                       </span>
                     </div>

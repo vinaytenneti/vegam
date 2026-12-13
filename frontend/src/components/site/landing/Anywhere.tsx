@@ -6,9 +6,6 @@ export default function Anywhere() {
       <section id="anywhere" style={{ background: "#FFFFFF" }}>
         <div className="vg-pad" style={{ maxWidth: "1200px", margin: "0 auto", padding: "120px 32px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "56px 72px" }} data-s="s11">
           <div style={{ flex: "1 1 440px", minWidth: "0" }}>
-            <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-              {"Works anywhere"}
-            </span>
             <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "52px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s4">
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                 <span className="vg-line-in" style={{ display: "block" }}>
@@ -16,7 +13,7 @@ export default function Anywhere() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"customers are."}
                 </span>
               </span>

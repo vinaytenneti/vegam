@@ -119,7 +119,7 @@ export default function PricingPage() {
               <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
                 {"Simple pricing."}
                 <br />
-                <span style={{ color: "#A9AECB" }}>
+                <span>
                   {"Start free."}
                 </span>
               </h1>
@@ -335,9 +335,6 @@ export default function PricingPage() {
         </section>
         <section style={{ background: "#FFFFFF" }}>
           <div className="vg-pad" style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px" }} data-s="s10 s11">
-            <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-              {"Compare"}
-            </span>
             <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "44px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s5">
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                 <span className="vg-line-in" style={{ display: "block" }}>
@@ -345,7 +342,7 @@ export default function PricingPage() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"side by side."}
                 </span>
               </span>
@@ -845,9 +842,6 @@ export default function PricingPage() {
         </section>
         <section style={{ background: "#F7F7F8" }}>
           <div className="vg-pad" style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px" }} data-s="s10 s11">
-            <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-              {"How billing works"}
-            </span>
             <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "44px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s5">
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                 <span className="vg-line-in" style={{ display: "block" }}>
@@ -855,7 +849,7 @@ export default function PricingPage() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"on your bill."}
                 </span>
               </span>
@@ -922,7 +916,7 @@ export default function PricingPage() {
                   </span>
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                  <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                  <span className="vg-line-in" style={{ display: "block" }}>
                     {"questions"}
                   </span>
                 </span>

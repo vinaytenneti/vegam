@@ -119,7 +119,7 @@ export default function ProductPage() {
               <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
                 {"Built to answer, remember"}
                 <br />
-                <span style={{ color: "#A9AECB" }}>
+                <span>
                   {"and follow through."}
                 </span>
               </h1>
@@ -167,9 +167,6 @@ export default function ProductPage() {
           <div className="vg-pad" style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px" }} data-s="s10 s11">
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "24px" }}>
               <div>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                  {"Every call"}
-                </span>
                 <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "48px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s3">
                   <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                     <span className="vg-line-in" style={{ display: "block" }}>
@@ -177,7 +174,7 @@ export default function ProductPage() {
                     </span>
                   </span>
                   <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                    <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                    <span className="vg-line-in" style={{ display: "block" }}>
                       {"every time your phone rings."}
                     </span>
                   </span>
@@ -358,60 +355,33 @@ export default function ProductPage() {
               </span>
               <nav aria-label="What it does" style={{ marginTop: "24px", display: "flex", flexDirection: "column" }}>
                 <a href="#voice" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t0" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"01"}
-                  </span>
                   {"Voice"}
                 </a>
                 <a href="#languages" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t1" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"02"}
-                  </span>
                   {"Languages"}
                 </a>
                 <a href="#people" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t2" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"03"}
-                  </span>
                   {"People"}
                 </a>
                 <a href="#channels" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t3" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"04"}
-                  </span>
                   {"Channels"}
                 </a>
                 <a href="#hand-over" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t4" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"05"}
-                  </span>
                   {"Hand-over"}
                 </a>
                 <a href="#follow-ups" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t5" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"06"}
-                  </span>
                   {"Follow-ups"}
                 </a>
                 <a href="#knowledge" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t6" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"07"}
-                  </span>
                   {"Knowledge"}
                 </a>
                 <a href="#insights" className="vg-tnav" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 0 10px 16px", borderLeft: "2px solid #E6E6EA", color: "#141414", textDecoration: "none", fontSize: "15px", animationTimeline: "--vg-t7" } as CSSProperties}>
-                  <span style={{ fontSize: "12px", color: "#8A8A8A", fontVariantNumeric: "tabular-nums" }}>
-                    {"08"}
-                  </span>
                   {"Insights"}
                 </a>
               </nav>
             </div>
             <div style={{ minWidth: "0" }}>
               <div id="voice" className="vg-tpanel" style={{ viewTimelineName: "--vg-t0", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"01 · Voice"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"A voice that sounds like a person"}
                 </h3>
@@ -654,9 +624,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="languages" className="vg-tpanel" style={{ viewTimelineName: "--vg-t1", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"02 · Languages"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Speaks the way your customers do"}
                 </h3>
@@ -757,9 +724,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="people" className="vg-tpanel" style={{ viewTimelineName: "--vg-t2", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"03 · People"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Everyone it has talked to, in one place"}
                 </h3>
@@ -895,9 +859,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="channels" className="vg-tpanel" style={{ viewTimelineName: "--vg-t3", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"04 · Channels"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Switch on the channels you use"}
                 </h3>
@@ -1057,9 +1018,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="hand-over" className="vg-tpanel" style={{ viewTimelineName: "--vg-t4", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"05 · Hand-over"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Knows when you should take over"}
                 </h3>
@@ -1144,9 +1102,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="follow-ups" className="vg-tpanel" style={{ viewTimelineName: "--vg-t5", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"06 · Follow-ups"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Gets back to people, so you don’t have to"}
                 </h3>
@@ -1236,9 +1191,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="knowledge" className="vg-tpanel" style={{ viewTimelineName: "--vg-t6", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"07 · Knowledge"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"Only says what is true about your business"}
                 </h3>
@@ -1335,9 +1287,6 @@ export default function ProductPage() {
                 </div>
               </div>
               <div id="insights" className="vg-tpanel" style={{ viewTimelineName: "--vg-t7", padding: "56px 0", scrollMarginTop: "96px" } as CSSProperties}>
-                <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#0B8F63" }}>
-                  {"08 · Insights"}
-                </span>
                 <h3 className="vg-rv" style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "36px", lineHeight: "1.1", letterSpacing: "-0.035em" }} data-s="s7">
                   {"See what happened while you were busy"}
                 </h3>
@@ -1426,9 +1375,6 @@ export default function ProductPage() {
         </section>
         <section style={{ background: "#F7F7F8" }}>
           <div className="vg-pad" style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px" }} data-s="s10 s11">
-            <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-              {"How it compares"}
-            </span>
             <h2 style={{ margin: "16px 0 0", maxWidth: "760px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "44px", lineHeight: "1.06", letterSpacing: "-0.045em", color: "#141414" }} data-s="s5">
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
                 <span className="vg-line-in" style={{ display: "block" }}>
@@ -1436,7 +1382,7 @@ export default function ProductPage() {
                 </span>
               </span>
               <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }}>
-                <span className="vg-line-in" style={{ display: "block", color: "#8A8A8A" }}>
+                <span className="vg-line-in" style={{ display: "block" }}>
                   {"machine."}
                 </span>
               </span>

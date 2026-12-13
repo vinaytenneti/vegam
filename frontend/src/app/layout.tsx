@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Inter_Tight } from "next/font/google";
+import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { withBase } from "@/lib/paths";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter" });
-const interTight = Inter_Tight({ subsets: ["latin"], weight: ["300", "400", "500", "600"], variable: "--font-tight" });
+// Display face for headlines and big numbers, on the website and in the app. Inter stays for body and UI text.
+const display = Bricolage_Grotesque({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-tight" });
 
 export const metadata: Metadata = {
   title: "Vegham · Never miss a customer again",
@@ -17,7 +18,7 @@ export const viewport: Viewport = { themeColor: "#03050e" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${interTight.variable}`}>
+    <html lang="en" className={`${inter.variable} ${display.variable}`}>
       <body>{children}</body>
     </html>
   );

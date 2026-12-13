@@ -102,7 +102,7 @@ export default function Insights() {
                       {"Vegham answered all 151. Keep “after hours” on."}
                     </span>
                     <span style={{ display: "block", marginTop: "6px", fontWeight: "500" }}>
-                      {"See hours →"}
+                      {"See hours"}
                     </span>
                   </div>
                   <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
@@ -113,7 +113,7 @@ export default function Insights() {
                       {"Parking for vans, a lift, student discount."}
                     </span>
                     <span style={{ display: "block", marginTop: "6px", fontWeight: "500" }}>
-                      {"Answer them →"}
+                      {"Answer them"}
                     </span>
                   </div>
                   <div style={{ padding: "14px 16px", borderRadius: "16px", background: "var(--soft2)", fontSize: "13px", lineHeight: "1.5" }}>
@@ -124,7 +124,7 @@ export default function Insights() {
                       {"Turn it on so they get answers in French."}
                     </span>
                     <span style={{ display: "block", marginTop: "6px", fontWeight: "500" }}>
-                      {"Turn on →"}
+                      {"Turn on"}
                     </span>
                   </div>
                 </div>

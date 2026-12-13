@@ -25,7 +25,7 @@ export default function HelpPage() {
             <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "960px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"How can we help?"}
               <br />
-              <span style={{ color: "#A9AECB" }}>
+              <span>
                 {"Answers in minutes."}
               </span>
             </h1>
@@ -52,9 +52,6 @@ export default function HelpPage() {
         <section>
           <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "104px 32px 0" }} data-s="s10 s11">
             <div>
-              <span style={{ fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Browse by topic"}
-              </span>
               <h2 style={{ margin: "14px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "48px", lineHeight: "1.08" }} data-s="s3">
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
@@ -63,7 +60,7 @@ export default function HelpPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"answer."}
                     </span>
                   </span>
@@ -79,7 +76,7 @@ export default function HelpPage() {
                   {"Set up, test and go live"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"12 articles →"}
+                  {"12 articles"}
                 </span>
               </a>
               <a href="#" className="vg-lift" style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "6px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF", textDecoration: "none", color: "#1F1F1F" }}>
@@ -90,7 +87,7 @@ export default function HelpPage() {
                   {"Connect your number, templates, fees"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"9 articles →"}
+                  {"9 articles"}
                 </span>
               </a>
               <a href="#" className="vg-lift" style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "6px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF", textDecoration: "none", color: "#1F1F1F" }}>
@@ -101,7 +98,7 @@ export default function HelpPage() {
                   {"Phone line, forwarding, voice"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"8 articles →"}
+                  {"8 articles"}
                 </span>
               </a>
               <a href="#" className="vg-lift" style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "6px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF", textDecoration: "none", color: "#1F1F1F" }}>
@@ -112,7 +109,7 @@ export default function HelpPage() {
                   {"What it remembers, and your controls"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"10 articles →"}
+                  {"10 articles"}
                 </span>
               </a>
               <a href="#" className="vg-lift" style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "6px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF", textDecoration: "none", color: "#1F1F1F" }}>
@@ -123,7 +120,7 @@ export default function HelpPage() {
                   {"Plans, invoices, taxes"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"7 articles →"}
+                  {"7 articles"}
                 </span>
               </a>
               <a href="#" className="vg-lift" style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "6px", padding: "26px", border: "1px solid #ECECF0", borderRadius: "20px", background: "#FFFFFF", textDecoration: "none", color: "#1F1F1F" }}>
@@ -134,7 +131,7 @@ export default function HelpPage() {
                   {"Team, roles, privacy"}
                 </span>
                 <span style={{ marginTop: "8px", fontSize: "13px", color: "#8A8A8A" }}>
-                  {"6 articles →"}
+                  {"6 articles"}
                 </span>
               </a>
             </div>
@@ -151,7 +148,7 @@ export default function HelpPage() {
                 </span>
                 <span className="vg-line" style={{ display: "block", overflow: "hidden", paddingBottom: "0.08em", marginBottom: "-0.08em" }}>
                   <span className="vg-line-in" style={{ display: "block" }}>
-                    <span style={{ color: "#8A8A8A" }}>
+                    <span>
                       {"right now"}
                     </span>
                   </span>

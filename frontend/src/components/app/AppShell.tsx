@@ -232,7 +232,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 </span>
               </div>
               <a href="#" style={{ display: "inline-block", marginTop: "8px", color: "var(--text)", fontWeight: "500" }}>
-                {"Choose a plan →"}
+                {"Choose a plan"}
               </a>
             </div>
             <label htmlFor="ov-menu" className="nv" style={{ height: "48px", padding: "0 8px", color: "var(--text)" }} title="Account">
