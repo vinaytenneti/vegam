@@ -82,12 +82,12 @@ export default function NotFoundPage() {
                 {"→"}
               </span>
             </Link>
-            <Link href="/help/" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
-              {"Help centre"}
+            <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"Help center"}
               <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
                 {"→"}
               </span>
-            </Link>
+            </a>
           </nav>
           <div style={{ marginTop: "auto", paddingTop: "28px", display: "flex", flexDirection: "column", gap: "10px" }}>
             <Link href="/signup/" style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "52px", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", textDecoration: "none", fontWeight: "500" }} data-s="s1">
@@ -636,7 +636,7 @@ export default function NotFoundPage() {
                 {"Back to home"}
               </Link>
               <a href="#" style={{ display: "inline-flex", alignItems: "center", height: "52px", padding: "0 24px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.22)", background: "rgba(255,255,255,0.06)", color: "#FFFFFF", textDecoration: "none", fontWeight: "500" }} data-s="s1">
-                {"Visit the help centre"}
+                {"Visit the help center"}
               </a>
             </div>
           </div>

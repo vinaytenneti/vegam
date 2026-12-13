@@ -60,7 +60,7 @@ export default function Home() {
                     {"Saturday, 8 November"}
                   </span>
                   <h1 className="hero" style={{ margin: "2px 0 0", fontSize: "34px", fontWeight: "400" }}>
-                    {"Good evening, Vinay"}
+                    {"Good evening, Alex"}
                   </h1>
                 </div>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", height: "30px", padding: "0 12px", borderRadius: "999px", background: "var(--goodbg)", color: "var(--good)", fontSize: "13px", fontWeight: "500" }} data-s="s1">
@@ -387,7 +387,7 @@ export default function Home() {
                   </Link>
                   <div style={{ marginTop: "6px", paddingTop: "14px", borderTop: "1px solid var(--line)" }}>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                      {"Also recognised today · 11 people"}
+                      {"Also recognized today · 11 people"}
                     </span>
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "13px" }}>
                       <span className="av" style={{ width: "26px", height: "26px", fontSize: "11px", background: "var(--soft)", color: "var(--text)" }}>

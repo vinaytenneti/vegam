@@ -414,7 +414,7 @@ export default function Agent() {
                     {"Hand over to you when"}
                   </span>
                   <span>
-                    {"Transfers to Vinay"}
+                    {"Transfers to Alex"}
                   </span>
                 </div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>

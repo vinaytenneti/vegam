@@ -7,19 +7,29 @@ export default function HelpPage() {
     <>
       <div style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", color: "#1F1F1F", background: "#FFFFFF", fontSize: "16px", lineHeight: "1.6" }}>
         <InnerHeader />
-        <section style={{ background: "linear-gradient(180deg, #F7F7F8 0%, #FFFFFF 100%)", borderBottom: "1px solid #EFEFEF" }}>
-          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "88px 32px 80px", textAlign: "center" }} data-s="s11">
-            <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-block", padding: "10px 28px", borderTop: "1px solid #E2E2E6", borderBottom: "1px solid #E2E2E6", fontSize: "15px", color: "#3D3D3D" }}>
-              {"Help centre"}
+        <section className="vg-ihero" style={{ position: "relative", overflow: "hidden", background: "#0B0D18", color: "#FFFFFF" }}>
+          <div aria-hidden="true" style={{ position: "absolute", inset: "0", overflow: "hidden", pointerEvents: "none" }}>
+            <div className="vg-aur1" style={{ position: "absolute", left: "-15%", top: "-40%", width: "130%", height: "100%", filter: "blur(60px)", opacity: ".85", background: "radial-gradient(ellipse 30% 42% at 22% 55%, rgba(61,214,140,0.55), transparent 70%), radial-gradient(ellipse 26% 38% at 48% 45%, rgba(45,212,191,0.45), transparent 70%), radial-gradient(ellipse 28% 46% at 76% 52%, rgba(124,92,255,0.5), transparent 70%)" }}>
+            </div>
+            <div className="vg-aur2" style={{ position: "absolute", left: "-10%", top: "-30%", width: "120%", height: "85%", filter: "blur(70px)", opacity: ".75", background: "radial-gradient(ellipse 22% 36% at 36% 50%, rgba(79,124,255,0.4), transparent 70%), radial-gradient(ellipse 24% 40% at 66% 40%, rgba(61,214,140,0.35), transparent 70%), radial-gradient(ellipse 18% 30% at 90% 60%, rgba(236,72,153,0.2), transparent 70%)" }}>
+            </div>
+            <div className="vg-curtain" style={{ position: "absolute", left: "0", right: "0", top: "0", height: "70%", opacity: ".3", backgroundImage: "repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 9px, rgba(255,255,255,.04) 9px 11px, transparent 11px 23px)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)", maskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)" }}>
+            </div>
+            <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(11,13,24,0) 35%, rgba(11,13,24,.92) 100%)" }}>
+            </div>
+          </div>
+          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "166px 32px 108px", textAlign: "center" }} data-s="s11">
+            <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-flex", alignItems: "center", height: "32px", padding: "0 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,.18)", background: "rgba(255,255,255,.06)", fontSize: "14px", color: "#D4D7E6" }} data-s="s1">
+              {"Help center"}
             </span>
-            <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "960px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#141414" }}>
+            <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "960px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"How can we help?"}
               <br />
-              <span style={{ color: "#8A8A8A" }}>
+              <span style={{ color: "#A9AECB" }}>
                 {"Answers in minutes."}
               </span>
             </h1>
-            <p className="vg-hero" style={{ animationDelay: ".3s", margin: "20px auto 0", maxWidth: "620px", fontSize: "18.5px", lineHeight: "1.65", color: "#3D3D3D" }}>
+            <p className="vg-hero" style={{ animationDelay: ".3s", margin: "20px auto 0", maxWidth: "620px", fontSize: "18.5px", lineHeight: "1.65", color: "#C9CCDD" }}>
               {"Guides for every part of Vegham, written for busy owners."}
             </p>
             <form className="vg-hero" role="search" style={{ animationDelay: ".4s", margin: "32px auto 0", maxWidth: "620px", display: "flex", alignItems: "center", gap: "10px", padding: "8px 8px 8px 20px", borderRadius: "999px", background: "#FFFFFF", border: "1px solid #E2E2E6", boxShadow: "0 20px 40px -24px rgba(22,24,42,.25)" }} data-s="s1">
@@ -32,8 +42,8 @@ export default function HelpPage() {
               <label htmlFor="hc-q" style={{ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" }}>
                 {"Search help"}
               </label>
-              <input id="hc-q" type="search" placeholder="Search: connect WhatsApp, change hours, invoices…" style={{ flex: "1", minWidth: "0", height: "44px", border: "0", background: "transparent", font: "inherit", fontSize: "15.5px", outline: "none" }} />
-              <button type="submit" style={{ height: "44px", padding: "0 20px", border: "0", borderRadius: "999px", background: "#16182A", color: "#FFFFFF", font: "inherit", fontWeight: "500", cursor: "pointer" }} data-s="s1">
+              <input id="hc-q" type="search" placeholder="Search: forward calls, change hours, invoices…" style={{ flex: "1", minWidth: "0", height: "44px", border: "0", background: "transparent", font: "inherit", fontSize: "15.5px", outline: "none" }} />
+              <button type="submit" style={{ height: "44px", padding: "0 20px", border: "0", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", font: "inherit", fontWeight: "500", cursor: "pointer" }} data-s="s1">
                 {"Search"}
               </button>
             </form>
@@ -350,9 +360,9 @@ export default function HelpPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/help/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
-                      {"Help centre"}
-                    </Link>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Help center"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/security/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

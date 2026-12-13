@@ -61,7 +61,7 @@ export default function Person() {
                         {"What Vegham remembers"}
                       </b>
                       <span className="rs">
-                        {"Used to recognise Ryan and talk naturally"}
+                        {"Used to recognize Ryan and talk naturally"}
                       </span>
                     </span>
                     <span className="obtn">

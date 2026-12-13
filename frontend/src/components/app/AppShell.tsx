@@ -237,11 +237,11 @@ export default function AppShell({ children }: { children: ReactNode }) {
             </div>
             <label htmlFor="ov-menu" className="nv" style={{ height: "48px", padding: "0 8px", color: "var(--text)" }} title="Account">
               <span style={{ width: "32px", height: "32px", borderRadius: "50%", background: "#10B981", color: "#FFFFFF", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "13px", fontWeight: "600", flex: "none" }}>
-                {"V"}
+                {"A"}
               </span>
               <span className="lbl" style={{ display: "flex", flexDirection: "column", lineHeight: "1.25" }}>
                 <b style={{ fontWeight: "500", fontSize: "14px" }}>
-                  {"Vinay"}
+                  {"Alex"}
                 </b>
                 <span style={{ fontSize: "12px", color: "var(--mut)" }}>
                   {"Owner · Harbor & Co"}
@@ -264,14 +264,14 @@ export default function AppShell({ children }: { children: ReactNode }) {
           <div className="popin" role="menu" style={{ position: "absolute", left: "12px", bottom: "66px", width: "300px", padding: "8px", borderRadius: "16px", background: "var(--pop)", boxShadow: "var(--shadow)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 10px 12px" }}>
               <span style={{ width: "36px", height: "36px", borderRadius: "50%", background: "#10B981", color: "#FFF", display: "inline-flex", alignItems: "center", justifyContent: "center", fontWeight: "600" }}>
-                {"V"}
+                {"A"}
               </span>
               <span style={{ lineHeight: "1.3" }}>
                 <b style={{ display: "block", fontWeight: "600", fontSize: "14px" }}>
-                  {"Vinay"}
+                  {"Alex"}
                 </b>
                 <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                  {"vinay@harborandco.com"}
+                  {"alex@harborandco.com"}
                 </span>
               </span>
             </div>

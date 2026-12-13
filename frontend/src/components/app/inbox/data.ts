@@ -74,7 +74,7 @@ export const CONVERSATIONS: Conversation[] = [
       { from: "customer", text: "Hi, I was there on Tuesday and honestly it wasn’t great. The room was cold and we started late.", time: "5:30 PM" },
       { from: "vegham", text: "I’m really sorry to hear that. Thank you for telling us. Would you like the owner to call you back today?", time: "5:30 PM" },
       { from: "customer", text: "Yes. I’d like a refund for that one.", time: "5:31 PM" },
-      { from: "vegham", text: "I’ve passed that on. Vinay will call you back today, before 7 PM.", time: "5:31 PM", note: "Hand-over · promised a call back" },
+      { from: "vegham", text: "I’ve passed that on. Alex will call you back today, before 7 PM.", time: "5:31 PM", note: "Hand-over · promised a call back" },
     ],
     knew: ["3 visits since March", "Prefers calls", "Usually books Tuesday evenings"],
     learned: ["Unhappy with Tuesday’s visit: cold room, late start", "Wants a refund for that visit", "Promised a call back today"],

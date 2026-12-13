@@ -7,25 +7,35 @@ export default function TermsPage() {
     <>
       <div style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", color: "#1F1F1F", background: "#FFFFFF", fontSize: "16px", lineHeight: "1.6" }}>
         <InnerHeader />
-        <section style={{ background: "linear-gradient(180deg, #F7F7F8 0%, #FFFFFF 100%)", borderBottom: "1px solid #EFEFEF" }}>
-          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "72px 32px 48px" }} data-s="s11">
-            <span style={{ fontSize: "13px", color: "#6B6B6B" }}>
+        <section className="vg-ihero" style={{ position: "relative", overflow: "hidden", background: "#0B0D18", color: "#FFFFFF" }}>
+          <div aria-hidden="true" style={{ position: "absolute", inset: "0", overflow: "hidden", pointerEvents: "none" }}>
+            <div className="vg-aur1" style={{ position: "absolute", left: "-15%", top: "-40%", width: "130%", height: "100%", filter: "blur(60px)", opacity: ".85", background: "radial-gradient(ellipse 30% 42% at 22% 55%, rgba(61,214,140,0.55), transparent 70%), radial-gradient(ellipse 26% 38% at 48% 45%, rgba(45,212,191,0.45), transparent 70%), radial-gradient(ellipse 28% 46% at 76% 52%, rgba(124,92,255,0.5), transparent 70%)" }}>
+            </div>
+            <div className="vg-aur2" style={{ position: "absolute", left: "-10%", top: "-30%", width: "120%", height: "85%", filter: "blur(70px)", opacity: ".75", background: "radial-gradient(ellipse 22% 36% at 36% 50%, rgba(79,124,255,0.4), transparent 70%), radial-gradient(ellipse 24% 40% at 66% 40%, rgba(61,214,140,0.35), transparent 70%), radial-gradient(ellipse 18% 30% at 90% 60%, rgba(236,72,153,0.2), transparent 70%)" }}>
+            </div>
+            <div className="vg-curtain" style={{ position: "absolute", left: "0", right: "0", top: "0", height: "70%", opacity: ".3", backgroundImage: "repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 9px, rgba(255,255,255,.04) 9px 11px, transparent 11px 23px)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)", maskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)" }}>
+            </div>
+            <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(11,13,24,0) 35%, rgba(11,13,24,.92) 100%)" }}>
+            </div>
+          </div>
+          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "150px 32px 76px" }} data-s="s11">
+            <span style={{ fontSize: "13px", color: "#A9AECB" }}>
               {"Legal · Last updated [date]"}
             </span>
-            <h1 style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "56px", lineHeight: "1.05", color: "#141414" }}>
+            <h1 style={{ margin: "12px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "56px", lineHeight: "1.05", color: "#FFFFFF" }}>
               {"Terms and conditions"}
             </h1>
-            <div role="tablist" aria-label="Policies" style={{ marginTop: "24px", display: "inline-flex", flexWrap: "wrap", gap: "4px", padding: "4px", borderRadius: "999px", background: "#FFFFFF", border: "1px solid #E6E6EA", fontSize: "14px" }} data-s="s1">
-              <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
+            <div role="tablist" aria-label="Policies" style={{ marginTop: "24px", display: "inline-flex", flexWrap: "wrap", gap: "4px", padding: "4px", borderRadius: "999px", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.16)", fontSize: "14px" }} data-s="s1">
+              <span role="tab" style={{ padding: "7px 16px", color: "#C9CCDD" }}>
                 {"Privacy"}
               </span>
-              <span role="tab" aria-selected="true" style={{ padding: "7px 16px", borderRadius: "999px", background: "#16182A", color: "#FFFFFF" }} data-s="s1">
+              <span role="tab" aria-selected="true" style={{ padding: "7px 16px", borderRadius: "999px", background: "#FFFFFF", color: "#12141F" }} data-s="s1">
                 {"Terms"}
               </span>
-              <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
+              <span role="tab" style={{ padding: "7px 16px", color: "#C9CCDD" }}>
                 {"Data protection (GDPR, CCPA)"}
               </span>
-              <span role="tab" style={{ padding: "7px 16px", color: "#5C5C5C" }}>
+              <span role="tab" style={{ padding: "7px 16px", color: "#C9CCDD" }}>
                 {"Cookies"}
               </span>
             </div>
@@ -307,9 +317,9 @@ export default function TermsPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/help/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
-                      {"Help centre"}
-                    </Link>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Help center"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/security/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

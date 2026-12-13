@@ -53,8 +53,8 @@ const INITIAL = {
   notifyNew: true,
   notice: true,
   keepFor: "12 months",
-  name: "Vinay",
-  email: "vinay@harborandco.com",
+  name: "Alex",
+  email: "alex@harborandco.com",
   phone: "+1 415 555 0148",
   language: "English",
   twoStep: true,
@@ -64,7 +64,7 @@ const INITIAL = {
 type Values = typeof INITIAL;
 
 const TEAM: Member[] = [
-  { name: "Vinay", email: "vinay@harborandco.com", role: "Owner", note: "You" },
+  { name: "Alex", email: "alex@harborandco.com", role: "Owner", note: "You" },
   { name: "Paula Nolan", email: "paula@harborandco.com", role: "Member", note: "Gets hand-overs by text" },
   { name: "Raul Cole", email: "raul@harborandco.com", role: "Member", note: "Invite sent", invited: true },
 ];

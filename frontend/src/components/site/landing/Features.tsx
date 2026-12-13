@@ -426,7 +426,7 @@ export default function Features() {
                   {"Shows you what happened"}
                 </b>
                 <span style={{ display: "block", marginTop: "6px", maxWidth: "460px", fontSize: "15px", color: "#5C5C5C" }} data-s="s24">
-                  {"Every call and chat summarised, with follow-ups it promised and people it recognised."}
+                  {"Every call and chat summarized, with follow-ups it promised and people it recognized."}
                 </span>
               </span>
               <div style={{ marginTop: "auto", display: "flex", flexWrap: "wrap", alignItems: "flex-end", gap: "28px" }}>
@@ -463,7 +463,7 @@ export default function Features() {
                       </span>
                     </span>
                     <span style={{ fontSize: "13px", color: "#6B6B6B" }}>
-                      {"callers recognised"}
+                      {"callers recognized"}
                     </span>
                   </span>
                   <span>

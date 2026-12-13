@@ -820,7 +820,7 @@ export default function Insights() {
                         {"38%"}
                       </div>
                       <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                        {"412 recognised"}
+                        {"412 recognized"}
                       </span>
                     </div>
                     <div className="kc">

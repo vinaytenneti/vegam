@@ -22,7 +22,7 @@ export default function Anywhere() {
               </span>
             </h2>
             <p className="vg-rv" style={{ margin: "20px 0 0", maxWidth: "500px", fontSize: "18px", color: "#5C5C5C" }} data-s="s16">
-              {"Your customers do not need an app, and you do not need a call centre. Share one link and anyone, in any country, can talk to your agent."}
+              {"Your customers do not need an app, and you do not need a call center. Share one link and anyone, in any country, can talk to your agent."}
             </p>
             <div style={{ marginTop: "36px", display: "flex", flexDirection: "column", gap: "22px", maxWidth: "480px" }}>
               <div style={{ display: "flex", gap: "16px" }}>

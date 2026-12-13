@@ -1,31 +1,132 @@
 // Ported from design board Company by design/tools/port.py. Sample data is inline.
 import Link from "next/link";
-import InnerHeader from "@/components/site/InnerHeader";
 
 export default function CompanyPage() {
   return (
     <>
       <div style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", color: "#1F1F1F", background: "#FFFFFF", fontSize: "16px", lineHeight: "1.6" }}>
-        <InnerHeader />
-        <section style={{ background: "linear-gradient(180deg, #F7F7F8 0%, #FFFFFF 100%)", borderBottom: "1px solid #EFEFEF" }}>
-          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "88px 32px 72px", textAlign: "center" }} data-s="s11">
+        <header style={{ position: "sticky", top: "0", zIndex: "40", padding: "0 16px", marginBottom: "-78px" }}>
+          <div className="vg-hdr-in vg-hdr-dark" style={{ maxWidth: "1200px", margin: "0 auto", padding: "18px 32px", border: "1px solid transparent", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 24px" }} data-s="s11">
+            <span style={{ flex: "1 1 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "600", fontSize: "24px", letterSpacing: "-0.045em", color: "transparent", WebkitBackgroundClip: "text", backgroundClip: "text", backgroundImage: "linear-gradient(100deg, #FFFFFF 80%, #DB2777 100%)", WebkitTextFillColor: "transparent" }}>
+              <Link href="/" aria-label="Vegham home page" style={{ color: "inherit", textDecoration: "none" }}>
+                {"vegham"}
+              </Link>
+            </span>
+            <nav aria-label="Site" style={{ display: "flex", flexWrap: "wrap", gap: "32px", fontSize: "15px", color: "#D4D7E6" }}>
+              <Link href="/product/" style={{ textDecoration: "none" }}>
+                {"Product"}
+              </Link>
+              <Link href="/how-it-works/" style={{ textDecoration: "none" }}>
+                {"How it works"}
+              </Link>
+              <Link href="/pricing/" style={{ textDecoration: "none" }}>
+                {"Pricing"}
+              </Link>
+              <Link href="/company/" aria-current="page" style={{ textDecoration: "none", color: "#FFFFFF" }}>
+                {"Company"}
+              </Link>
+            </nav>
+            <div style={{ flex: "1 1 0", display: "flex", justifyContent: "flex-end", gap: "8px" }}>
+              <Link href="/login/" style={{ display: "inline-flex", alignItems: "center", height: "40px", padding: "0 20px", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", textDecoration: "none", fontSize: "15px", fontWeight: "500" }} data-s="s1 s2">
+                {"Log in"}
+              </Link>
+              <Link href="/book-demo/" style={{ display: "inline-flex", alignItems: "center", height: "40px", padding: "0 20px", borderRadius: "999px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.2)", color: "#FFFFFF", textDecoration: "none", fontSize: "15px", fontWeight: "500" }} data-s="s1 s2">
+                {"Book a demo"}
+              </Link>
+            </div>
+            <label htmlFor="vg-menu" className="vg-mbtn" aria-label="Open menu" style={{ width: "40px", height: "40px", borderRadius: "12px", border: "1px solid rgba(255,255,255,.22)", alignItems: "center", justifyContent: "center", cursor: "pointer", flex: "none" }} data-s="s2">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round">
+                <path d="M4 7h16M4 12h16M4 17h16">
+                </path>
+              </svg>
+            </label>
+          </div>
+        </header>
+        <input type="checkbox" id="vg-menu" aria-label="Open menu" style={{ position: "absolute", opacity: "0", pointerEvents: "none" }} />
+        <div className="vg-mpanel" role="dialog" aria-label="Menu" style={{ position: "fixed", inset: "0", zIndex: "60", flexDirection: "column", padding: "18px 20px 28px", background: "#0B0D18", color: "#FFFFFF", overflowY: "auto" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+            <span style={{ fontFamily: "var(--font-tight), sans-serif", fontWeight: "600", fontSize: "24px", letterSpacing: "-0.045em", color: "transparent", background: "linear-gradient(100deg, #10B981 0%, #0EA5A4 25%, #3B6CF6 55%, #7C3AED 80%, #DB2777 100%)", WebkitBackgroundClip: "text", backgroundClip: "text" }}>
+              <Link href="/" aria-label="Vegham home page" style={{ color: "inherit", textDecoration: "none" }}>
+                {"vegham"}
+              </Link>
+            </span>
+            <label htmlFor="vg-menu" aria-label="Close menu" style={{ width: "44px", height: "44px", borderRadius: "12px", border: "1px solid rgba(255,255,255,.18)", display: "inline-flex", alignItems: "center", justifyContent: "center", cursor: "pointer" }}>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round">
+                <path d="M6 6l12 12M18 6L6 18">
+                </path>
+              </svg>
+            </label>
+          </div>
+          <nav aria-label="Mobile" style={{ marginTop: "28px" }}>
+            <Link href="/product/" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"Product"}
+              <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
+                {"→"}
+              </span>
+            </Link>
+            <Link href="/how-it-works/" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"How it works"}
+              <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
+                {"→"}
+              </span>
+            </Link>
+            <Link href="/pricing/" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"Pricing"}
+              <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
+                {"→"}
+              </span>
+            </Link>
+            <Link href="/company/" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"Company"}
+              <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
+                {"→"}
+              </span>
+            </Link>
+            <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 0", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#FFFFFF", textDecoration: "none", fontFamily: "var(--font-tight), sans-serif", fontSize: "28px", letterSpacing: "-0.03em" }}>
+              {"Help center"}
+              <span aria-hidden="true" style={{ fontSize: "18px", color: "#8C90A8" }} data-s="s16">
+                {"→"}
+              </span>
+            </a>
+          </nav>
+          <div style={{ marginTop: "auto", paddingTop: "28px", display: "flex", flexDirection: "column", gap: "10px" }}>
+            <Link href="/signup/" style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "52px", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", textDecoration: "none", fontWeight: "500" }} data-s="s1">
+              {"Start free"}
+            </Link>
+            <Link href="/login/" style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "52px", borderRadius: "999px", border: "1px solid rgba(255,255,255,.22)", color: "#FFFFFF", textDecoration: "none", fontWeight: "500" }} data-s="s1">
+              {"Log in"}
+            </Link>
+          </div>
+        </div>
+        <section className="vg-ihero" style={{ position: "relative", overflow: "hidden", background: "#0B0D18", color: "#FFFFFF" }}>
+          <div aria-hidden="true" style={{ position: "absolute", inset: "0", overflow: "hidden", pointerEvents: "none" }}>
+            <div className="vg-aur1" style={{ position: "absolute", left: "-15%", top: "-40%", width: "130%", height: "100%", filter: "blur(60px)", opacity: ".85", background: "radial-gradient(ellipse 30% 42% at 22% 55%, rgba(61,214,140,0.55), transparent 70%), radial-gradient(ellipse 26% 38% at 48% 45%, rgba(45,212,191,0.45), transparent 70%), radial-gradient(ellipse 28% 46% at 76% 52%, rgba(124,92,255,0.5), transparent 70%)" }}>
+            </div>
+            <div className="vg-aur2" style={{ position: "absolute", left: "-10%", top: "-30%", width: "120%", height: "85%", filter: "blur(70px)", opacity: ".75", background: "radial-gradient(ellipse 22% 36% at 36% 50%, rgba(79,124,255,0.4), transparent 70%), radial-gradient(ellipse 24% 40% at 66% 40%, rgba(61,214,140,0.35), transparent 70%), radial-gradient(ellipse 18% 30% at 90% 60%, rgba(236,72,153,0.2), transparent 70%)" }}>
+            </div>
+            <div className="vg-curtain" style={{ position: "absolute", left: "0", right: "0", top: "0", height: "70%", opacity: ".3", backgroundImage: "repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 9px, rgba(255,255,255,.04) 9px 11px, transparent 11px 23px)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)", maskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)" }}>
+            </div>
+            <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(11,13,24,0) 35%, rgba(11,13,24,.92) 100%)" }}>
+            </div>
+          </div>
+          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "166px 32px 104px", textAlign: "center" }} data-s="s11">
             <div className="vg-heroout">
-              <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-block", padding: "10px 28px", borderTop: "1px solid #E2E2E6", borderBottom: "1px solid #E2E2E6", fontSize: "15px", color: "#3D3D3D" }}>
+              <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-flex", alignItems: "center", height: "32px", padding: "0 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,.18)", background: "rgba(255,255,255,.06)", fontSize: "14px", color: "#D4D7E6" }} data-s="s1">
                 {"Company"}
               </span>
-              <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#141414" }}>
+              <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "940px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "64px", lineHeight: "1.05", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
                 {"We’re building the voice agent"}
                 <br />
-                <span style={{ color: "#8A8A8A" }}>
+                <span style={{ color: "#A9AECB" }}>
                   {"every business deserves."}
                 </span>
               </h1>
-              <p className="vg-hero" style={{ animationDelay: ".3s", margin: "20px auto 0", maxWidth: "620px", fontSize: "18.5px", color: "#3D3D3D" }}>
+              <p className="vg-hero" style={{ animationDelay: ".3s", margin: "20px auto 0", maxWidth: "620px", fontSize: "18.5px", color: "#C9CCDD" }}>
                 {"One that picks up every call and message, speaks the customer’s language, and remembers each person it talks to."}
               </p>
-              <div className="vg-hero" style={{ animationDelay: ".42s", margin: "40px auto 0", maxWidth: "640px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "14px 28px", padding: "22px 32px", borderRadius: "24px", background: "#FFFFFF", border: "1px solid #ECECEF", textAlign: "left" }}>
-                <p style={{ flex: "1 1 320px", margin: "0", fontSize: "16px", color: "#5C5C5C" }}>
-                  <b style={{ fontWeight: "600", color: "#141414" }}>
+              <div className="vg-hero" style={{ animationDelay: ".42s", margin: "40px auto 0", maxWidth: "640px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "14px 28px", padding: "22px 32px", borderRadius: "24px", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.14)", textAlign: "left", WebkitBackdropFilter: "blur(10px)", backdropFilter: "blur(10px)" }}>
+                <p style={{ flex: "1 1 320px", margin: "0", fontSize: "16px", color: "#C9CCDD" }}>
+                  <b style={{ fontWeight: "600", color: "#FFFFFF" }}>
                     {"Vegham"}
                   </b>
                   {" comes from "}
@@ -50,7 +151,7 @@ export default function CompanyPage() {
                 {"Most businesses don’t lose customers because of their service. They lose them in the first few minutes: a message that sits unread, a call nobody could pick up, a follow-up nobody had time to send."}
               </p>
               <p className="vg-rv" style={{ margin: "22px 0 0", color: "#5C5C5C" }}>
-                {"Big companies solve this with call centres and large teams. Vegham gives every business the same: an AI voice agent that answers in seconds, remembers every customer and follows up, in the language the customer speaks."}
+                {"Big companies solve this with call centers and large teams. Vegham gives every business the same: an AI voice agent that answers in seconds, remembers every customer and follows up, in the language the customer speaks."}
               </p>
             </div>
           </div>
@@ -214,11 +315,8 @@ export default function CompanyPage() {
                 {"Questions, partnerships, press"}
               </h3>
               <p style={{ margin: "0", color: "#6B6B6B" }}>
-                {"We reply within one working day."}
+                {"Send us a note and we reply within one working day."}
               </p>
-              <span style={{ marginTop: "10px", fontSize: "17px" }}>
-                {"[contact email]"}
-              </span>
               <Link href="/contact/" style={{ marginTop: "14px", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", height: "46px", padding: "0 22px", borderRadius: "999px", background: "#EDEDEF", color: "#1F1F1F", textDecoration: "none", fontWeight: "500" }} data-s="s1">
                 {"Contact us"}
               </Link>
@@ -236,17 +334,6 @@ export default function CompanyPage() {
               <Link href="/careers/" style={{ marginTop: "14px", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", height: "46px", padding: "0 22px", borderRadius: "999px", background: "#EDEDEF", color: "#1F1F1F", textDecoration: "none", fontWeight: "500" }} data-s="s1">
                 {"See open roles"}
               </Link>
-            </div>
-            <div className="vg-rv" style={{ flex: "1 1 360px", border: "1px solid #ECECF0", borderRadius: "20px", padding: "32px", display: "flex", flexDirection: "column", gap: "10px" }}>
-              <span className="vg-rv" style={{ display: "inline-block", fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#6B6B6B" }}>
-                {"Registered office"}
-              </span>
-              <h3 style={{ margin: "4px 0 0", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", letterSpacing: "-0.04em", fontSize: "30px" }}>
-                {"Vegham"}
-              </h3>
-              <p style={{ margin: "0", color: "#6B6B6B" }}>
-                {"[Registered address]"}
-              </p>
             </div>
           </div>
         </section>
@@ -416,9 +503,9 @@ export default function CompanyPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/help/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
-                      {"Help centre"}
-                    </Link>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Help center"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/security/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

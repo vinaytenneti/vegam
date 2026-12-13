@@ -279,7 +279,6 @@ section[data-s~="s28"]{content-visibility:auto;contain-intrinsic-size:auto 640px
 @media (prefers-reduced-motion: reduce){.vg3-spin,.vg3-ring,.vg3-ring2,.vg3-rib,.vg3-rib2,.vg3-float,.vg3-orb{animation:none!important}}
 @keyframes vg-reveal2{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 @keyframes vg-hero{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes vg-pill{to{max-width:900px;margin-top:12px;padding:8px 10px 8px 24px;background:rgba(255,255,255,.82);border-color:#E4E4EA;box-shadow:0 12px 32px -16px rgba(22,24,42,.25);border-radius:999px;-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}}
 .vg-num.vg-pct::after{content:counter(vgn) "%"}
 @keyframes vg-phl{from{background-size:0% 100%}to{background-size:100% 100%}}
 @supports (animation-timeline: view()){
@@ -318,6 +317,7 @@ section[data-s~="s28"]{content-visibility:auto;contain-intrinsic-size:auto 640px
   .vg-ring{animation:vg-ringdraw linear both;animation-timeline:view()}
 }
 }
+@keyframes vg-pill{to{max-width:900px;margin-top:12px;padding:8px 10px 8px 24px;background:rgba(255,255,255,.82);border-color:#E4E4EA;box-shadow:0 12px 32px -16px rgba(22,24,42,.25);border-radius:999px;-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}}
 .vg-knob{background:var(--text)}
 a:focus-visible,button:focus-visible,input:focus-visible,label:focus-visible,summary:focus-visible{outline:2px solid #10B981;outline-offset:3px;border-radius:12px}
 @media (max-width: 760px){

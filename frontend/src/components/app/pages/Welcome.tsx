@@ -59,7 +59,7 @@ export default function Welcome() {
                     {"Your agent is live"}
                   </span>
                   <h1 className="hero" style={{ margin: "14px 0 6px", fontSize: "40px", fontWeight: "400", lineHeight: "1.1" }} data-s="s6">
-                    {"Welcome, Vinay. Let’s get your first call answered."}
+                    {"Welcome, Alex. Let’s get your first call answered."}
                   </h1>
                   <p style={{ margin: "0", fontSize: "15px", color: "var(--mut)", lineHeight: "1.55" }}>
                     {"Four steps left. Most people finish in under 10 minutes."}

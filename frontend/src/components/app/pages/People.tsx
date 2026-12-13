@@ -68,7 +68,7 @@ export default function People() {
                       {"412"}
                     </span>
                     <span style={{ fontSize: "12px", color: "var(--mut)" }}>
-                      {"and were recognised"}
+                      {"and were recognized"}
                     </span>
                   </div>
                 </div>
@@ -514,7 +514,7 @@ export default function People() {
                             </path>
                           </svg>
                         </span>
-                        {"Group organiser · 8 friends"}
+                        {"Group organizer · 8 friends"}
                       </td>
                       <td>
                         <span className="bd mut">

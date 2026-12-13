@@ -130,9 +130,9 @@ export default function SiteFooter() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/help/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
-                    {"Help centre"}
-                  </Link>
+                  <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                    {"Help center"}
+                  </a>
                 </li>
                 <li>
                   <Link href="/security/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>

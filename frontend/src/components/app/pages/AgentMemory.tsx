@@ -82,7 +82,7 @@ export default function AgentMemory() {
                         {"412"}
                       </div>
                       <span style={{ fontSize: "13px", color: "var(--mut)" }}>
-                        {"recognised when they called back this month"}
+                        {"recognized when they called back this month"}
                       </span>
                     </div>
                     <div style={{ padding: "18px 20px", borderRadius: "16px", background: "var(--soft2)" }}>

@@ -7,21 +7,31 @@ export default function CareersPage() {
     <>
       <div style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", color: "#1F1F1F", background: "#FFFFFF", fontSize: "16px", lineHeight: "1.6" }}>
         <InnerHeader />
-        <section style={{ background: "linear-gradient(180deg, #F7F7F8 0%, #FFFFFF 100%)", borderBottom: "1px solid #EFEFEF" }}>
-          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "88px 32px 88px", textAlign: "center" }} data-s="s11">
-            <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-flex", alignItems: "center", gap: "8px", padding: "6px 14px", borderRadius: "999px", border: "1px solid #E2E2E6", background: "#FFFFFF", fontSize: "14px", color: "#3D3D3D" }} data-s="s1">
+        <section className="vg-ihero" style={{ position: "relative", overflow: "hidden", background: "#0B0D18", color: "#FFFFFF" }}>
+          <div aria-hidden="true" style={{ position: "absolute", inset: "0", overflow: "hidden", pointerEvents: "none" }}>
+            <div className="vg-aur1" style={{ position: "absolute", left: "-15%", top: "-40%", width: "130%", height: "100%", filter: "blur(60px)", opacity: ".85", background: "radial-gradient(ellipse 30% 42% at 22% 55%, rgba(61,214,140,0.55), transparent 70%), radial-gradient(ellipse 26% 38% at 48% 45%, rgba(45,212,191,0.45), transparent 70%), radial-gradient(ellipse 28% 46% at 76% 52%, rgba(124,92,255,0.5), transparent 70%)" }}>
+            </div>
+            <div className="vg-aur2" style={{ position: "absolute", left: "-10%", top: "-30%", width: "120%", height: "85%", filter: "blur(70px)", opacity: ".75", background: "radial-gradient(ellipse 22% 36% at 36% 50%, rgba(79,124,255,0.4), transparent 70%), radial-gradient(ellipse 24% 40% at 66% 40%, rgba(61,214,140,0.35), transparent 70%), radial-gradient(ellipse 18% 30% at 90% 60%, rgba(236,72,153,0.2), transparent 70%)" }}>
+            </div>
+            <div className="vg-curtain" style={{ position: "absolute", left: "0", right: "0", top: "0", height: "70%", opacity: ".3", backgroundImage: "repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 9px, rgba(255,255,255,.04) 9px 11px, transparent 11px 23px)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)", maskImage: "linear-gradient(180deg, transparent 0%, #000 25%, #000 45%, transparent 100%)" }}>
+            </div>
+            <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(11,13,24,0) 35%, rgba(11,13,24,.92) 100%)" }}>
+            </div>
+          </div>
+          <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", padding: "166px 32px 116px", textAlign: "center" }} data-s="s11">
+            <span className="vg-hero" style={{ animationDelay: ".05s", display: "inline-flex", alignItems: "center", gap: "8px", padding: "6px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,.18)", background: "rgba(255,255,255,.06)", fontSize: "14px", color: "#D4D7E6" }} data-s="s1">
               <span className="vg-pulse" style={{ width: "7px", height: "7px", borderRadius: "50%", background: "#3DD68C" }}>
               </span>
               {"Careers · Coming soon"}
             </span>
-            <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "900px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "1.04", letterSpacing: "-0.045em", color: "#141414" }}>
+            <h1 className="vg-hero" style={{ animationDelay: ".15s", margin: "26px auto 0", maxWidth: "900px", fontFamily: "var(--font-tight), sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "1.04", letterSpacing: "-0.045em", color: "#FFFFFF", textShadow: "0 2px 30px rgba(3,5,14,.5)" }}>
               {"We’re not hiring yet."}
               <br />
-              <span style={{ color: "#8A8A8A" }}>
+              <span style={{ color: "#A9AECB" }}>
                 {"But we will be."}
               </span>
             </h1>
-            <p className="vg-hero" style={{ animationDelay: ".3s", margin: "22px auto 0", maxWidth: "600px", fontSize: "19px", lineHeight: "1.65", color: "#3D3D3D" }} data-s="s15">
+            <p className="vg-hero" style={{ animationDelay: ".3s", margin: "22px auto 0", maxWidth: "600px", fontSize: "19px", lineHeight: "1.65", color: "#C9CCDD" }} data-s="s15">
               {"We’re building the voice agent every business deserves. Leave your email and you’ll be the first to know when we open roles."}
             </p>
             <form className="vg-hero" style={{ animationDelay: ".42s", margin: "30px auto 0", maxWidth: "480px", display: "flex", gap: "8px", padding: "6px", borderRadius: "999px", background: "#FFFFFF", border: "1px solid #E2E2E6", boxShadow: "0 16px 36px -24px rgba(22,24,42,.3)" }} data-s="s1">
@@ -29,11 +39,11 @@ export default function CareersPage() {
                 {"Email address"}
               </label>
               <input id="cr-em" type="email" placeholder="you@email.com" style={{ flex: "1", minWidth: "0", height: "44px", padding: "0 16px", border: "0", borderRadius: "999px", background: "transparent", font: "inherit", fontSize: "15px", color: "#1F1F1F", outline: "none" }} data-s="s1" />
-              <button type="submit" style={{ flex: "none", height: "44px", padding: "0 20px", border: "0", borderRadius: "999px", background: "#16182A", color: "#FFFFFF", font: "inherit", fontWeight: "500", cursor: "pointer" }} data-s="s1">
+              <button type="submit" style={{ flex: "none", height: "44px", padding: "0 20px", border: "0", borderRadius: "999px", background: "#FFFFFF", color: "#12141F", font: "inherit", fontWeight: "500", cursor: "pointer" }} data-s="s1">
                 {"Notify me"}
               </button>
             </form>
-            <p className="vg-hero" style={{ animationDelay: ".5s", margin: "12px 0 0", fontSize: "13px", color: "#6B6B6B" }}>
+            <p className="vg-hero" style={{ animationDelay: ".5s", margin: "12px 0 0", fontSize: "13px", color: "#A9AECB" }}>
               {"One email when roles open. Nothing else."}
             </p>
           </div>
@@ -309,9 +319,9 @@ export default function CareersPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/help/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
-                      {"Help centre"}
-                    </Link>
+                    <a href="#" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
+                      {"Help center"}
+                    </a>
                   </li>
                   <li>
                     <Link href="/security/" className="vg-flink" style={{ fontSize: "14px", color: "#6B6B6B", textDecoration: "none" }}>
